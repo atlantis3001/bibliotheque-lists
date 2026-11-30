@@ -1,0 +1,921 @@
+{
+  "name": "Jack Ryan",
+  "list_id": "s_062f4x1g",
+  "books": [
+    {
+      "list_id": "b_41o2s5is",
+      "original_language": "en",
+      "titles": {
+        "en": "The Hunt for Red October",
+        "fr": "Octobre rouge / À la poursuite d'Octobre rouge"
+      },
+      "synopsis": {
+        "en": "Captain Marko Ramius takes Red October, a Soviet submarine with an undetectable drive, to sea and heads west. The whole Soviet fleet sets off in pursuit, while in Washington CIA analyst Jack Ryan is the only one to guess what he intends.",
+        "fr": "Le commandant Marko Ramius prend la mer à bord d'Octobre rouge, un sous-marin soviétique doté d'une propulsion indétectable, et met cap à l'ouest. Toute la flotte soviétique se lance à sa poursuite, tandis qu'à Washington l'analyste de la CIA Jack Ryan est le seul à deviner ses intentions."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1984"
+      },
+      "chrono": 1
+    },
+    {
+      "list_id": "b_udsa12a4",
+      "original_language": "en",
+      "titles": {
+        "en": "Red Storm Rising",
+        "fr": "Tempête rouge"
+      },
+      "synopsis": {
+        "en": "A terrorist attack destroys the main Soviet oil complex and leaves Moscow short of fuel. To seize Persian Gulf oil, the Politburo decides to first knock out NATO in a conventional war in Europe, seen through soldiers, sailors and pilots on both sides.",
+        "fr": "Un attentat détruit le principal complexe pétrolier soviétique et prive Moscou de carburant. Pour s'emparer du pétrole du golfe Persique, le Politburo décide d'abord de neutraliser l'OTAN par une guerre conventionnelle en Europe, vécue par des soldats, des marins et des pilotes des deux camps."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Larry Bond"
+      ],
+      "releases": {
+        "en": "1986"
+      },
+      "chrono": 2,
+      "notes": "Hors univers Jack Ryan"
+    },
+    {
+      "list_id": "b_7dsbn758",
+      "original_language": "en",
+      "titles": {
+        "en": "Patriot Games",
+        "fr": "Jeux de guerre"
+      },
+      "synopsis": {
+        "en": "On holiday in London, Jack Ryan, a former Marine turned history teacher, instinctively foils an attack on members of the royal family. He then becomes the target of a breakaway Irish terrorist group, determined to take revenge all the way to his home in Maryland.",
+        "fr": "En vacances à Londres, Jack Ryan, ancien marine devenu professeur d'histoire, déjoue par réflexe un attentat contre des membres de la famille royale. Il devient alors la cible d'un groupe terroriste irlandais dissident, bien décidé à se venger jusque chez lui, dans le Maryland."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1987"
+      },
+      "chrono": 3
+    },
+    {
+      "list_id": "b_7m72b809",
+      "original_language": "en",
+      "titles": {
+        "en": "The Cardinal of the Kremlin",
+        "fr": "Le Cardinal du Kremlin"
+      },
+      "synopsis": {
+        "en": "The Americans and the Soviets are secretly racing to build space-based missile defenses. Deep inside the Kremlin, the CIA's best source, code-named Cardinal, is in danger of exposure, and Jack Ryan, involved in arms control talks, must do everything to protect him.",
+        "fr": "Américains et Soviétiques se livrent une course secrète aux défenses antimissiles spatiales. Au cœur du Kremlin, la meilleure source de la CIA, nom de code Cardinal, risque d'être démasquée, et Jack Ryan, mêlé aux négociations sur le désarmement, doit tout faire pour la protéger."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1988"
+      },
+      "chrono": 4
+    },
+    {
+      "list_id": "b_8y6sxw40",
+      "original_language": "en",
+      "titles": {
+        "en": "Clear and Present Danger",
+        "fr": "Danger immédiat"
+      },
+      "synopsis": {
+        "en": "After a friend of the President is murdered by the Colombian cartels, the White House secretly authorizes military operations against the drug lords. Elite soldiers, Ding Chavez among them, are sent into the jungle, while Jack Ryan, in charge of intelligence at the CIA, finds out he has been kept in the dark.",
+        "fr": "Après l'assassinat d'un proche du président par les cartels colombiens, la Maison-Blanche autorise en secret des opérations militaires contre les trafiquants. Des soldats d'élite, dont Ding Chavez, sont envoyés dans la jungle, tandis que Jack Ryan, chargé du renseignement à la CIA, découvre qu'on l'a tenu à l'écart."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1989"
+      },
+      "chrono": 5
+    },
+    {
+      "list_id": "b_cubrzye2",
+      "original_language": "en",
+      "titles": {
+        "en": "The Sum of All Fears",
+        "fr": "La Somme de toutes les peurs"
+      },
+      "synopsis": {
+        "en": "Jack Ryan, deputy director of the CIA, champions an ambitious Middle East peace plan. At the same time, an Israeli atomic bomb lost on the Golan Heights in 1973 is found by terrorists, who see a chance to set the superpowers against each other.",
+        "fr": "Jack Ryan, numéro deux de la CIA, porte un plan de paix ambitieux pour le Moyen-Orient. Au même moment, une bombe atomique israélienne perdue en 1973 sur le plateau du Golan est retrouvée par des terroristes, qui y voient l'occasion de pousser les superpuissances l'une contre l'autre."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1991"
+      },
+      "chrono": 6
+    },
+    {
+      "list_id": "b_jg7i5ji2",
+      "original_language": "en",
+      "titles": {
+        "en": "Without Remorse",
+        "fr": "Sans aucun remords"
+      },
+      "synopsis": {
+        "en": "During the Vietnam War, John Kelly, a former Navy SEAL, is struggling with grief. Meeting a young woman trapped by a Baltimore drug ring pushes him into a private war, just as the CIA recruits him for a mission to rescue prisoners in North Vietnam.",
+        "fr": "Pendant la guerre du Vietnam, John Kelly, ancien nageur de combat de la Navy, se remet mal d'un deuil. Sa rencontre avec une jeune femme prisonnière d'un réseau de drogue de Baltimore le pousse à mener sa propre guerre, alors que la CIA le recrute pour une mission de sauvetage de prisonniers au Nord-Vietnam."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1993"
+      },
+      "chrono": 7
+    },
+    {
+      "list_id": "b_6k326shv",
+      "original_language": "en",
+      "titles": {
+        "en": "Debt of Honor",
+        "fr": "Dette d'honneur"
+      },
+      "synopsis": {
+        "en": "Jack Ryan has just been named National Security Advisor when a trade dispute with Japan turns ugly. A group of Japanese industrialists launches an attack on the United States that is both financial and military, in the Pacific.",
+        "fr": "Jack Ryan vient d'être nommé conseiller à la sécurité nationale quand un conflit commercial avec le Japon dégénère. Un groupe d'industriels japonais lance contre les États-Unis une attaque à la fois financière et militaire dans le Pacifique."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1994"
+      },
+      "chrono": 8
+    },
+    {
+      "list_id": "b_pyetksjo",
+      "original_language": "en",
+      "titles": {
+        "en": "Executive Orders",
+        "fr": "Sur ordre"
+      },
+      "synopsis": {
+        "en": "A disaster has wiped out most of the US government, and Jack Ryan becomes President overnight. He must rebuild the state while enemies at home and abroad see the weakness as an opportunity, starting with an ambitious ayatollah in the Middle East.",
+        "fr": "Une catastrophe a décimé le gouvernement américain, et Jack Ryan se retrouve président du jour au lendemain. Il doit reconstruire l'État pendant que ses adversaires, au pays comme à l'étranger, voient dans cette faiblesse une occasion à saisir, à commencer par un ayatollah ambitieux au Moyen-Orient."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1996"
+      },
+      "chrono": 9
+    },
+    {
+      "list_id": "b_03zv5jj8",
+      "original_language": "en",
+      "titles": {
+        "en": "SSN",
+        "fr": "Code SSN"
+      },
+      "synopsis": {
+        "en": "War breaks out between the United States and China over the Spratly Islands. The conflict is seen from the American attack submarine USS Cheyenne, sent into the Pacific to counter the Chinese fleet.",
+        "fr": "Une guerre éclate entre les États-Unis et la Chine autour des îles Spratleys. Le conflit est vu depuis le sous-marin d'attaque américain USS Cheyenne, envoyé dans le Pacifique pour contrer la flotte chinoise."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Martin Greenberg"
+      ],
+      "releases": {
+        "en": "1996"
+      },
+      "chrono": 10,
+      "notes": "Hors univers Jack Ryan"
+    },
+    {
+      "list_id": "b_nvbtqt7n",
+      "original_language": "en",
+      "titles": {
+        "en": "Rainbow Six",
+        "fr": "Rainbow Six"
+      },
+      "synopsis": {
+        "en": "John Clark takes command of Rainbow, a multinational counter-terrorist unit based in England, with Ding Chavez at his side. A wave of hostage-takings hits Europe, and the attacks may hide a far larger scheme.",
+        "fr": "John Clark prend la tête de Rainbow, une unité antiterroriste multinationale basée en Angleterre, avec Ding Chavez à ses côtés. Une série de prises d'otages frappe l'Europe, et ces attaques pourraient cacher un projet bien plus vaste."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "1998"
+      },
+      "chrono": 11
+    },
+    {
+      "list_id": "b_y51sepum",
+      "original_language": "en",
+      "titles": {
+        "en": "The Bear and the Dragon",
+        "fr": "L'Ours et le Dragon"
+      },
+      "synopsis": {
+        "en": "Jack Ryan begins a new term as President. In Moscow, an attempt is made on the life of the head of Russian intelligence, while Russia discovers huge oil and gold deposits in Siberia that China covets.",
+        "fr": "Jack Ryan entame un nouveau mandat de président. À Moscou, un attentat vise le chef des services de renseignement russes, tandis que la Russie découvre en Sibérie d'immenses gisements de pétrole et d'or, qui attisent la convoitise de la Chine."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "2000"
+      },
+      "chrono": 12
+    },
+    {
+      "list_id": "b_urhr0brc",
+      "original_language": "en",
+      "titles": {
+        "en": "Red Rabbit",
+        "fr": "Red Rabbit"
+      },
+      "synopsis": {
+        "en": "In the early 1980s, Jack Ryan is a young CIA analyst posted in London. A KGB communications officer wants to defect to the West with an explosive secret: Moscow may be planning to assassinate Pope John Paul II.",
+        "fr": "Au début des années 1980, Jack Ryan est un jeune analyste de la CIA en poste à Londres. Un officier des transmissions du KGB veut passer à l'Ouest avec un secret explosif : Moscou projetterait d'assassiner le pape Jean-Paul II."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "2002"
+      },
+      "chrono": 13
+    },
+    {
+      "list_id": "b_1ca9mun6",
+      "original_language": "en",
+      "titles": {
+        "en": "The Teeth of the Tiger",
+        "fr": "Les Dents du tigre"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr., son of the former President, learns about The Campus, a secret intelligence outfit set up by his father, and joins it. With the Caruso twins, he goes after a terrorist network preparing attacks on American soil.",
+        "fr": "Jack Ryan Jr., fils de l'ancien président, découvre l'existence du Campus, une agence de renseignement clandestine créée par son père, et décide d'y entrer. Aux côtés des jumeaux Caruso, il se lance sur la piste d'un réseau terroriste qui prépare des attentats sur le sol américain."
+      },
+      "authors": [
+        "Tom Clancy"
+      ],
+      "releases": {
+        "en": "2003"
+      },
+      "chrono": 14
+    },
+    {
+      "list_id": "b_leqfmzg3",
+      "original_language": "en",
+      "titles": {
+        "en": "Dead or Alive",
+        "fr": "Mort ou vif"
+      },
+      "synopsis": {
+        "en": "The Campus hunts the Emir, the elusive leader of a terrorist organization behind deadly attacks. Jack Ryan Jr., the Caruso twins, John Clark and Ding Chavez join forces, while Jack Ryan Sr. considers a return to politics.",
+        "fr": "Le Campus traque l'Émir, chef insaisissable d'une organisation terroriste responsable d'attentats meurtriers. Jack Ryan Jr., les jumeaux Caruso, John Clark et Ding Chavez unissent leurs forces, pendant que Jack Ryan père songe à revenir en politique."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Grant Blackwood"
+      ],
+      "releases": {
+        "en": "2010"
+      },
+      "chrono": 15
+    },
+    {
+      "list_id": "b_gny7qh0i",
+      "original_language": "en",
+      "titles": {
+        "en": "Against All Enemies",
+        "fr": "Sur tous les fronts"
+      },
+      "synopsis": {
+        "en": "Max Moore, a former Navy SEAL turned CIA officer, is sent to the border between Mexico and the United States. There he uncovers a worrying alliance between the Mexican drug cartels and the Taliban.",
+        "fr": "Max Moore, ancien commando de la Navy devenu officier de la CIA, est envoyé à la frontière entre le Mexique et les États-Unis. Il y découvre une alliance inquiétante entre les cartels de la drogue mexicains et les talibans."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Peter Telep"
+      ],
+      "releases": {
+        "en": "2011"
+      },
+      "chrono": 16
+    },
+    {
+      "list_id": "b_179yufyc",
+      "original_language": "en",
+      "titles": {
+        "en": "Locked On",
+        "fr": "Ligne de mire"
+      },
+      "synopsis": {
+        "en": "Jack Ryan is campaigning to return to the White House, and his opponent is not above dragging up his past. Meanwhile The Campus pursues a terrorist around the world, and John Clark becomes the target of a campaign to bring him down.",
+        "fr": "Jack Ryan fait campagne pour retrouver la Maison-Blanche, et son adversaire n'hésite pas à salir son passé. Pendant ce temps, le Campus poursuit un terroriste à travers le monde, et John Clark devient la cible d'une campagne visant à le faire tomber."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2011"
+      },
+      "chrono": 17
+    },
+    {
+      "list_id": "b_kfj4gl75",
+      "original_language": "en",
+      "titles": {
+        "en": "Threat Vector",
+        "fr": "Cybermenace"
+      },
+      "synopsis": {
+        "en": "Jack Ryan is back in the White House when China's leaders, facing an economic crisis, set their sights on Taiwan and the South China Sea. Their ambitions rest on a formidable cyber offensive, which also threatens the secrecy of The Campus.",
+        "fr": "Jack Ryan est de retour à la Maison-Blanche quand les dirigeants chinois, confrontés à une crise économique, lorgnent Taïwan et la mer de Chine méridionale. Leurs ambitions s'appuient sur une redoutable offensive informatique, qui menace aussi le secret du Campus."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2012"
+      },
+      "chrono": 18
+    },
+    {
+      "list_id": "b_ls3cadgz",
+      "original_language": "en",
+      "titles": {
+        "en": "Command Authority",
+        "fr": "Chef de guerre"
+      },
+      "synopsis": {
+        "en": "A new strongman, Valeri Volodin, takes power in Russia and threatens Ukraine. President Jack Ryan must respond to the crisis, while his son, on assignment in London, digs into a case tied to his father's CIA past in the 1980s.",
+        "fr": "Un nouvel homme fort, Valeri Volodine, s'impose à la tête de la Russie et menace l'Ukraine. Le président Jack Ryan doit répondre à la crise, tandis que son fils, en mission à Londres, remonte une affaire liée au passé de son père à la CIA dans les années 1980."
+      },
+      "authors": [
+        "Tom Clancy",
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2013"
+      },
+      "chrono": 19
+    },
+    {
+      "list_id": "b_wvngn8d9",
+      "original_language": "en",
+      "titles": {
+        "en": "Support and Defend"
+      },
+      "synopsis": {
+        "en": "Dominic Caruso, an FBI agent and operative for The Campus, fails to save a friend and his family from a terrorist attack. The friend, a former National Security Council staffer, is now on the run with a drive full of explosive secrets that the CIA wants back, and Caruso has to act without his Campus colleagues.",
+        "fr": "Dominic Caruso, agent du FBI et opérateur de The Campus, échoue à sauver un ami et sa famille d'une attaque terroriste. Cet ami, ancien conseiller du Conseil de sécurité nationale, est désormais en fuite avec un disque de données explosives que la CIA veut récupérer, et Caruso doit agir sans l'appui de ses collègues."
+      },
+      "authors": [
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2014"
+      },
+      "chrono": 20
+    },
+    {
+      "list_id": "b_p2sjfpv2",
+      "original_language": "en",
+      "titles": {
+        "en": "Full Force and Effect"
+      },
+      "synopsis": {
+        "en": "A North Korean ICBM drops into the Sea of Japan, and a veteran CIA officer is killed in Ho Chi Minh City, where forged documents go missing. Jack Ryan Jr. and his fellow Campus operatives try to connect the dots while President Jack Ryan confronts Pyongyang's nuclear ambitions.",
+        "fr": "Un missile balistique nord-coréen s'abîme en mer du Japon, et un vétéran de la CIA est tué à Hô Chi Minh-Ville, où des documents falsifiés disparaissent. Jack Ryan Jr. et ses collègues de The Campus tentent de relier ces événements pendant que le président Jack Ryan fait face à la menace nucléaire de Pyongyang."
+      },
+      "authors": [
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2014"
+      },
+      "chrono": 21
+    },
+    {
+      "list_id": "b_q0fnrkek",
+      "original_language": "en",
+      "titles": {
+        "en": "Under Fire"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. is in Tehran on an intelligence-gathering assignment when his old friend Seth Gregory hands him a key and a puzzling message. Soon Jack realizes he is under surveillance, with no idea by whom, and may have to choose between loyalty to Seth and loyalty to his country.",
+        "fr": "À Téhéran pour une mission de renseignement, Jack Ryan Jr. retrouve son vieil ami Seth Gregory, qui lui remet une clé accompagnée d'un message énigmatique avant de disparaître. Jack se découvre alors surveillé, sans savoir par qui, et doit choisir entre sa loyauté envers Seth et celle envers son pays."
+      },
+      "authors": [
+        "Grant Blackwood"
+      ],
+      "releases": {
+        "en": "2015"
+      },
+      "chrono": 22
+    },
+    {
+      "list_id": "b_ceyyv9ul",
+      "original_language": "en",
+      "titles": {
+        "en": "Commander in Chief",
+        "fr": "Commandant en chef"
+      },
+      "synopsis": {
+        "en": "A string of explosions, assassinations and attacks rocks the global order, and President Jack Ryan is the only one in the West who suspects a pattern pointing to Moscow's ambitions. Meanwhile Jack Ryan Jr. is in Rome, digging into Russian money networks.",
+        "fr": "Une série d'explosions, d'assassinats et d'attaques ébranle l'ordre mondial, et le président Jack Ryan est le seul en Occident à y voir la main de Moscou, décidé à rendre sa puissance à la Russie. Pendant ce temps, Jack Ryan Jr. enquête à Rome sur les réseaux financiers russes."
+      },
+      "authors": [
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2015"
+      },
+      "chrono": 23
+    },
+    {
+      "list_id": "b_rivcgj71",
+      "original_language": "en",
+      "titles": {
+        "en": "Duty and Honor"
+      },
+      "synopsis": {
+        "en": "Sidelined from The Campus after impulsive behavior, Jack Ryan Jr. is on forced leave when he discovers a plot to kill him. Using his operator skills and technology, he follows the trail from Virginia through Europe and on to Namibia.",
+        "fr": "Mis à l'écart de The Campus après un comportement trop impulsif, Jack Ryan Jr. est en congé forcé quand il découvre qu'un complot vise à le tuer. Armé de ses compétences d'opérateur, il remonte la piste de la Virginie à l'Europe, puis jusqu'en Namibie."
+      },
+      "authors": [
+        "Grant Blackwood"
+      ],
+      "releases": {
+        "en": "2016"
+      },
+      "chrono": 24
+    },
+    {
+      "list_id": "b_p7e8dakk",
+      "original_language": "en",
+      "titles": {
+        "en": "True Faith and Allegiance",
+        "fr": "Le Serment"
+      },
+      "synopsis": {
+        "en": "A wave of terrorist attacks targets American military and intelligence personnel at home, with the attackers filming their acts to inspire copycats. President Jack Ryan, Jack Ryan Jr. and The Campus must find out who is orchestrating them before the attacks push the United States into a war.",
+        "fr": "Une vague d'attaques terroristes vise des militaires et des agents du renseignement américains sur leur propre sol, et les assaillants filment leurs actes pour inciter d'autres à les imiter. Le président Jack Ryan, Jack Ryan Jr. et The Campus doivent comprendre qui orchestre ces attaques avant qu'elles ne poussent les États-Unis vers une guerre."
+      },
+      "authors": [
+        "Mark Greaney"
+      ],
+      "releases": {
+        "en": "2016"
+      },
+      "chrono": 25
+    },
+    {
+      "list_id": "b_tjwk9pnm",
+      "original_language": "en",
+      "titles": {
+        "en": "Point of Contact"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. is sent to Singapore for what looks like a routine audit for Hendley Associates, an administrative chore that leaves him feeling sidelined. Working with colleague Paul Brown, he soon senses there is more behind the mundane assignment.",
+        "fr": "Jack Ryan Jr. est envoyé à Singapour pour ce qui ressemble à un simple audit pour Hendley Associates, une mission administrative qui lui donne l'impression d'être mis sur la touche. Avec son collègue Paul Brown, il comprend vite que cette vérification de routine cache davantage."
+      },
+      "authors": [
+        "Mike Maden"
+      ],
+      "releases": {
+        "en": "2017"
+      },
+      "chrono": 26
+    },
+    {
+      "list_id": "b_7ex488m8",
+      "original_language": "en",
+      "titles": {
+        "en": "Power and Empire"
+      },
+      "synopsis": {
+        "en": "President Jack Ryan is locked in a standoff with China over maritime claims in the South China Sea, while Jack Ryan Jr. helps an FBI agent take down a child sex trafficking ring. John Clark and The Campus, meanwhile, are in a race against time of their own.",
+        "fr": "Le président Jack Ryan affronte la Chine à propos des revendications maritimes en mer de Chine méridionale, tandis que Jack Ryan Jr. aide une agente du FBI à démanteler un réseau d'esclavage sexuel d'enfants. John Clark et The Campus sont eux aussi lancés dans une course contre la montre."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2017"
+      },
+      "chrono": 27
+    },
+    {
+      "list_id": "b_fg2w0rcg",
+      "original_language": "en",
+      "titles": {
+        "en": "Line of Sight"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. works to stop a conspiracy aimed at igniting a war between NATO and Russia in the Balkans. Sarajevo could be the spark for the next world war, and Jack's efforts may put a Bosnian woman named Aida in danger.",
+        "fr": "Jack Ryan Jr. tente d'empêcher un complot visant à déclencher une guerre entre l'OTAN et la Russie dans les Balkans. Sarajevo pourrait être l'étincelle d'un nouveau conflit mondial, et ses efforts risquent de mettre en danger une jeune Bosniaque nommée Aida."
+      },
+      "authors": [
+        "Mike Maden"
+      ],
+      "releases": {
+        "en": "2018"
+      },
+      "chrono": 28
+    },
+    {
+      "list_id": "b_qt1q60ub",
+      "original_language": "en",
+      "titles": {
+        "en": "Oath of Office"
+      },
+      "synopsis": {
+        "en": "Protests dubbed the Persian Spring shake Iran while stolen missiles remain out of reach. President Jack Ryan and The Campus must confront an enemy who keeps his face hidden, as crises at home also threaten the Ryan administration.",
+        "fr": "Une vague de manifestations, le « Printemps persan », secoue l'Iran, tandis que des missiles volés restent introuvables. Le président Jack Ryan et The Campus doivent affronter un adversaire qui reste dans l'ombre, sur fond de crises qui menacent aussi son administration."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2018"
+      },
+      "chrono": 29
+    },
+    {
+      "list_id": "b_jxjrav57",
+      "original_language": "en",
+      "titles": {
+        "en": "Enemy Contact"
+      },
+      "synopsis": {
+        "en": "The President suspects that key politicians have been compromised but cannot say so in public. He sends Jack Ryan Jr. to Poland to investigate, where his mission collides with a breach in the American intelligence community and the fate of an old friend.",
+        "fr": "Le président soupçonne que des responsables politiques ont été compromis, mais ne peut le dire publiquement. Il envoie Jack Ryan Jr. enquêter en Pologne, où sa mission croise une faille dans le renseignement américain et le sort d'un vieil ami."
+      },
+      "authors": [
+        "Mike Maden"
+      ],
+      "releases": {
+        "en": "2019"
+      },
+      "chrono": 30
+    },
+    {
+      "list_id": "b_7kh1joib",
+      "original_language": "en",
+      "titles": {
+        "en": "Code of Honor"
+      },
+      "synopsis": {
+        "en": "The Campus hunts for a next-generation artificial intelligence before the Chinese military can get hold of it. President Jack Ryan, meanwhile, receives a disturbing text on his private phone warning of an attack against America.",
+        "fr": "The Campus recherche une intelligence artificielle de nouvelle génération avant que l'armée chinoise ne s'en empare. Le président Jack Ryan, de son côté, reçoit un message inquiétant sur son téléphone privé annonçant une attaque contre l'Amérique."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2019"
+      },
+      "chrono": 31
+    },
+    {
+      "list_id": "b_6y68v901",
+      "original_language": "en",
+      "titles": {
+        "en": "Firing Point"
+      },
+      "synopsis": {
+        "en": "On vacation in Barcelona after a Campus mission in South Korea, Jack Ryan Jr. runs into Renée Moore, an old college classmate. When she turns up dead, he starts digging and finds she had secrets of her own.",
+        "fr": "En vacances à Barcelone après une mission de The Campus en Corée du Sud, Jack Ryan Jr. tombe par hasard sur Renée Moore, une ancienne camarade d'université. Quand elle est retrouvée morte, il se met à enquêter, et découvre qu'elle avait des secrets."
+      },
+      "authors": [
+        "Mike Maden"
+      ],
+      "releases": {
+        "en": "2020"
+      },
+      "chrono": 32
+    },
+    {
+      "list_id": "b_bgpizyjq",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow of the Dragon"
+      },
+      "synopsis": {
+        "en": "Three problems reach President Jack Ryan at once: a missing Chinese scientist, strange noises beneath the Arctic ice, and a suspected mole in American intelligence. Ryan sends John Clark and The Campus, his off-the-books option, to find the scientist.",
+        "fr": "Trois problèmes atterrissent en même temps sur le bureau du président Jack Ryan : un scientifique chinois disparu, d'étranges bruits sous la banquise arctique et un soupçon de taupe dans le renseignement américain. Ryan envoie John Clark et The Campus retrouver le scientifique."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2020"
+      },
+      "chrono": 33
+    },
+    {
+      "list_id": "b_0l6nnex9",
+      "original_language": "en",
+      "titles": {
+        "en": "Target Acquired"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. is in Israel helping a CIA contact with what should be a low-risk job, a few hours of spycraft for an old friend. But after he saves a woman and her child from a murder attempt, he finds himself caught up in something far more dangerous.",
+        "fr": "Jack Ryan Jr. est en Israël pour aider un contact de la CIA dans ce qui devait être une mission sans risque, quelques heures de travail de renseignement pour un vieil ami. Mais en sauvant une femme et son enfant d'une tentative de meurtre, il met le doigt dans un engrenage bien plus dangereux."
+      },
+      "authors": [
+        "Don Bentley"
+      ],
+      "releases": {
+        "en": "2021"
+      },
+      "chrono": 34
+    },
+    {
+      "list_id": "b_njknco1x",
+      "original_language": "en",
+      "titles": {
+        "en": "Chain of Command"
+      },
+      "synopsis": {
+        "en": "A plane intercepted over the White House and the sudden death of the Vice President destabilize President Jack Ryan's administration. A threat now hangs over the President and those close to him, as he pushes a bill that has made powerful enemies.",
+        "fr": "Un avion intercepté au-dessus de la Maison-Blanche et la mort soudaine du vice-président déstabilisent l'administration du président Jack Ryan. Une menace plane désormais sur le président et ses proches, alors qu'il défend un projet de loi qui fait de puissants mécontents."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2021"
+      },
+      "chrono": 35
+    },
+    {
+      "list_id": "b_u0yoqzfy",
+      "original_language": "en",
+      "titles": {
+        "en": "Zero Hour"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. travels to Seoul to interview a potential recruit for The Campus. What should be a benign trip quickly turns violent, and he may be the one man who can prevent a second Korean War.",
+        "fr": "Jack Ryan Jr. se rend à Séoul pour rencontrer une recrue potentielle de The Campus. Ce voyage sans histoire tourne vite à la violence, et il se retrouve seul en mesure d'empêcher une seconde guerre de Corée."
+      },
+      "authors": [
+        "Don Bentley"
+      ],
+      "releases": {
+        "en": "2022"
+      },
+      "chrono": 36
+    },
+    {
+      "list_id": "b_k22qqux9",
+      "original_language": "en",
+      "titles": {
+        "en": "Red Winter"
+      },
+      "synopsis": {
+        "en": "In 1985, Jack Ryan, a young CIA analyst posted in England, is recalled by his mentor James Greer. An embassy official vanishes in West Germany, a top-secret aircraft crashes in the American Southwest, and Ryan must go behind the Iron Curtain over a possible Soviet defector.",
+        "fr": "En 1985, Jack Ryan, jeune analyste de la CIA en poste en Angleterre, est rappelé par son mentor James Greer. Un fonctionnaire d'ambassade disparaît en Allemagne de l'Ouest, un avion ultrasecret s'écrase dans le sud-ouest américain, et Ryan doit passer derrière le rideau de fer au sujet d'un possible transfuge soviétique."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2022"
+      },
+      "chrono": 37
+    },
+    {
+      "list_id": "b_p8eijqhk",
+      "original_language": "en",
+      "titles": {
+        "en": "Flash Point"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. is chasing a threat that begins as a routine surveillance operation before turning deadly. In the South China Sea, a midair collision between aircraft from rival nations threatens to ignite a regional crisis.",
+        "fr": "Jack Ryan Jr. suit une menace qui commence comme une simple opération de surveillance avant de tourner mal. En mer de Chine méridionale, la collision en vol entre des appareils de deux puissances rivales risque d'embraser toute la région."
+      },
+      "authors": [
+        "Don Bentley"
+      ],
+      "releases": {
+        "en": "2023"
+      },
+      "chrono": 38
+    },
+    {
+      "list_id": "b_bhoph3um",
+      "original_language": "en",
+      "titles": {
+        "en": "Weapons Grade"
+      },
+      "synopsis": {
+        "en": "One night in Texas, Jack Ryan Jr. witnesses what looks like a car accident but turns out to be a professional hit. When he shows up to the meeting the victim was heading for, he is drawn into a small town's dark side and the cold case of a vanished college student.",
+        "fr": "Une nuit au Texas, Jack Ryan Jr. assiste à un accident de la route qui s'avère être un assassinat. Quand il se rend au rendez-vous que la victime devait honorer, il est entraîné dans les dessous d'une petite ville et dans l'affaire classée d'une étudiante disparue."
+      },
+      "authors": [
+        "Don Bentley"
+      ],
+      "releases": {
+        "en": "2023"
+      },
+      "chrono": 39
+    },
+    {
+      "list_id": "b_d3asc2hc",
+      "original_language": "en",
+      "titles": {
+        "en": "Command and Control"
+      },
+      "synopsis": {
+        "en": "Panamanian President Rafael Botero asks his old friend President Jack Ryan for a show of support, and Ryan accepts an invitation to visit the country. A plot against Panama's leaders is brewing, while Russian naval vessels linger near the Canal.",
+        "fr": "Le président panaméen Rafael Botero demande une démonstration de soutien à son vieil ami, le président Jack Ryan, qui accepte de se rendre au Panama. Un complot visant à éliminer les dirigeants du pays se prépare alors, tandis que des navires russes rôdent près du canal."
+      },
+      "authors": [
+        "Marc Cameron"
+      ],
+      "releases": {
+        "en": "2023"
+      },
+      "chrono": 40
+    },
+    {
+      "list_id": "b_1grlkx85",
+      "original_language": "en",
+      "titles": {
+        "en": "Act of Defiance"
+      },
+      "synopsis": {
+        "en": "A rogue Russian nuclear submarine is steaming toward the U.S. East Coast. Some four decades after The Hunt for Red October, President Jack Ryan and his youngest daughter, Katie, race to find it before it is too late.",
+        "fr": "Un sous-marin nucléaire russe passé dans la clandestinité fait route vers la côte est des États-Unis. Quatre décennies après À la poursuite d'Octobre rouge, le président Jack Ryan et sa fille Katie doivent le retrouver avant qu'il ne soit trop tard."
+      },
+      "authors": [
+        "Brian Andrews",
+        "Jeffrey Wilson"
+      ],
+      "releases": {
+        "en": "2024"
+      },
+      "chrono": 41
+    },
+    {
+      "list_id": "b_hy4kiog9",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow State"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. travels to the Vietnamese Highlands to observe Hendley Associates operations, but his helicopter is shot down. With a wounded friend at his side, he must stay one step ahead of a pack of killers.",
+        "fr": "Jack Ryan Jr. se rend dans les hauts plateaux du Vietnam pour surveiller des activités de Hendley Associates, mais son hélicoptère est abattu. Blessé, son ami à ses côtés, il doit rester à l'abri de tueurs lancés à leurs trousses."
+      },
+      "authors": [
+        "M.P. Woodward"
+      ],
+      "releases": {
+        "en": "2024"
+      },
+      "chrono": 42
+    },
+    {
+      "list_id": "b_t6jhevas",
+      "original_language": "en",
+      "titles": {
+        "en": "Defense Protocol"
+      },
+      "synopsis": {
+        "en": "President Jack Ryan faces the threat of a Chinese invasion of Taiwan. Meanwhile Chinese Defense Minister Qin Haiyu tries desperately to stop the plan, and the lives of thousands of service members, including Ryan's own daughter, hang in the balance.",
+        "fr": "Le président Jack Ryan fait face à la menace d'une invasion chinoise de Taïwan. Pendant ce temps, le ministre chinois de la Défense, Qin Haiyu, tente par tous les moyens d'empêcher ce plan, et la vie de la propre fille de Ryan est en jeu."
+      },
+      "authors": [
+        "Brian Andrews",
+        "Jeffrey Wilson"
+      ],
+      "releases": {
+        "en": "2024"
+      },
+      "chrono": 43
+    },
+    {
+      "list_id": "b_fxv4giwm",
+      "original_language": "en",
+      "titles": {
+        "en": "Line of Demarcation"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. travels to Guyana to secure a lucrative deal for Hendley Associates on a massive offshore oil field. The job quickly turns dangerous, pitting The Campus against Russia, corrupt officials and a drug lord.",
+        "fr": "Jack Ryan Jr. se rend au Guyana pour conclure, au nom de Hendley Associates, un contrat sur un immense gisement de pétrole offshore. L'affaire tourne vite au danger : The Campus se retrouve face à la Russie, à des responsables corrompus et à un baron de la drogue."
+      },
+      "authors": [
+        "M.P. Woodward"
+      ],
+      "releases": {
+        "en": "2025"
+      },
+      "chrono": 44
+    },
+    {
+      "list_id": "b_qqeh5053",
+      "original_language": "en",
+      "titles": {
+        "en": "Terminal Velocity"
+      },
+      "synopsis": {
+        "en": "In the disputed mountains of Kashmir, a terrorist cell begins assassinating retired U.S. special operations soldiers. Jack Ryan Jr. and Lisanne, both Campus operators, must stop it and save a comrade.",
+        "fr": "Dans les montagnes disputées du Cachemire, une cellule terroriste se met à assassiner d'anciens membres des forces spéciales américaines. Jack Ryan Jr. et Lisanne, tous deux opérateurs de The Campus, doivent l'arrêter et sauver un camarade."
+      },
+      "authors": [
+        "M.P. Woodward"
+      ],
+      "releases": {
+        "en": "2025"
+      },
+      "chrono": 45
+    },
+    {
+      "list_id": "b_xzwyvzs9",
+      "original_language": "en",
+      "titles": {
+        "en": "Executive Power"
+      },
+      "synopsis": {
+        "en": "In Luanda, Angola, an American intelligence team is killed on a routine mission. Kyle Ryan, the President's youngest son, is the sole survivor, and a military coup follows in which he is held hostage along with others at the U.S. Embassy.",
+        "fr": "À Luanda, en Angola, une équipe de renseignement américaine est massacrée lors d'une mission de routine. Kyle Ryan, le plus jeune fils du président, est l'unique survivant, puis un coup d'État militaire éclate et il est retenu en otage avec d'autres Américains à l'ambassade."
+      },
+      "authors": [
+        "Brian Andrews",
+        "Jeffrey Wilson"
+      ],
+      "releases": {
+        "en": "2025"
+      },
+      "chrono": 46
+    },
+    {
+      "list_id": "b_lxhrpffz",
+      "original_language": "en",
+      "titles": {
+        "en": "Rules of Engagement"
+      },
+      "synopsis": {
+        "en": "The Secretary of Commerce dies in a plane crash in Turkey, and President Jack Ryan doubts it was an accident. The flight was also cover for a CIA extraction. Katie Ryan and her team investigate and find only 15 bodies on a plane that should have carried 16.",
+        "fr": "La secrétaire au Commerce meurt dans un accident d'avion en Turquie, et le président Jack Ryan doute qu'il soit fortuit. Le vol servait aussi de couverture à une opération d'exfiltration de la CIA. Katie Ryan et son équipe enquêtent et ne trouvent que 15 corps pour 16 passagers attendus."
+      },
+      "authors": [
+        "Ward Larsen"
+      ],
+      "releases": {
+        "en": "2026"
+      },
+      "chrono": 47
+    },
+    {
+      "list_id": "b_fm7o3i1l",
+      "original_language": "en",
+      "titles": {
+        "en": "Pressure Depth"
+      },
+      "synopsis": {
+        "en": "Jack Ryan Jr. travels to Guam for a routine insurance job for Hendley Associates. Working with a U.S. Navy dive team, he finds a device on the seafloor long rumored to be a Soviet creation, just as a Chinese special operations team arrives.",
+        "fr": "Jack Ryan Jr. part à Guam pour une mission d'assurance de routine pour Hendley Associates. Avec une équipe de plongeurs de la Navy, il découvre au fond de l'eau un dispositif que la rumeur attribue depuis des années aux Soviétiques, avant l'arrivée d'une équipe d'opérations spéciales chinoises."
+      },
+      "authors": [
+        "Jack Stewart"
+      ],
+      "releases": {
+        "en": "2026"
+      },
+      "chrono": 48
+    },
+    {
+      "list_id": "b_u7e34tu0",
+      "original_language": "en",
+      "titles": {
+        "en": "The Coldest War"
+      },
+      "synopsis": {
+        "en": "Russia plans to melt a passage above the Arctic Circle using nuclear power, letting its ships and submarines move undetected. President Jack Ryan faces a seemingly impossible problem: attacking the Russian icebreakers would be an act of war.",
+        "fr": "La Russie prévoit de faire fondre un passage au-dessus du cercle polaire grâce à l'énergie nucléaire, pour déplacer ses navires et sous-marins sans être détectés. Le président Jack Ryan fait face à un casse-tête : attaquer les brise-glaces russes serait un acte de guerre."
+      },
+      "authors": [
+        "M.P. Woodward"
+      ],
+      "releases": {
+        "en": "2026"
+      },
+      "chrono": 49
+    }
+  ]
+}
