@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atlantis3001.github.io/bibliotheque-lists/schema/series.schema.json",
+  "title": "Book series list",
+  "description": "One book series, as imported by the Bibliothèque app. Unknown keys are allowed: the app keeps them.",
+  "type": "object",
+  "required": ["name", "list_id", "books"],
+  "properties": {
+    "name": { "type": "string", "pattern": "\\S" },
+    "list_id": { "type": "string", "pattern": "^s_[0-9a-z]{8}$" },
+    "books": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/book" } },
+    "id": false,
+    "owned": false,
+    "read": false
+  },
+  "$defs": {
+    "texts": {
+      "description": "Texts keyed by 2-letter language code.",
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "book": {
+      "type": "object",
+      "required": ["list_id", "titles"],
+      "properties": {
+        "list_id": { "type": "string", "pattern": "^b_[0-9a-z]{8}$" },
+        "original_language": { "type": ["string", "null"] },
+        "titles": { "$ref": "#/$defs/texts", "minProperties": 1 },
+        "synopsis": { "$ref": "#/$defs/texts" },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "releases": {
+          "type": "object",
+          "additionalProperties": { "type": "string", "pattern": "^[0-9]{4}(-[0-9]{2}-[0-9]{2})?$" }
+        },
+        "chrono": { "type": ["integer", "null"] },
+        "notes": { "type": "string" },
+        "id": false,
+        "owned": false,
+        "read": false
+      }
+    }
+  }
+}
