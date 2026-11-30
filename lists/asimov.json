@@ -1,0 +1,1101 @@
+{
+  "name": "Isaac Asimov",
+  "list_id": "s_pqr66q1j",
+  "books": [
+    {
+      "list_id": "b_x00s8p24",
+      "original_language": "en",
+      "titles": {
+        "en": "I, Robot",
+        "fr": "Les Robots"
+      },
+      "synopsis": {
+        "en": "Nine stories published between 1940 and 1950, framed as the recollections of Susan Calvin, robopsychologist at U.S. Robots and Mechanical Men, interviewed about her career. The Three Laws of Robotics and puzzling robot behaviour drive tales such as \"Robbie\", \"Liar!\" and \"Runaround\".",
+        "fr": "Neuf nouvelles parues entre 1940 et 1950, présentées comme les souvenirs de la robopsychologue Susan Calvin, de l'US Robots, interrogée sur sa carrière. Les trois lois de la robotique et des robots au comportement déroutant y sont au centre, de « Robbie » à « Menteur ! » en passant par « Cercle vicieux »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1950",
+        "fr": "1967"
+      },
+      "chrono": 1,
+      "notes": "Robots · recueil de nouvelles ; 1re VF dans l'omnibus Le Livre des robots (OPTA, CLA, 1967), 1re éd. séparée J'ai lu 1972"
+    },
+    {
+      "list_id": "b_mqinhvk5",
+      "original_language": "en",
+      "titles": {
+        "en": "The Rest of the Robots",
+        "fr": "Un défilé de robots"
+      },
+      "synopsis": {
+        "en": "Eight robot stories written between 1942 and 1958, none of which appear in I, Robot. Some feature robopsychologist Susan Calvin, others stranger machines: \"Robot AL-76 Goes Astray\", \"First Law\", \"Satisfaction Guaranteed\" and \"Galley Slave\".",
+        "fr": "Huit nouvelles de robots écrites entre 1942 et 1958, qui ne figurent pas dans Les Robots. Certaines mettent en scène la robopsychologue Susan Calvin, d'autres des robots plus étranges : « Le robot AL-76 perd la boussole », « Première Loi », « Satisfaction garantie », « Le Correcteur »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1964",
+        "fr": "1967"
+      },
+      "chrono": 2,
+      "notes": "Robots · recueil de nouvelles ; 1re VF dans l'omnibus Le Livre des robots (OPTA, CLA, 1967), 1re éd. séparée J'ai lu 1974"
+    },
+    {
+      "list_id": "b_amsadqvk",
+      "original_language": "en",
+      "titles": {
+        "en": "The Complete Robot",
+        "fr": "Nous les robots"
+      },
+      "synopsis": {
+        "en": "Asimov's robot short stories gathered in one volume, written between 1939 and 1977 and sorted by kind of machine: non-human, immobile, metallic and humanoid robots, then the Powell and Donovan tales and Susan Calvin's. It includes \"Robbie\", \"Liar!\" and \"The Bicentennial Man\".",
+        "fr": "Les nouvelles de robots d'Asimov rassemblées en un seul volume et classées par types de machines : robots non humains, immobiles, métalliques, humanoïdes, puis les cycles de Powell et Donovan et de Susan Calvin. On y retrouve « Robbie », « Menteur ! » ou « L'Homme bicentenaire »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1982",
+        "fr": "1990"
+      },
+      "chrono": 3,
+      "notes": "Robots · recueil de nouvelles ; en VF uniquement dans l'omnibus Le Grand Livre des robots 1 : Prélude à Trantor (Presses de la Cité, 1990)"
+    },
+    {
+      "list_id": "b_ftoqokwz",
+      "original_language": "en",
+      "titles": {
+        "en": "Robot Dreams",
+        "fr": "Le Robot qui rêvait"
+      },
+      "synopsis": {
+        "en": "A 1986 collection built around its new title story, in which Susan Calvin meets a robot with disturbing dreams. The other stories were already published and mix robots and giant computers, among them \"Sally\", \"The Last Question\" and \"The Ugly Little Boy\".",
+        "fr": "Dix-neuf nouvelles autour de « Le Robot qui rêvait », texte écrit pour l'occasion, où Susan Calvin rencontre un robot aux rêves inquiétants. Le reste, déjà publié, mêle robots et ordinateurs géants : « Sally », « La Dernière Question », « Le Petit Garçon très laid »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1986",
+        "fr": "1988"
+      },
+      "chrono": 4,
+      "notes": "Robots · recueil de nouvelles (robots et hors robots)"
+    },
+    {
+      "list_id": "b_8z4sjv71",
+      "original_language": "en",
+      "titles": {
+        "en": "The Caves of Steel",
+        "fr": "Les Cavernes d'acier"
+      },
+      "synopsis": {
+        "en": "On an overcrowded Earth whose eight billion people live in vast domed cities, police detective Elijah Baley investigates the murder of a Spacer. He is made to work with R. Daneel Olivaw, a robot that looks entirely human and that he distrusts.",
+        "fr": "Sur une Terre surpeuplée, où huit milliards d'humains vivent dans de gigantesques villes sous dôme, l'inspecteur Elijah Baley enquête sur le meurtre d'un Spatien. Il doit faire équipe avec R. Daneel Olivaw, un robot à l'apparence humaine qu'il regarde avec méfiance."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1954",
+        "fr": "1956"
+      },
+      "chrono": 5,
+      "notes": "Robots · roman (Elijah Baley 1) ; paru en feuilleton dans Galaxie en 1954 sous le titre Les Villes d'acier"
+    },
+    {
+      "list_id": "b_ybtsvb78",
+      "original_language": "en",
+      "titles": {
+        "en": "The Naked Sun",
+        "fr": "Face aux feux du soleil"
+      },
+      "synopsis": {
+        "en": "Elijah Baley is sent to Solaria, a Spacer world of twenty thousand people who live apart from one another, served by a multitude of robots. He must solve the murder of a prominent fetologist, once again partnered with R. Daneel Olivaw.",
+        "fr": "Elijah Baley est envoyé sur Solaria, un monde spatien où vingt mille habitants vivent isolés les uns des autres, servis par une multitude de robots. Il doit y éclaircir le meurtre d'un éminent fœtologue, de nouveau en compagnie de R. Daneel Olivaw."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1957",
+        "fr": "1961"
+      },
+      "chrono": 6,
+      "notes": "Robots · roman (Elijah Baley 2) ; 1re VF dans la revue Satellite (1961)"
+    },
+    {
+      "list_id": "b_n2y0rwfc",
+      "original_language": "en",
+      "titles": {
+        "en": "The Robots of Dawn",
+        "fr": "Les Robots de l'aube"
+      },
+      "synopsis": {
+        "en": "On the Spacer world of Aurora, Elijah Baley is summoned to investigate the destruction of the mind of a humaniform robot, R. Jander Panell. Its designer Han Fastolfe is the only person able to have done it, yet he denies it. R. Daneel Olivaw and R. Giskard assist Baley.",
+        "fr": "Sur Aurora, monde spatien, Elijah Baley est appelé pour enquêter sur la destruction du cerveau d'un robot humaniforme, R. Jander Panell. Son concepteur, Han Fastolfe, est le seul à pouvoir en être l'auteur, mais il nie. R. Daneel Olivaw et R. Giskard accompagnent Baley."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1983",
+        "fr": "1984"
+      },
+      "chrono": 7,
+      "notes": "Robots · roman (Elijah Baley 3)"
+    },
+    {
+      "list_id": "b_s30mycm4",
+      "original_language": "en",
+      "titles": {
+        "en": "Robots and Empire",
+        "fr": "Les Robots et l'Empire"
+      },
+      "synopsis": {
+        "en": "Two centuries after Elijah Baley's death, Earth people, now called Settlers, are spreading across the Galaxy, while Gladia, the Spacer who knew him, still lives on Aurora with her robots R. Giskard Reventlov and R. Daneel Olivaw. Solaria has meanwhile been emptied of its human inhabitants.",
+        "fr": "Deux siècles après la mort d'Elijah Baley, les Terriens, devenus Colons, s'étendent dans la Galaxie tandis que Gladia, la Spatienne qui l'a connu, vit toujours sur Aurora avec ses robots R. Giskard Reventlov et R. Daneel Olivaw. Solaria, elle, a été désertée par ses habitants."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1985",
+        "fr": "1986"
+      },
+      "chrono": 8,
+      "notes": "Robots · roman"
+    },
+    {
+      "list_id": "b_gqjfpt0k",
+      "original_language": "en",
+      "titles": {
+        "en": "The Currents of Space",
+        "fr": "Les Courants de l'espace"
+      },
+      "synopsis": {
+        "en": "In a Galaxy where Trantor is expanding and the planet Sark exploits Florina for kyrt, a precious fibre, Rik, a man with severe amnesia who seems feeble-minded, slowly begins to remember his past and is drawn into a political crisis.",
+        "fr": "Dans un monde où la planète Sark exploite Florina pour le kyrt, une fibre très précieuse, et où Trantor étend son emprise sur la Galaxie, Rik, un homme amnésique et en apparence simple d'esprit, retrouve peu à peu la mémoire et se retrouve au cœur d'une crise politique."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1952",
+        "fr": "1967"
+      },
+      "chrono": 9,
+      "notes": "Empire · roman"
+    },
+    {
+      "list_id": "b_p7s1m44s",
+      "original_language": "en",
+      "titles": {
+        "en": "The Stars, Like Dust",
+        "fr": "Tyrann"
+      },
+      "synopsis": {
+        "en": "Biron Farrill, a student on Earth, learns that his father, a nobleman of the Nebula Kingdoms, has been arrested by the Tyranni, who rule fifty worlds. Now in danger himself, he sets out in search of a secret rebellion, in company with a young noblewoman on the run.",
+        "fr": "Biron Farrill, étudiant sur Terre, apprend que son père, un grand seigneur des Royaumes de la Nébuleuse, a été arrêté par les Tyranni, qui dominent cinquante mondes. Menacé à son tour, il part à la recherche d'une rébellion secrète, avec une jeune noble en fuite."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1951",
+        "fr": "1973"
+      },
+      "chrono": 10,
+      "notes": "Empire · roman ; parfois titré Poussière d'étoiles"
+    },
+    {
+      "list_id": "b_qrptw3bh",
+      "original_language": "en",
+      "titles": {
+        "en": "Pebble in the Sky",
+        "fr": "Cailloux dans le ciel"
+      },
+      "synopsis": {
+        "en": "Joseph Schwartz, a retired tailor from Chicago, is flung tens of thousands of years into the future by a laboratory accident. On a radioactive Earth looked down on by the Galactic Empire, unable to understand the language, he is drawn into local political tensions.",
+        "fr": "Joseph Schwartz, tailleur retraité de Chicago, est projeté par un accident de laboratoire à des dizaines de milliers d'années dans le futur. Sur une Terre radioactive et méprisée par l'Empire galactique, il ne comprend pas la langue et se retrouve au cœur de tensions politiques."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1950",
+        "fr": "1953"
+      },
+      "chrono": 11,
+      "notes": "Empire · roman"
+    },
+    {
+      "list_id": "b_hurmebv5",
+      "original_language": "en",
+      "titles": {
+        "en": "Prelude to Foundation",
+        "fr": "Prélude à Fondation"
+      },
+      "synopsis": {
+        "en": "On Trantor, capital of the Galactic Empire, mathematician Hari Seldon presents a paper suggesting that the future might be predicted: psychohistory. Emperor Cleon I takes an interest, and Seldon has to go on the run, helped by the journalist Chetter Hummin and the historian Dors Venabili.",
+        "fr": "Sur Trantor, capitale de l'Empire galactique, le mathématicien Hari Seldon présente une théorie qui pourrait prédire l'avenir : la psychohistoire. L'empereur Cléon Ier s'y intéresse, et Seldon doit fuir, aidé par le journaliste Chetter Hummin et l'historienne Dors Venabili."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1988",
+        "fr": "1989"
+      },
+      "chrono": 12,
+      "notes": "Fondation · roman (préquelle 1)"
+    },
+    {
+      "list_id": "b_bhp9pnc1",
+      "original_language": "en",
+      "titles": {
+        "en": "Forward the Foundation",
+        "fr": "L'Aube de Fondation"
+      },
+      "synopsis": {
+        "en": "Eight years after Prelude to Foundation, Hari Seldon, living on Trantor, works to turn psychohistory from a theory into a usable science. He is drawn into the political struggles of Emperor Cleon I's last years, with Dors Venabili at his side.",
+        "fr": "Huit ans après les événements de Prélude à Fondation, Hari Seldon, installé sur Trantor, s'efforce de transformer la psychohistoire en science applicable. Il se trouve mêlé aux luttes politiques de la fin du règne de Cléon Ier, avec Dors Venabili à ses côtés."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "1993"
+      },
+      "chrono": 13,
+      "notes": "Fondation · roman (préquelle 2)"
+    },
+    {
+      "list_id": "b_u8imczit",
+      "original_language": "en",
+      "titles": {
+        "en": "Foundation",
+        "fr": "Fondation"
+      },
+      "synopsis": {
+        "en": "Hari Seldon, the creator of psychohistory, predicts the fall of the Galactic Empire. He is exiled with a group of scholars to Terminus, a remote planet, where the Foundation is set up to preserve humanity's knowledge. The book follows its early decades in five linked stories.",
+        "fr": "Hari Seldon, créateur de la psychohistoire, prévoit la chute de l'Empire galactique. Exilé avec des savants sur Terminus, planète lointaine, il y établit la Fondation, chargée de préserver le savoir de l'humanité. Le livre en raconte les débuts en cinq récits."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1951",
+        "fr": "1957"
+      },
+      "chrono": 14,
+      "notes": "Fondation · roman (trilogie 1)"
+    },
+    {
+      "list_id": "b_e9tif8zq",
+      "original_language": "en",
+      "titles": {
+        "en": "Foundation and Empire",
+        "fr": "Fondation et Empire"
+      },
+      "synopsis": {
+        "en": "Two episodes in the history of the now powerful Foundation. In the first, Bel Riose, an Imperial general governing Siwenna, comes to see the Foundation as a threat and goes to war with it. In the second part, \"The Mule\", a new adversary appears in its path.",
+        "fr": "Deux récits de l'histoire de la Fondation, désormais puissante : le général impérial Bel Riose, gouverneur de Siwenna, la considère comme une menace et lui déclare la guerre. La seconde partie, « Le Mulet », voit surgir un nouvel adversaire sur son chemin."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1952",
+        "fr": "1965"
+      },
+      "chrono": 15,
+      "notes": "Fondation · roman (trilogie 2) ; 1re VF dans l'omnibus OPTA CLA n° 1 (1965), 1re éd. séparée Denoël 1966"
+    },
+    {
+      "list_id": "b_aiqtq35w",
+      "original_language": "en",
+      "titles": {
+        "en": "Second Foundation",
+        "fr": "Seconde Fondation"
+      },
+      "synopsis": {
+        "en": "The Mule searches for the Second Foundation, which is known to exist although nobody knows where, intending to destroy it. The second part follows the Foundation itself as it launches its own search for this hidden counterpart.",
+        "fr": "Le Mulet cherche la Seconde Fondation, dont l'existence est connue sans que personne sache où elle se cache, avec l'intention de la détruire. La seconde partie suit la Fondation qui la cherche à son tour, de crainte de dépendre d'elle."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1953",
+        "fr": "1965"
+      },
+      "chrono": 16,
+      "notes": "Fondation · roman (trilogie 3) ; 1re VF dans l'omnibus OPTA CLA n° 1 (1965), 1re éd. séparée Denoël 1966"
+    },
+    {
+      "list_id": "b_81m6y2cw",
+      "original_language": "en",
+      "titles": {
+        "en": "Foundation's Edge",
+        "fr": "Fondation foudroyée"
+      },
+      "synopsis": {
+        "en": "Five centuries after its founding, the Foundation is led by Harla Branno, Mayor of Terminus. Councilman Golan Trevize, who believes the Second Foundation still exists, is sent to find it with the historian Janov Pelorat aboard an advanced ship.",
+        "fr": "Cinq siècles après sa fondation, la Fondation est dirigée par la maire de Terminus, Harla Branno. Le conseiller Golan Trevize, convaincu que la Seconde Fondation existe encore, est envoyé à sa recherche avec l'historien Janov Pelorat, dans un vaisseau perfectionné."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1982",
+        "fr": "1983"
+      },
+      "chrono": 17,
+      "notes": "Fondation · roman (suite 1)"
+    },
+    {
+      "list_id": "b_gijynvpt",
+      "original_language": "en",
+      "titles": {
+        "en": "Foundation and Earth",
+        "fr": "Terre et Fondation"
+      },
+      "synopsis": {
+        "en": "Golan Trevize, Janov Pelorat and Bliss of the planet Gaia set out to find Earth, the legendary home world of humanity. Their journey takes them from planet to planet, from Comporellon to old Spacer worlds such as Aurora and Solaria.",
+        "fr": "Golan Trevize, Janov Pelorat et Bliss, de la planète Gaia, partent à la recherche de la Terre, monde d'origine légendaire de l'humanité. Leur voyage les mène de planète en planète, de Comporellon aux anciens mondes spatiens, comme Aurora et Solaria."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1986",
+        "fr": "1987"
+      },
+      "chrono": 18,
+      "notes": "Fondation · roman (suite 2)"
+    },
+    {
+      "list_id": "b_m3n3fmga",
+      "original_language": "en",
+      "titles": {
+        "en": "David Starr, Space Ranger",
+        "fr": "Les Poisons de Mars"
+      },
+      "synopsis": {
+        "en": "David Starr, a young biophysicist working for the Council of Science, investigates deadly poisonings traced to produce imported from Mars. Going undercover on the red planet, he meets Bigman Jones, a young Martian who becomes his sidekick.",
+        "fr": "David Starr, jeune biophysicien au service du Conseil de la Science, enquête sur des empoisonnements mortels causés par des produits importés de Mars. Infiltré sur la planète rouge, il y rencontre Bigman Jones, un jeune Martien devenu son compagnon d'aventures."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1952",
+        "fr": "1954"
+      },
+      "chrono": 19,
+      "notes": "Lucky Starr · roman (signé Paul French) ; 1re VF sous le titre Sur la planète rouge (Fleuve noir, 1954), puis Jim Spark, le chasseur d'étoiles (Bibliothèque verte, 1977)"
+    },
+    {
+      "list_id": "b_5iia8pwi",
+      "original_language": "en",
+      "titles": {
+        "en": "Lucky Starr and the Pirates of the Asteroids",
+        "fr": "Les Pirates des astéroïdes"
+      },
+      "synopsis": {
+        "en": "Pirates based in the asteroid belt are capturing Earth's ships. Lucky Starr, who has a personal reason to hate them, lets himself be captured so as to infiltrate their hideout, using a plan he has deliberately leaked to them.",
+        "fr": "Des pirates basés dans la ceinture d'astéroïdes s'emparent des vaisseaux de la Terre. Lucky Starr, qui a une raison personnelle de les haïr, se laisse capturer pour infiltrer leur repaire, avec un plan qu'il a lui-même laissé fuiter."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1953",
+        "fr": "1978"
+      },
+      "chrono": 20,
+      "notes": "Lucky Starr · roman (signé Paul French) ; 1re VF sous le titre Jim Spark et les Écumeurs de l'espace (Bibliothèque verte, 1978)"
+    },
+    {
+      "list_id": "b_9l5k70qp",
+      "original_language": "en",
+      "titles": {
+        "en": "Lucky Starr and the Oceans of Venus",
+        "fr": "Les Océans de Vénus"
+      },
+      "synopsis": {
+        "en": "Lucky Starr and his sidekick Bigman Jones head for Venus, where his old roommate Lou Evans is under suspicion of corruption. On this ocean-covered planet, colonists have been showing bizarre behaviour, often followed by amnesia.",
+        "fr": "Lucky Starr et son compagnon Bigman Jones partent pour Vénus, où son ancien camarade Lou Evans est soupçonné de corruption. Sur cette planète couverte d'océans, des colons ont de curieux accès de comportement étrange, souvent suivis d'amnésie."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1954",
+        "fr": "1978"
+      },
+      "chrono": 21,
+      "notes": "Lucky Starr · roman (signé Paul French) ; 1re VF sous le titre Jim Spark et la Cité sous la mer (Bibliothèque verte, 1978)"
+    },
+    {
+      "list_id": "b_ion3pifz",
+      "original_language": "en",
+      "titles": {
+        "en": "The End of Eternity",
+        "fr": "La Fin de l'Éternité"
+      },
+      "synopsis": {
+        "en": "The Eternals, members of the organisation Eternity, live outside time and alter humanity's history, century after century, for its supposed good. Andrew Harlan, a Technician who carries out these changes, finds his mission upended by a personal encounter.",
+        "fr": "Les Éternels, membres de l'organisation Éternité, vivent hors du temps et modifient l'histoire de l'humanité siècle après siècle pour son bien. Andrew Harlan, un Technicien chargé de ces modifications, y voit sa mission bouleversée par une rencontre."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1955",
+        "fr": "1967"
+      },
+      "chrono": 22,
+      "notes": "Hors cycle · roman (liens ténus avec l'univers de Fondation)"
+    },
+    {
+      "list_id": "b_fch7elf7",
+      "original_language": "en",
+      "titles": {
+        "en": "The Martian Way and Other Stories",
+        "fr": "La Voie martienne"
+      },
+      "synopsis": {
+        "en": "Four stories from the early 1950s: \"The Martian Way\", \"Youth\", \"The Deep\" and \"Sucker Bait\". They are set on Mars, in space or on distant worlds, dealing with settling the solar system and with exploration.",
+        "fr": "Quatre récits des années 1950 : « La Voie martienne », « Ah ! Jeunesse », « Les Profondeurs » et « L'Attrape-nigaud ». Ils se déroulent sur Mars, dans l'espace ou sur des mondes lointains, entre colonisation du système solaire et explorations."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1955",
+        "fr": "1978"
+      },
+      "chrono": 23,
+      "notes": "Hors cycle · recueil de nouvelles"
+    },
+    {
+      "list_id": "b_lu6hh598",
+      "original_language": "en",
+      "titles": {
+        "en": "Lucky Starr and the Big Sun of Mercury",
+        "fr": "La Fournaise de Mercure"
+      },
+      "synopsis": {
+        "en": "Lucky Starr and Bigman Jones are sent to the observatory at Mercury's north pole, where Project Light, a scheme to transmit the Sun's energy, is suffering repeated accidents. They must make sense of the rivalries among the people at the station.",
+        "fr": "Lucky Starr et Bigman Jones sont envoyés à l'observatoire du pôle nord de Mercure, où le projet Lumière, destiné à transmettre l'énergie du Soleil, est victime d'accidents à répétition. Il leur faut démêler les rivalités entre les membres de la station."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1956",
+        "fr": "1979"
+      },
+      "chrono": 24,
+      "notes": "Lucky Starr · roman (signé Paul French) ; 1re VF sous le titre Jim Spark et le Projet Lumière (Bibliothèque verte, 1979) ; titre actuel dans l'omnibus David Starr justicier de l'espace (Lefrancq, 1993)"
+    },
+    {
+      "list_id": "b_4a7y5sr7",
+      "original_language": "en",
+      "titles": {
+        "en": "Earth Is Room Enough",
+        "fr": "Espace vital"
+      },
+      "synopsis": {
+        "en": "Fifteen stories and two comic poems published in the 1950s, picked because they stay on Earth rather than wander the Galaxy. Among them: \"Living Space\" on overcrowding, \"The Dead Past\" on viewing history, and \"Satisfaction Guaranteed\" on robots.",
+        "fr": "Treize nouvelles, pour l'essentiel des années 1950, dont « Espace vital », sur la surpopulation, « Les Cendres du passé », sur l'observation du passé, et « Satisfaction garantie », sur les robots. Le recueil français diffère de l'original américain."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1957",
+        "fr": "1976"
+      },
+      "chrono": 25,
+      "notes": "Hors cycle · recueil de nouvelles"
+    },
+    {
+      "list_id": "b_loiz7xaj",
+      "original_language": "en",
+      "titles": {
+        "en": "Lucky Starr and the Moons of Jupiter",
+        "fr": "Les Lunes de Jupiter"
+      },
+      "synopsis": {
+        "en": "A secret anti-gravity drive project is under way on Jupiter IX, but its information is leaking to the Sirians, enemies of Earth. Lucky Starr and Bigman Jones are sent there, with a V-frog, to find out who is the traitor.",
+        "fr": "Un projet secret de moteur antigravité est en cours sur Jupiter IX, mais ses informations fuient vers les Siriens, ennemis de la Terre. Lucky Starr et Bigman Jones y sont envoyés, avec un V-frog, pour découvrir qui trahit."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1957",
+        "fr": "1993"
+      },
+      "chrono": 26,
+      "notes": "Lucky Starr · roman (signé Paul French) ; en VF uniquement dans l'omnibus David Starr justicier de l'espace (Lefrancq, 1993)"
+    },
+    {
+      "list_id": "b_4wif3xgd",
+      "original_language": "en",
+      "titles": {
+        "en": "Lucky Starr and the Rings of Saturn",
+        "fr": "Les Anneaux de Saturne"
+      },
+      "synopsis": {
+        "en": "Jack Dorrance, head of a Sirian spy ring uncovered by Lucky Starr, has escaped from Earth. Starr and Bigman Jones follow him to the Saturn system, where the Sirians have just founded a colony on Titan and claimed it for themselves.",
+        "fr": "Jack Dorrance, chef d'un réseau d'espions siriens démasqué par Lucky Starr, s'est évadé. Starr et Bigman Jones le suivent jusqu'au système de Saturne, où les Siriens viennent d'installer une colonie sur Titan et de la revendiquer."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1958",
+        "fr": "1993"
+      },
+      "chrono": 27,
+      "notes": "Lucky Starr · roman (signé Paul French) ; en VF uniquement dans l'omnibus David Starr justicier de l'espace (Lefrancq, 1993)"
+    },
+    {
+      "list_id": "b_baqncssc",
+      "original_language": "en",
+      "titles": {
+        "en": "Nine Tomorrows",
+        "fr": "L'avenir commence demain"
+      },
+      "synopsis": {
+        "en": "Nine stories and two comic poems first published between 1956 and 1958, including \"Profession\", \"The Feeling of Power\", \"The Last Question\" and \"The Ugly Little Boy\", the last two among Asimov's own favourites.",
+        "fr": "Onze textes de 1956 à 1959, dont deux poèmes comiques et neuf nouvelles, parmi lesquelles « Profession », « Sept fois neuf... », « L'Ultime Question » et « L'Affreux Petit Garçon », deux des préférées d'Asimov lui-même."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1959",
+        "fr": "1978"
+      },
+      "chrono": 28,
+      "notes": "Hors cycle · recueil de nouvelles"
+    },
+    {
+      "list_id": "b_z6wq2k16",
+      "original_language": "en",
+      "titles": {
+        "en": "Fantastic Voyage",
+        "fr": "Le Voyage fantastique"
+      },
+      "synopsis": {
+        "en": "To save a scientist who defected to the West, now in a coma after an assassination attempt, a team of specialists is shrunk to microscopic size aboard the submarine Proteus. They have one hour inside his body to reach a blood clot in his brain.",
+        "fr": "Pour sauver un savant passé à l'Ouest, victime d'un attentat et plongé dans le coma, une équipe de spécialistes est miniaturisée à bord du sous-marin Proteus. Ils ont une heure pour l'injecter dans son sang et atteindre un caillot au cerveau."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1966",
+        "fr": "1972"
+      },
+      "chrono": 29,
+      "notes": "Hors cycle · roman (novélisation du film de 1966)"
+    },
+    {
+      "list_id": "b_dfsukc97",
+      "original_language": "en",
+      "titles": {
+        "en": "Asimov's Mysteries",
+        "fr": "Histoires mystérieuses (1)"
+      },
+      "synopsis": {
+        "en": "Eight science-fiction mysteries, among them \"The Singing Bell\" and \"The Talking Stone\" (both Wendell Urth stories), \"I'm in Marsport Without Hilda\" and \"Marooned off Vesta\", Asimov's first published story, from 1939. Each comes with an introduction by the author.",
+        "fr": "Huit nouvelles mêlant science-fiction et énigme policière, dont « Chante-cloche », « La Pierre parlante », « À Port Mars sans Hilda » et « Au large de Vesta », le tout premier texte publié d'Asimov, en 1939. Chacune est introduite par l'auteur."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1968",
+        "fr": "1969"
+      },
+      "chrono": 30,
+      "notes": "Hors cycle · recueil de nouvelles (énigmes SF) ; VO scindée en 2 volumes VF ; intégrale Folio SF 2002"
+    },
+    {
+      "list_id": "b_9luo4rqv",
+      "original_language": "en",
+      "titles": {
+        "en": "Asimov's Mysteries",
+        "fr": "Histoires mystérieuses (2)"
+      },
+      "synopsis": {
+        "en": "Six science-fiction mysteries from the 1950s and 1960s: \"The Dying Night\", \"The Dust of Death\", \"Obituary\", \"Star Light\", \"The Key\" and \"The Billiard Ball\". The puzzles are set among scientists, in space and on other worlds.",
+        "fr": "Six nouvelles d'énigmes de science-fiction, des années 1950 et 1960 : « Mortelle est la nuit », « La poussière qui tue », « Le Carnet noir », « La Bonne Étoile », « La Clef » et « La Boule de billard »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1968",
+        "fr": "1969"
+      },
+      "chrono": 31,
+      "notes": "Hors cycle · recueil de nouvelles (énigmes SF) ; VO scindée en 2 volumes VF ; intégrale Folio SF 2002"
+    },
+    {
+      "list_id": "b_ldsqkel5",
+      "original_language": "en",
+      "titles": {
+        "en": "Nightfall and Other Stories",
+        "fr": "Quand les ténèbres viendront"
+      },
+      "synopsis": {
+        "en": "First part of Nightfall and Other Stories, with four stories: \"Nightfall\", the 1941 tale of a world without night, then \"Green Patches\", \"Hostess\" and \"Breeds There a Man...?\". Asimov introduces each one.",
+        "fr": "Premier tiers de Nightfall and Other Stories : quatre nouvelles, dont « Quand les ténèbres viendront », écrite en 1941 sur une planète sans nuit, puis « Taches vertes », « Hôtesse » et « Y a-t-il un homme en incubation... ? »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1969",
+        "fr": "1970"
+      },
+      "chrono": 32,
+      "notes": "Hors cycle · recueil de nouvelles ; 1er des 3 volumes VF tirés de Nightfall and Other Stories ; intégrale Denoël (Lunes d'encre) 2014"
+    },
+    {
+      "list_id": "b_69ytqf85",
+      "original_language": "en",
+      "titles": {
+        "en": "Nightfall and Other Stories",
+        "fr": "L'amour, vous connaissez ?"
+      },
+      "synopsis": {
+        "en": "Second part of Nightfall and Other Stories, seven stories from the 1950s and early 1960s, including \"C-Chute\", \"Sally\", \"It's Such a Beautiful Day\" and \"What Is This Thing Called Love?\", each with a short introduction by Asimov.",
+        "fr": "Deuxième tiers de Nightfall and Other Stories : sept nouvelles des années 1950 et du début des années 1960, dont « Vide-c », « Sally », « Quelle belle journée ! » et « L'amour, vous connaissez ? », chacune présentée par Asimov."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1969",
+        "fr": "1970"
+      },
+      "chrono": 33,
+      "notes": "Hors cycle · recueil de nouvelles ; 2e des 3 volumes VF tirés de Nightfall and Other Stories"
+    },
+    {
+      "list_id": "b_uthnp3ij",
+      "original_language": "en",
+      "titles": {
+        "en": "Nightfall and Other Stories",
+        "fr": "Jusqu'à la quatrième génération"
+      },
+      "synopsis": {
+        "en": "Last part of Nightfall and Other Stories, nine stories from 1953 to 1967, including \"Flies\", \"Unto the Fourth Generation\", \"The Machine That Won the War\" and \"Segregationist\", each with a short introduction by Asimov.",
+        "fr": "Dernier tiers de Nightfall and Other Stories : neuf nouvelles de 1953 à 1967, dont « Les Mouches », « Jusqu'à la quatrième génération », « La Machine qui gagna la guerre » et « Ségrégationniste », chacune présentée par Asimov."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1969",
+        "fr": "1979"
+      },
+      "chrono": 34,
+      "notes": "Hors cycle · recueil de nouvelles ; 3e des 3 volumes VF tirés de Nightfall and Other Stories"
+    },
+    {
+      "list_id": "b_4yg5dcbc",
+      "original_language": "en",
+      "titles": {
+        "en": "The Early Asimov",
+        "fr": "Dangereuse Callisto"
+      },
+      "synopsis": {
+        "en": "First of four French volumes drawn from The Early Asimov: eight early stories (1939-1942) written when Asimov was starting out, including \"The Callistan Menace\", \"Ring Around the Sun\" and \"Homo Sol\".",
+        "fr": "Premier de quatre volumes tirés de The Early Asimov : huit récits des débuts d'Asimov (1939-1942), dont « Dangereuse Callisto », « Dans l'orbite du Soleil » et « Homo Sol », accompagnés de commentaires de l'auteur."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1972",
+        "fr": "1974"
+      },
+      "chrono": 35,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 4 volumes VF tirés de The Early Asimov ; intégrale Période d'essai (Folio SF, 2016)"
+    },
+    {
+      "list_id": "b_f1wni1hs",
+      "original_language": "en",
+      "titles": {
+        "en": "The Early Asimov",
+        "fr": "Noël sur Ganymède"
+      },
+      "synopsis": {
+        "en": "Second French volume drawn from The Early Asimov: seven early stories (1940-1950) including \"Half-Breeds on Venus\", \"Heredity\" and \"Christmas on Ganymede\". \"The Imaginary\" already introduces psychohistory.",
+        "fr": "Deuxième volume tiré de The Early Asimov : sept récits de jeunesse (1940-1950) dont « Des sang-mêlé sur Vénus », « Hérédité » et « Noël sur Ganymède ». « Une donnée imaginaire » y introduit déjà la psychohistoire."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1972",
+        "fr": "1974"
+      },
+      "chrono": 36,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 4 volumes VF tirés de The Early Asimov ; intégrale Période d'essai (Folio SF, 2016)"
+    },
+    {
+      "list_id": "b_wnl320hb",
+      "original_language": "en",
+      "titles": {
+        "en": "The Early Asimov",
+        "fr": "Chrono-minets"
+      },
+      "synopsis": {
+        "en": "Third French volume drawn from The Early Asimov: six stories from 1941 to 1964, among them \"Super-Neutron\", \"Not Final!\", \"Time Pussy\" and \"Death Sentence\", with Asimov's autobiographical commentary.",
+        "fr": "Troisième volume tiré de The Early Asimov : six récits de 1941 à 1964 dont « Super-Neutron », « Non définitif ! », « Chrono-minets » et « Arrêt de mort », avec les commentaires autobiographiques d'Asimov."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1972",
+        "fr": "1975"
+      },
+      "chrono": 37,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 4 volumes VF tirés de The Early Asimov ; intégrale Période d'essai (Folio SF, 2016)"
+    },
+    {
+      "list_id": "b_4rcl25k0",
+      "original_language": "en",
+      "titles": {
+        "en": "The Early Asimov",
+        "fr": "La Mère des mondes"
+      },
+      "synopsis": {
+        "en": "Last French volume drawn from The Early Asimov: five stories written between 1945 and 1949, including \"Blind Alley\", \"The Endochronic Properties of Resublimated Thiotimoline\" and \"Mother Earth\", with Asimov's commentary.",
+        "fr": "Dernier volume tiré de The Early Asimov : cinq récits parus entre 1945 et 1949, dont « Cul-de-sac », « Les Propriétés endochroniques de la thiotimoline resublimée » et « La Mère des mondes »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1972",
+        "fr": "1975"
+      },
+      "chrono": 38,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 4 volumes VF tirés de The Early Asimov ; intégrale Période d'essai (Folio SF, 2016)"
+    },
+    {
+      "list_id": "b_3j4xq00v",
+      "original_language": "en",
+      "titles": {
+        "en": "The Gods Themselves",
+        "fr": "Les Dieux eux-mêmes"
+      },
+      "synopsis": {
+        "en": "In the late 21st century, humanity draws abundant energy from an exchange of matter with a parallel universe. A young physicist, Peter Lamont, comes to doubt that this device is safe, whatever its celebrated discoverer claims.",
+        "fr": "À la fin du XXIe siècle, l'humanité tire une énergie abondante d'un échange de matière avec un univers parallèle. Le jeune physicien Peter Lamont se met à douter de la sûreté de ce dispositif, que son découvreur présente comme un bienfait."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1972",
+        "fr": "1973"
+      },
+      "chrono": 39,
+      "notes": "Hors cycle · roman"
+    },
+    {
+      "list_id": "b_8tqc18e6",
+      "original_language": "en",
+      "titles": {
+        "en": "Buy Jupiter and Other Stories",
+        "fr": "Flûte, flûte et flûtes !"
+      },
+      "synopsis": {
+        "en": "First of two French volumes drawn from Buy Jupiter and Other Stories: ten stories from 1950 to 1957, including \"Darwinian Pool Room\", \"Button, Button\" and \"Each an Explorer\", each introduced by Asimov himself.",
+        "fr": "Premier de deux volumes tirés de Buy Jupiter and Other Stories : dix nouvelles de 1950 à 1957, dont « Le Billard darwinien », « Flûte, flûte et flûtes ! » et « Tous des explorateurs », chacune présentée par Asimov lui-même."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1975",
+        "fr": "1977"
+      },
+      "chrono": 40,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 2 volumes VF tirés de Buy Jupiter and Other Stories"
+    },
+    {
+      "list_id": "b_fskyi78v",
+      "original_language": "en",
+      "titles": {
+        "en": "Buy Jupiter and Other Stories",
+        "fr": "Cher Jupiter"
+      },
+      "synopsis": {
+        "en": "Second of two French volumes drawn from Buy Jupiter and Other Stories: fourteen stories from 1957 to 1973 including \"Buy Jupiter\", \"A Statue for Father\" and \"Thiotimoline to the Stars\", with Asimov's autobiographical commentary.",
+        "fr": "Second volume tiré de Buy Jupiter and Other Stories : quatorze nouvelles de 1957 à 1973 dont « Cher Jupiter », « Une statue pour père » et « Thiotimoline vers les étoiles », avec les commentaires autobiographiques d'Asimov."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1975",
+        "fr": "1977"
+      },
+      "chrono": 41,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 2 volumes VF tirés de Buy Jupiter and Other Stories"
+    },
+    {
+      "list_id": "b_uibcqcoh",
+      "original_language": "en",
+      "titles": {
+        "en": "The Heavenly Host",
+        "fr": "L'Invité du ciel"
+      },
+      "synopsis": {
+        "en": "Just before Christmas, Jonathan arrives on the planet Anderson Two, where he is warned about the dangerous natives. An accidental encounter with one of them shows him they are friendly. A short Christmas tale for young readers.",
+        "fr": "Peu avant Noël, Jonathan arrive sur la planète Anderson Deux, où on le met en garde contre les habitants. Une rencontre fortuite avec l'un d'eux lui montre qu'ils sont pacifiques. Un récit de Noël de science-fiction pour la jeunesse."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1975",
+        "fr": "1983"
+      },
+      "chrono": 42,
+      "notes": "Hors cycle · roman jeunesse"
+    },
+    {
+      "list_id": "b_uy8lv5kr",
+      "original_language": "en",
+      "titles": {
+        "en": "The Bicentennial Man and Other Stories",
+        "fr": "L'Homme bicentenaire"
+      },
+      "synopsis": {
+        "en": "Eleven stories and a poem written between 1966 and 1976, many about robots: \"The Bicentennial Man\", \"Feminine Intuition\" and \"The Tercentenary Incident\". It also has \"The Life and Times of Multivac\", on the giant computer.",
+        "fr": "Douze textes, de 1966 à 1976, dont plusieurs histoires de robots : « L'Homme bicentenaire », « Intuition féminine » et « L'Incident du tricentenaire ». S'y ajoute « La Vie et les Œuvres de Multivac », sur l'ordinateur géant."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1976",
+        "fr": "1978"
+      },
+      "chrono": 43,
+      "notes": "Hors cycle · recueil de nouvelles"
+    },
+    {
+      "list_id": "b_vhjsdbxg",
+      "original_language": "en",
+      "titles": {
+        "en": "The Winds of Change and Other Stories",
+        "fr": "Au prix du papyrus"
+      },
+      "synopsis": {
+        "en": "First of two French volumes drawn from The Winds of Change and Other Stories: nine stories from 1953 to 1983, including \"How It Happened\", \"Good Taste\", \"Lest We Remember\" and \"The Last Answer\", on varied themes.",
+        "fr": "Premier de deux volumes tirés de The Winds of Change and Other Stories : neuf nouvelles de 1953 à 1983, dont « Au prix du papyrus », « Bon goût », « De peur de se souvenir » et « La Dernière Réponse », sur des thèmes variés."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1983",
+        "fr": "1985"
+      },
+      "chrono": 44,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 2 volumes VF tirés de The Winds of Change and Other Stories ; intégrale Folio SF 2015"
+    },
+    {
+      "list_id": "b_sh4ny4tv",
+      "original_language": "en",
+      "titles": {
+        "en": "The Winds of Change and Other Stories",
+        "fr": "Les Vents du changement"
+      },
+      "synopsis": {
+        "en": "Second of two French volumes drawn from The Winds of Change and Other Stories: eleven stories, most from the late 1970s and early 1980s, including \"It Is Coming\", \"One Night of Song\", \"The Smile That Loses\" and \"The Winds of Change\".",
+        "fr": "Second volume tiré de The Winds of Change and Other Stories : onze nouvelles, la plupart des années 1976-1982, dont « Il arrive », « Une soirée de chant », « Un sourire qui coûte cher » et « Les Vents du changement »."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1983",
+        "fr": "1985"
+      },
+      "chrono": 45,
+      "notes": "Hors cycle · recueil de nouvelles ; un des 2 volumes VF tirés de The Winds of Change and Other Stories ; intégrale Folio SF 2015"
+    },
+    {
+      "list_id": "b_jpqf1y1b",
+      "original_language": "en",
+      "titles": {
+        "en": "The Alternate Asimovs",
+        "fr": "Asimov parallèle"
+      },
+      "synopsis": {
+        "en": "Three early drafts that Asimov kept: an earlier version of \"The End of Eternity\", two versions of the story \"Belief\", and \"Grow Old with Me\", the original form of Pebble in the Sky that was never published as written.",
+        "fr": "Trois textes longs précédés de longues préfaces : une première version de « La Fin de l'Éternité », deux versions de « Incrédules » et « Vieillissons ensemble », première mouture de Cailloux dans le ciel, qui n'avait jamais paru telle quelle."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1986",
+        "fr": "1987"
+      },
+      "chrono": 46,
+      "notes": "Hors cycle · recueil de nouvelles (versions inédites de La Fin de l'Éternité, Cailloux dans le ciel, Incrédules)"
+    },
+    {
+      "list_id": "b_ki9rg441",
+      "original_language": "en",
+      "titles": {
+        "en": "Fantastic Voyage II: Destination Brain",
+        "fr": "Destination cerveau"
+      },
+      "synopsis": {
+        "en": "In the later 21st century, the Soviets have developed human miniaturisation, though at an enormous energy cost. A team is shrunk to enter the brain of a comatose scientist and retrieve his ideas. Despite the title, it is not a sequel to Fantastic Voyage.",
+        "fr": "Dans la seconde moitié du XXIe siècle, les Soviétiques ont mis au point une miniaturisation humaine, mais trop coûteuse en énergie. Une équipe doit être réduite pour pénétrer le cerveau d'un savant plongé dans le coma, afin d'y retrouver ses idées."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1987",
+        "fr": "1988"
+      },
+      "chrono": 47,
+      "notes": "Hors cycle · roman"
+    },
+    {
+      "list_id": "b_n96nipf3",
+      "original_language": "en",
+      "titles": {
+        "en": "Nemesis",
+        "fr": "Némésis"
+      },
+      "synopsis": {
+        "en": "In the 23rd century, the Rotor colony has left the Solar System's neighbourhood to orbit Nemesis, a nearby red dwarf with a life-bearing moon, Erythro. A mother and daughter are separated from the father who stayed on Earth.",
+        "fr": "Au XXIIIe siècle, la colonie spatiale Rotor a quitté les environs de la Terre pour Nemesis, une naine rouge proche dont la lune Erythro abrite une vie étrange. Une mère et sa fille y sont séparées du père, resté sur Terre."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1989",
+        "fr": "1991"
+      },
+      "chrono": 48,
+      "notes": "Hors cycle · roman (liens ténus avec l'univers de Fondation)"
+    },
+    {
+      "list_id": "b_bcsppq4n",
+      "original_language": "en",
+      "titles": {
+        "en": "Nightfall",
+        "fr": "Le Retour des ténèbres"
+      },
+      "synopsis": {
+        "en": "On Kalgash, a planet permanently lit by six suns, a cult predicts the coming of a night. Expanded from Asimov's 1941 short story by Robert Silverberg, the novel first covers what leads up to that event.",
+        "fr": "Sur Kalgash, planète éclairée en permanence par six soleils, une secte annonce l'arrivée d'une nuit. Le roman, tiré de la nouvelle de 1941 écrite par Asimov, explore les temps qui précèdent cet événement. Coécrit avec Robert Silverberg."
+      },
+      "authors": [
+        "Isaac Asimov",
+        "Robert Silverberg"
+      ],
+      "releases": {
+        "en": "1990",
+        "fr": "1991"
+      },
+      "chrono": 49,
+      "notes": "Hors cycle · roman (d'après la nouvelle Nightfall)"
+    },
+    {
+      "list_id": "b_df1od0pb",
+      "original_language": "en",
+      "titles": {
+        "en": "Child of Time",
+        "fr": "L'Enfant du temps"
+      },
+      "synopsis": {
+        "en": "A research company succeeds in bringing a Neanderthal child to the present through time travel. Edith Fellowes, hired as his nurse, is reluctant at first but grows attached to the boy, whom she calls Timmie. Co-written with Robert Silverberg.",
+        "fr": "Une entreprise de recherche parvient à ramener du passé un enfant de Neandertal. Edith Fellowes, infirmière embauchée pour s'en occuper, d'abord réticente, s'attache peu à peu à ce petit garçon, appelé Timmie. Coécrit avec Robert Silverberg."
+      },
+      "authors": [
+        "Isaac Asimov",
+        "Robert Silverberg"
+      ],
+      "releases": {
+        "en": "1991",
+        "fr": "1992"
+      },
+      "chrono": 50,
+      "notes": "Hors cycle · roman (d'après la nouvelle The Ugly Little Boy) ; titre US : The Ugly Little Boy (1992)"
+    },
+    {
+      "list_id": "b_vnwtst4t",
+      "original_language": "en",
+      "titles": {
+        "en": "The Positronic Man",
+        "fr": "Tout sauf un homme"
+      },
+      "synopsis": {
+        "en": "In a 21st-century family, the household robot NDR-113, known as Andrew, turns out to be creative and sensitive. He starts seeking legal recognition and, eventually, to be accepted as a human being. Co-written with Robert Silverberg.",
+        "fr": "Dans une famille du XXIe siècle, le robot domestique NDR-113, surnommé Andrew, se révèle créatif et sensible. Il se met à rechercher un statut légal, jusqu'à vouloir être reconnu comme un être humain. Roman coécrit avec Robert Silverberg."
+      },
+      "authors": [
+        "Isaac Asimov",
+        "Robert Silverberg"
+      ],
+      "releases": {
+        "en": "1992",
+        "fr": "1993"
+      },
+      "chrono": 51,
+      "notes": "Hors cycle · roman (univers des Robots, d'après la nouvelle The Bicentennial Man)"
+    },
+    {
+      "list_id": "b_af85u490",
+      "original_language": "en",
+      "titles": {
+        "en": "Gold",
+        "fr": "Mais le docteur est d'or"
+      },
+      "synopsis": {
+        "en": "Posthumous collection of fifteen stories never before collected, including \"Cal\" and the Hugo-winning \"Gold\", followed by Asimov's essays on science fiction and on how to write it, a last look at his work.",
+        "fr": "Recueil posthume de quinze nouvelles jamais réunies en volume, dont « Cal » et « Un sujet en or », récompensée par un Hugo, suivies d'essais d'Asimov sur la science-fiction et sur l'art d'en écrire. Un dernier regard sur son œuvre."
+      },
+      "authors": [
+        "Isaac Asimov"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1996"
+      },
+      "chrono": 52,
+      "notes": "Hors cycle · recueil de nouvelles et d'essais"
+    }
+  ]
+}
