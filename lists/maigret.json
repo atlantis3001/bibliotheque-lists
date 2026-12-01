@@ -1,0 +1,1362 @@
+{
+  "name": "Maigret",
+  "list_id": "s_dvq2hm32",
+  "books": [
+    {
+      "list_id": "b_fxgstlhv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Pietr-le-Letton"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret waits at the Gare du Nord for the Étoile du Nord train, which is bringing Pietr-le-Letton, an international swindler he has been told to watch. Aboard the train, however, a corpse is found that is the exact double of the man he is expecting.",
+        "fr": "À Paris, Maigret attend à la gare du Nord l'arrivée de l'Étoile du Nord, où doit descendre Pietr-le-Letton, un escroc international qu'il est chargé de surveiller. Dans le train, on découvre pourtant un cadavre qui ressemble trait pour trait à ce dernier."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 1
+    },
+    {
+      "list_id": "b_fx9gt12h",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Charretier de la Providence"
+      },
+      "synopsis": {
+        "en": "Maigret is called to lock no. 14 on the canal near Dizy, on the Marne, where the body of a murdered woman has been found. His inquiry takes him into the world of the bargemen and their barges.",
+        "fr": "Maigret est appelé près de Dizy, sur la Marne, à l'écluse n° 14 du canal, où l'on a retrouvé le corps d'une femme assassinée. L'enquête l'entraîne dans le monde des mariniers et des péniches."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 2
+    },
+    {
+      "list_id": "b_0frn8ne7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Monsieur Gallet, décédé"
+      },
+      "synopsis": {
+        "en": "In Sancerre, a man staying at a hotel under a false name is found shot in the face and stabbed. He turns out to be Émile Gallet, whom his wife believed to be on a sales trip in Rouen, and Maigret must find out who he really was.",
+        "fr": "À Sancerre, un homme descendu à l'hôtel sous un faux nom est retrouvé tué d'un coup de feu au visage et d'un coup de couteau. Il s'agit d'Émile Gallet, que sa femme croyait en voyage de commerce à Rouen ; Maigret est chargé de comprendre qui il était vraiment."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 3
+    },
+    {
+      "list_id": "b_41cr6dz4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Pendu de Saint-Pholien"
+      },
+      "synopsis": {
+        "en": "After a job in Brussels, Maigret follows a suspicious stranger from a small café all the way to Bremen. The man, who calls himself Jeunet, takes his own life on discovering that his suitcase has been swapped for an identical one.",
+        "fr": "Après une mission à Bruxelles, Maigret suit un inconnu qui l'intrigue depuis un petit café jusqu'à Brême. L'homme, qui se fait appeler Jeunet, se donne la mort en découvrant que sa valise a été échangée contre une autre, identique."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 4
+    },
+    {
+      "list_id": "b_kerbq5co",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Tête d'un homme"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret takes an interest in Joseph Heurtin, a delivery man sentenced to death for the murder of a wealthy American widow and her maid in Saint-Cloud. Doubting his guilt, Maigret lets him escape from La Santé prison so as to follow him and see where he leads.",
+        "fr": "À Paris, Maigret s'intéresse à Joseph Heurtin, un livreur condamné à mort pour le meurtre d'une riche Américaine et de sa bonne à Saint-Cloud. Persuadé de son innocence, il lui ménage une évasion de la Santé afin de le suivre et de remonter jusqu'au véritable coupable."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 5
+    },
+    {
+      "list_id": "b_6r2ujc1j",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Chien jaune"
+      },
+      "synopsis": {
+        "en": "Maigret is sent as reinforcement to Concarneau, a small port in Finistère, Brittany. Soon after he arrives, a respected regular of the Hôtel de l'Amiral is shot as he leaves his card game, and a stray yellow dog starts turning up around town.",
+        "fr": "Maigret est envoyé en renfort à Concarneau, petit port du Finistère. Peu après son arrivée, un notable qui fréquente l'hôtel de l'Amiral est la cible d'un coup de feu au sortir de sa partie de cartes, et un chien jaune rôde en ville."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 6
+    },
+    {
+      "list_id": "b_pr9esu17",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Nuit du carrefour"
+      },
+      "synopsis": {
+        "en": "Maigret goes to the Carrefour des Trois Veuves, a lonely crossroads on the road from Paris to Étampes. It begins when a neighbour finds his car swapped with another in a garage, and the other car holds the body of an Antwerp diamond dealer.",
+        "fr": "Maigret se rend au Carrefour des Trois Veuves, un lieu isolé sur la route de Paris à Étampes. Tout commence quand un voisin retrouve sa voiture échangée avec une autre dans un garage, et que cette autre voiture contient le corps d'un négociant en diamants d'Anvers."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 7
+    },
+    {
+      "list_id": "b_nscd4iyh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Un crime en Hollande"
+      },
+      "synopsis": {
+        "en": "Maigret is sent to Delfzijl in the Netherlands to look into the murder of Conrad Popinga, shot dead with a revolver after an evening party at his home in honour of a visiting French lecturer.",
+        "fr": "Maigret est envoyé à Delfzijl, aux Pays-Bas, pour enquêter sur le meurtre de Conrad Popinga, abattu d'un coup de revolver après une soirée donnée chez lui en l'honneur d'un conférencier français de passage."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 8
+    },
+    {
+      "list_id": "b_rg46ze2i",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Au rendez-vous des Terre-Neuvas"
+      },
+      "synopsis": {
+        "en": "In Fécamp, Maigret sets up at the harbourside café Au Rendez-vous des Terre-Neuvas. The captain of the trawler Océan has been found strangled in a basin, and an old schoolmate asks Maigret to clear the young telegraph operator who has been arrested.",
+        "fr": "À Fécamp, Maigret s'installe au café Au Rendez-vous des Terre-Neuvas, près du port. Le capitaine du chalutier Océan vient d'être retrouvé étranglé dans un bassin, et un ancien camarade d'école demande à Maigret de blanchir le jeune télégraphiste arrêté."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 9
+    },
+    {
+      "list_id": "b_0x03rbdn",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Danseuse du Gai-Moulin"
+      },
+      "synopsis": {
+        "en": "In Liège, Maigret has followed a man from Paris to the Gai-Moulin nightclub. The next day the body of Ephraïm Graphopoulos, a visitor from Athens, is found in a wicker trunk in a public garden.",
+        "fr": "À Liège, Maigret a suivi depuis Paris un homme jusqu'au cabaret du Gai-Moulin. Le lendemain, le corps d'Ephraïm Graphopoulos, un visiteur athénien, est découvert dans une malle d'osier dans un jardin public."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 10
+    },
+    {
+      "list_id": "b_gch7w10l",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Guinguette à deux sous"
+      },
+      "synopsis": {
+        "en": "Maigret spends time at the Guinguette à deux sous, a riverside dance hall near Morsang-sur-Seine where Parisians gather at weekends, and gets to know the regulars. The cheerful atmosphere is broken by the murder of Marcel Feinstein, a shirt-maker.",
+        "fr": "Maigret fréquente la Guinguette à deux sous, un bal de bord de Seine près de Morsang où les Parisiens se retrouvent le week-end, et s'y lie avec les habitués. L'ambiance joyeuse est rompue par le meurtre de Marcel Feinstein, un chemisier."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1931"
+      },
+      "chrono": 11
+    },
+    {
+      "list_id": "b_b2p0vw9n",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Port des brumes"
+      },
+      "synopsis": {
+        "en": "Maigret arrives in Ouistreham bringing back Yves Joris, a former merchant-navy captain who vanished for six weeks and was found amnesiac in Paris. Moments after reaching home, Joris dies of poisoning, in a fog-bound harbour.",
+        "fr": "Maigret arrive à Ouistreham en ramenant Yves Joris, ancien capitaine au long cours disparu six semaines puis retrouvé amnésique à Paris. À peine rentré chez lui, Joris meurt empoisonné, dans un port noyé de brume."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 12
+    },
+    {
+      "list_id": "b_9oqohdlo",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Ombre chinoise"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret is called to a building on the Place des Vosges, where Raymond Couchet, director of a serum company, has been killed in his office. A large sum of money is missing.",
+        "fr": "À Paris, Maigret est appelé dans un immeuble de la place des Vosges, où Raymond Couchet, directeur d'une société de sérums, a été tué dans son bureau. Une forte somme d'argent a disparu."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 13
+    },
+    {
+      "list_id": "b_ynz6466o",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Affaire Saint-Fiacre"
+      },
+      "synopsis": {
+        "en": "Maigret returns to Saint-Fiacre, the village of his childhood, after a warning reaches Moulins that a crime will be committed during the first Mass of All Souls' Day. During the service the Countess of Saint-Fiacre dies, apparently of a heart attack.",
+        "fr": "Maigret retourne à Saint-Fiacre, le village de son enfance, après qu'un avertissement a annoncé à Moulins qu'un crime serait commis pendant la première messe de la Toussaint. Pendant l'office, la comtesse de Saint-Fiacre meurt, apparemment d'une crise cardiaque."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 14
+    },
+    {
+      "list_id": "b_udq2i3ak",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Chez les Flamands"
+      },
+      "synopsis": {
+        "en": "In Givet, on the French-Belgian border, Maigret acts privately to help the Flemish Peeters family at Anna Peeters's request. Germaine Piedbœuf has disappeared and the townspeople blame the Peeters; her body is later pulled from the Meuse.",
+        "fr": "À Givet, ville frontière entre France et Belgique, Maigret agit à titre privé pour aider la famille flamande Peeters, à la demande d'Anna Peeters. Germaine Piedbœuf a disparu et les habitants accusent les Peeters ; son corps est ensuite repêché dans la Meuse."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 15
+    },
+    {
+      "list_id": "b_g8bq8bxc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Fou de Bergerac"
+      },
+      "synopsis": {
+        "en": "Maigret, travelling to the Dordogne for a rest, grows suspicious of a passenger who jumps from the night express as it slows down. He follows the man, is shot, and wakes up in a Bergerac hospital to learn that a series of sadistic crimes has just been committed by a so-called madman of Bergerac.",
+        "fr": "Maigret, en route vers la Dordogne pour se reposer, remarque dans l'express de nuit un voyageur qui saute du train au ralenti. Il le suit, reçoit une balle et se réveille à l'hôpital de Bergerac, où des crimes sadiques viennent d'être commis par un mystérieux « fou de Bergerac »."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 16
+    },
+    {
+      "list_id": "b_blre0uj0",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Liberty Bar"
+      },
+      "synopsis": {
+        "en": "Maigret arrives in Antibes on the French Riviera to investigate the stabbing of William Brown, an Australian expatriate. Brown was in the habit of vanishing for days on drinking binges, so Maigret sets out to retrace his last movements.",
+        "fr": "Maigret arrive à Antibes, sur la Côte d'Azur, pour enquêter sur le meurtre à coups de couteau de William Brown, un Australien établi sur place. Brown avait coutume de disparaître plusieurs jours en pleine beuverie ; Maigret reconstitue ses derniers pas."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1932"
+      },
+      "chrono": 17
+    },
+    {
+      "list_id": "b_zgits9f6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Écluse n° 1"
+      },
+      "synopsis": {
+        "en": "In Charenton, near Lock No. 1, Émile Ducrau, a wealthy barge owner, is fished out of the canal with a knife wound in his back. Maigret, a few days from retirement, takes an interest in this powerful, overbearing man and everyone around him.",
+        "fr": "À Charenton, près de l'écluse n° 1, Émile Ducrau, riche patron de péniches, est repêché dans le canal avec un coup de couteau dans le dos. Maigret, à quelques jours de la retraite, s'intéresse à cet homme puissant et envahissant, et à tout son entourage."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1933"
+      },
+      "chrono": 18
+    },
+    {
+      "list_id": "b_8oo74waa",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret"
+      },
+      "synopsis": {
+        "en": "Maigret, now retired, is at his country house on the Loire when his nephew, Inspector Lauer, turns up in distress. Lauer was watching the Floria bar, failed to prevent the murder of Pepito Palestrino, and is now a suspect, so Maigret agrees to help him.",
+        "fr": "Maigret, désormais retraité, vit dans sa maison au bord de la Loire quand son neveu, l'inspecteur Lauer, vient le trouver, désemparé. Chargé de surveiller le bar Floria, Lauer n'a pu empêcher le meurtre de Pepito Palestrino et se trouve soupçonné ; Maigret accepte de l'aider."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1934"
+      },
+      "chrono": 19
+    },
+    {
+      "list_id": "b_y8l5dhkp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Caves du Majestic"
+      },
+      "synopsis": {
+        "en": "Maigret is called in discreetly to the Hôtel Majestic on the Champs-Élysées. Mrs Clark, an American guest staying with her husband and son, has been found strangled in the staff changing room.",
+        "fr": "Maigret est appelé discrètement à l'hôtel Majestic, sur les Champs-Élysées. Une cliente américaine, Mrs Clark, venue avec son mari et son fils, a été retrouvée étranglée dans le vestiaire du personnel."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1942"
+      },
+      "chrono": 20,
+      "notes": "Paru dans le recueil Maigret revient… (1942)"
+    },
+    {
+      "list_id": "b_jgwsf0ye",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Maison du juge"
+      },
+      "synopsis": {
+        "en": "Maigret, in disgrace and posted to Luçon, has been bored there for three months when a strange case draws him to L'Aiguillon. In the home of the retired judge Forlacroix, the body of a stranger with a smashed skull has been found.",
+        "fr": "Maigret, en disgrâce et muté à Luçon, s'y ennuie depuis trois mois lorsqu'une affaire étrange l'attire à L'Aiguillon. Chez le juge Forlacroix, à la retraite, on a découvert le corps d'un inconnu au crâne fracassé."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1942"
+      },
+      "chrono": 21,
+      "notes": "Paru dans le recueil Maigret revient… (1942)"
+    },
+    {
+      "list_id": "b_7yjb8cv4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Cécile est morte"
+      },
+      "synopsis": {
+        "en": "At the Quai des Orfèvres, Maigret, busy with a surveillance operation, misses seeing Cécile Pardon, who has complained for months of objects moving at night in her flat. She leaves a note about a terrible tragedy, and at Bourg-la-Reine Maigret finds her aunt strangled on her bed.",
+        "fr": "Au quai des Orfèvres, Maigret, occupé par une surveillance, ne reçoit pas Cécile Pardon, qui se plaint depuis des mois que des objets bougent la nuit dans son appartement. Elle lui laisse un mot annonçant « un drame affreux » ; à Bourg-la-Reine, Maigret trouve sa tante étranglée sur son lit."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1942"
+      },
+      "chrono": 22,
+      "notes": "Paru dans le recueil Maigret revient… (1942)"
+    },
+    {
+      "list_id": "b_2s8y1ta3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Signé Picpus"
+      },
+      "synopsis": {
+        "en": "In Paris, the police failed to prevent the murder of a fortune-teller, Madame Jeanne, despite an anonymous warning. In her flat Maigret finds a dazed old man locked in the kitchen, who claims to know nothing about the crime.",
+        "fr": "À Paris, la police n'a pas su empêcher le meurtre d'une voyante, Mme Jeanne, malgré un avertissement anonyme. Dans l'appartement, Maigret découvre un vieil homme hébété, enfermé dans la cuisine, qui prétend tout ignorer du crime."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1944"
+      },
+      "chrono": 23,
+      "notes": "Paru dans le recueil Signé Picpus (1944)"
+    },
+    {
+      "list_id": "b_fpvfkqx8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Félicie est là"
+      },
+      "synopsis": {
+        "en": "Maigret investigates at a new house in Poissy, where Jules Lapie, a retired accountant nicknamed Jambe-de-Bois, has been shot dead while his maid Félicie was out shopping. Her unusual silence soon catches his attention.",
+        "fr": "Maigret enquête à Poissy dans une maison neuve où Jules Lapie, un comptable retraité surnommé Jambe-de-Bois, a été abattu pendant que sa bonne Félicie faisait ses courses. Le silence inhabituel de la domestique attire vite son attention."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1944"
+      },
+      "chrono": 24,
+      "notes": "Paru dans le recueil Signé Picpus (1944)"
+    },
+    {
+      "list_id": "b_v7wj7z3q",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Inspecteur Cadavre"
+      },
+      "synopsis": {
+        "en": "Maigret travels to the Vendée village of Saint-Aubin-les-Marais to help a family friend unofficially. Albert Retailleau, a young dairy accountant, has been killed by a train, and it is unclear whether it was an accident or murder.",
+        "fr": "Maigret se rend à Saint-Aubin-les-Marais, village vendéen, pour aider officieusement un ami de la famille. Albert Retailleau, jeune comptable d'une laiterie, est mort écrasé par un train, et l'on ignore s'il s'agit d'un accident ou d'un meurtre."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1944"
+      },
+      "chrono": 25,
+      "notes": "Paru dans le recueil Signé Picpus (1944)"
+    },
+    {
+      "list_id": "b_5lmd9s46",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret se fâche"
+      },
+      "synopsis": {
+        "en": "Retired at Meung-sur-Loire, Maigret is visited by Bernadette Amorelle, who doubts that the drowning of her granddaughter Monita in the Seine was an accident, since the young woman was a strong swimmer. He agrees to look into it at Orsenne.",
+        "fr": "Retiré à Meung-sur-Loire, Maigret reçoit la visite de Bernadette Amorelle, qui doute que la noyade de sa petite-fille Monita dans la Seine soit accidentelle, la jeune femme étant bonne nageuse. Il accepte d'enquêter à Orsenne."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1947"
+      },
+      "chrono": 26
+    },
+    {
+      "list_id": "b_kyl526k9",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret à New York"
+      },
+      "synopsis": {
+        "en": "Retired at Meung-sur-Loire, Maigret is persuaded by Jean Maura and an elderly family notary, who are worried about Jean's wealthy father in New York. When they arrive there, Jean vanishes without explanation.",
+        "fr": "Retiré à Meung-sur-Loire, Maigret se laisse convaincre par Jean Maura et un vieux notaire, inquiets pour le père de Jean, riche homme d'affaires à New York. À leur arrivée là-bas, Jean disparaît sans explication."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1947"
+      },
+      "chrono": 27
+    },
+    {
+      "list_id": "b_9rh71y9g",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Vacances de Maigret"
+      },
+      "synopsis": {
+        "en": "On holiday at Les Sables-d'Olonne, Maigret sees his wife rushed into emergency surgery for appendicitis at a clinic run by nuns. A nun slips him a note asking him to visit the patient in room 15, Hélène Godreau, who dies the next day of a skull fracture.",
+        "fr": "En vacances aux Sables-d'Olonne, Maigret voit sa femme opérée en urgence de l'appendicite dans une clinique tenue par des religieuses. Une sœur lui glisse un mot lui demandant d'aller voir la patiente de la chambre 15, Hélène Godreau, qui meurt le lendemain d'une fracture du crâne."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1948"
+      },
+      "chrono": 28
+    },
+    {
+      "list_id": "b_gk0ll9oh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et son mort"
+      },
+      "synopsis": {
+        "en": "At his desk at the Police Judiciaire, Maigret takes a phone call from a man who says he is being followed by people who want to kill him and asks for protection. Soon afterwards a stabbed and badly beaten man is found dead on the Place de la Concorde.",
+        "fr": "À son bureau de la Police judiciaire, Maigret reçoit l'appel d'un inconnu qui dit être suivi par des gens décidés à le tuer et réclame sa protection. Peu après, on découvre place de la Concorde le corps d'un homme poignardé et sauvagement battu."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1948"
+      },
+      "chrono": 29
+    },
+    {
+      "list_id": "b_qt6eglj6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Première Enquête de Maigret, 1913"
+      },
+      "synopsis": {
+        "en": "In 1913 Maigret is a 26-year-old clerk at the Saint-Georges police station in Paris. A flautist, Justin Minard, reports hearing a woman's scream and a gunshot from a mansion on rue Chaptal; turned away by the butler, he returns with Maigret.",
+        "fr": "En 1913, Maigret n'est encore que secrétaire au commissariat Saint-Georges, à Paris, âgé de vingt-six ans. Un flûtiste, Justin Minard, a entendu un cri de femme et un coup de feu dans un hôtel particulier de la rue Chaptal ; éconduit par le domestique, il revient avec Maigret."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1949"
+      },
+      "chrono": 30
+    },
+    {
+      "list_id": "b_gwz70u34",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mon ami Maigret"
+      },
+      "synopsis": {
+        "en": "In Paris, with no interesting case on his desk, Maigret receives Inspector Pyke of Scotland Yard, who has come to study his methods. A phone call from the island of Porquerolles then reports the murder of Marcellin, a man who claimed to be Maigret's friend.",
+        "fr": "À Paris, Maigret s'ennuie, faute d'affaire intéressante, quand l'inspecteur Pyke, de Scotland Yard, vient étudier ses méthodes. Un appel de l'île de Porquerolles annonce alors le meurtre de Marcellin, un homme qui se disait son ami."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1949"
+      },
+      "chrono": 31
+    },
+    {
+      "list_id": "b_ysl8n18b",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret chez le coroner"
+      },
+      "synopsis": {
+        "en": "On a study trip to learn American police methods, Maigret is in Tucson, Arizona. The mutilated body of Bessy Mitchell is found on the railway line between Tucson and Nogales, struck by a train.",
+        "fr": "En voyage d'étude aux États-Unis pour découvrir les méthodes de la police américaine, Maigret est à Tucson, en Arizona. Le corps mutilé de Bessy Mitchell est retrouvé sur la voie ferrée entre Tucson et Nogales, happé par un train."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1949"
+      },
+      "chrono": 32
+    },
+    {
+      "list_id": "b_unrl6byl",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et la Vieille Dame"
+      },
+      "synopsis": {
+        "en": "Valentine Besson, an elderly widow from Étretat, visits Maigret at his office. Her maid Rose has died after drinking a sleeping draught that was meant for her, and the old lady fears for her own life.",
+        "fr": "Valentine Besson, veuve âgée d'Étretat, vient trouver Maigret à son bureau. Sa bonne Rose est morte après avoir bu une tisane somnifère qui lui était destinée, et la vieille dame craint pour sa vie."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1950"
+      },
+      "chrono": 33
+    },
+    {
+      "list_id": "b_tlx9nxtg",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Amie de madame Maigret"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret is visited by Ernestine Jussiaume, a former prostitute he once arrested, who is worried about her husband, a clumsy burglar. Two days earlier Alfred broke into a dentist's house in Neuilly and fled after glimpsing a woman's bloodied body.",
+        "fr": "À Paris, Maigret reçoit Ernestine Jussiaume, une ancienne prostituée qu'il avait jadis arrêtée, inquiète pour son mari, un cambrioleur maladroit. Deux jours plus tôt, Alfred s'est introduit chez un dentiste de Neuilly et s'est enfui après avoir entrevu le corps ensanglanté d'une femme."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1950"
+      },
+      "chrono": 34
+    },
+    {
+      "list_id": "b_xvh1e30w",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Mémoires de Maigret"
+      },
+      "synopsis": {
+        "en": "Retired at Meung-sur-Loire, Maigret decides to write his memoirs to correct what he sees as the exaggerated portrait the novelist Simenon has drawn of him. The book looks back over his beginnings, his youth and his career at the Police Judiciaire rather than following a single case.",
+        "fr": "Retraité à Meung-sur-Loire, Maigret décide de rédiger ses mémoires pour rectifier le portrait, selon lui exagéré, qu'en a tracé le romancier Simenon. Il y revient sur ses débuts, sa jeunesse et sa carrière à la Police judiciaire, plutôt que sur une enquête précise."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1951"
+      },
+      "chrono": 35
+    },
+    {
+      "list_id": "b_xo0j2ptz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret au « Picratt's »"
+      },
+      "synopsis": {
+        "en": "In Paris's Pigalle district, Arlette, a drunken stripper at the Picratt's cabaret, tells the police she overheard a man threaten to kill a countess. Soon afterwards, Arlette and the countess are both found strangled in their flats.",
+        "fr": "Dans le quartier de Pigalle, Arlette, une strip-teaseuse ivre du cabaret Le Picratt's, raconte à la police avoir entendu un homme menacer de tuer une comtesse. Peu après, Arlette et la comtesse sont retrouvées étranglées chez elles."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1951"
+      },
+      "chrono": 36
+    },
+    {
+      "list_id": "b_6x81qqs1",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret en meublé"
+      },
+      "synopsis": {
+        "en": "A case that began with a theft at a Montparnasse nightclub leads Maigret to move into a furnished hotel on rue Lhomond, which the police have under watch. When Inspector Janvier, on surveillance duty, is seriously wounded by a revolver shot, Maigret takes over the case himself.",
+        "fr": "Une affaire commencée par un vol dans un cabaret de Montparnasse amène Maigret à s'installer dans un meublé de la rue Lhomond, placé sous surveillance policière. Quand l'inspecteur Janvier, de planton, est grièvement blessé d'un coup de revolver, Maigret reprend lui-même l'enquête."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1951"
+      },
+      "chrono": 37
+    },
+    {
+      "list_id": "b_ys1yorvr",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et la Grande Perche"
+      },
+      "synopsis": {
+        "en": "Two human teeth are found in the furnace of a bookbinder on rue de Turenne in Paris. The grim discovery suggests a death and quickly draws press attention, and Maigret takes the case in hand.",
+        "fr": "Un jour, deux dents humaines sont retrouvées dans le fourneau d'un relieur de la rue de Turenne, à Paris. Cette découverte sinistre, qui suggère un meurtre, attire aussitôt la presse, et Maigret prend l'affaire en main."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1951"
+      },
+      "chrono": 38
+    },
+    {
+      "list_id": "b_00zpj3he",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret, Lognon et les Gangsters"
+      },
+      "synopsis": {
+        "en": "On a night assignment in Paris, Inspector Lognon, nicknamed Malgracieux, sees a body thrown from a car onto the road, then taken away by a second car. When Lognon himself goes missing, his wife alerts Maigret, who gets involved.",
+        "fr": "Lors d'une mission de nuit à Paris, l'inspecteur Lognon, dit « Malgracieux », voit un corps jeté d'une voiture sur la chaussée, puis emporté par une seconde voiture. Quand Lognon disparaît, sa femme alerte Maigret, qui s'implique à son tour."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1952"
+      },
+      "chrono": 39
+    },
+    {
+      "list_id": "b_2p4s73rh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Revolver de Maigret"
+      },
+      "synopsis": {
+        "en": "A nervous young man calls at Maigret's home, waits for him in vain and leaves with the commissaire's revolver. The case takes off when a trunk left at the Gare du Nord is opened and found to contain the body of the deputy Delteil.",
+        "fr": "Un jeune homme nerveux se présente au domicile de Maigret, l'attend en vain et repart avec son revolver. L'enquête démarre quand on ouvre une malle consignée à la gare du Nord, où gît le corps du député Delteil."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1952"
+      },
+      "chrono": 40
+    },
+    {
+      "list_id": "b_t6lukhzi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et l'Homme du banc"
+      },
+      "synopsis": {
+        "en": "Maigret goes to Juvisy to tell the wife of Louis Thouret, a shop employee, that he has been found stabbed in an alley off the Boulevard Saint-Martin. Several details puzzle him: she does not recognise the dead man's yellow shoes or red tie, and two cinema tickets suggest he was not at work that day.",
+        "fr": "Maigret se rend à Juvisy pour annoncer à la femme de Louis Thouret, employé de magasin, qu'il a été retrouvé poignardé dans une ruelle du boulevard Saint-Martin. Plusieurs détails intriguent : elle ne reconnaît ni les souliers jaunes ni la cravate rouge du mort, et deux tickets de cinéma indiquent qu'il n'était pas à son travail."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1953"
+      },
+      "chrono": 41
+    },
+    {
+      "list_id": "b_4f4udde4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret a peur"
+      },
+      "synopsis": {
+        "en": "Returning from a police congress in Bordeaux, Maigret stops at Fontenay-le-Comte to visit his old friend Judge Chabot. There he learns that two local residents have recently been murdered.",
+        "fr": "Au retour d'un congrès de police à Bordeaux, Maigret fait étape à Fontenay-le-Comte chez son vieil ami, le juge Chabot. Il y apprend que deux habitants de la ville viennent d'être assassinés."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1953"
+      },
+      "chrono": 42
+    },
+    {
+      "list_id": "b_am4kazgu",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret se trompe"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret is called to a luxurious flat on the avenue Carnot. Louise Filon, a former prostitute, has been found shot dead on a rainy November morning.",
+        "fr": "À Paris, Maigret est appelé dans un appartement cossu de l'avenue Carnot. Louise Filon, ancienne prostituée, y a été retrouvée abattue d'un coup de revolver par un matin pluvieux de novembre."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1953"
+      },
+      "chrono": 43
+    },
+    {
+      "list_id": "b_lqmcrd88",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret à l'école"
+      },
+      "synopsis": {
+        "en": "In Paris, a schoolteacher from a village on the Charente coast comes to Maigret asking for protection, saying he has been wrongly accused of a killing. The victim, Léonie Birard, a retired postal worker, was shot at home in Saint-André-sur-Mer, where Maigret travels.",
+        "fr": "À Paris, un instituteur d'un village de la côte charentaise vient demander la protection de Maigret : il se dit accusé à tort d'un meurtre. La victime, Léonie Birard, ancienne receveuse des postes, a été abattue chez elle à Saint-André-sur-Mer, où Maigret se rend."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1954"
+      },
+      "chrono": 44
+    },
+    {
+      "list_id": "b_m2726b3w",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et la Jeune Morte"
+      },
+      "synopsis": {
+        "en": "At the Place de Vintimille in Paris, the body of a young woman in an evening dress is found. Maigret, at first assuming she was a cabaret hostess, takes the case over from the local inspector.",
+        "fr": "Place de Vintimille, à Paris, on découvre le corps d'une jeune femme en robe du soir. Maigret, qui la croit d'abord hôtesse de cabaret, reprend l'affaire des mains de l'inspecteur du quartier."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1954"
+      },
+      "chrono": 45
+    },
+    {
+      "list_id": "b_yrv648wf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret chez le ministre"
+      },
+      "synopsis": {
+        "en": "In 1950s Paris, the Minister of Public Works, Auguste Point, asks Maigret for help after a children's sanatorium in Haute-Savoie collapses, killing 128 children. An engineer's report that had warned against the building has vanished from the ministry's archives.",
+        "fr": "Dans le Paris des années 1950, le ministre des Travaux publics, Auguste Point, demande l'aide de Maigret après l'effondrement d'un sanatorium d'enfants en Haute-Savoie, qui a fait 128 morts. Un rapport d'ingénieur qui mettait en garde contre la construction a disparu des archives du ministère."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1954"
+      },
+      "chrono": 46
+    },
+    {
+      "list_id": "b_p13puwbu",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Corps sans tête"
+      },
+      "synopsis": {
+        "en": "Maigret is called to the Récollets lock on the Canal Saint-Martin, quai de Valmy. One Sunday morning, bargemen pulling up their moorings bring to the surface the dismembered parts of a man's body, and the head is never found.",
+        "fr": "Maigret est appelé à l'écluse des Récollets, sur le canal Saint-Martin, quai de Valmy. Un dimanche matin, des mariniers qui relèvent leurs amarres font remonter les morceaux d'un corps d'homme dépecé, dont la tête reste introuvable."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1955"
+      },
+      "chrono": 47
+    },
+    {
+      "list_id": "b_ws0td73i",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret tend un piège"
+      },
+      "synopsis": {
+        "en": "In Montmartre, five women living alone have been murdered in six months and the police have no lead on the killer. Maigret, in charge of the case, looks for a way to draw him out.",
+        "fr": "À Montmartre, cinq femmes vivant seules ont été assassinées en six mois et la police n'a aucun indice sur le meurtrier. Maigret, chargé de l'affaire, cherche comment l'amener à se découvrir."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1955"
+      },
+      "chrono": 48
+    },
+    {
+      "list_id": "b_lcqm1rbv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Un échec de Maigret"
+      },
+      "synopsis": {
+        "en": "Ferdinand Fumal, a wealthy butcher, visits Maigret in Paris, saying he has received threatening anonymous letters and asking for protection. The next morning he is found murdered in his mansion, even though it was under watch.",
+        "fr": "Ferdinand Fumal, riche boucher, vient voir Maigret à Paris : il reçoit des lettres anonymes de menaces et demande une protection. Le lendemain matin, il est retrouvé assassiné dans son hôtel particulier, pourtant placé sous surveillance."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1956"
+      },
+      "chrono": 49
+    },
+    {
+      "list_id": "b_ij4jiqoa",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret s'amuse"
+      },
+      "synopsis": {
+        "en": "Maigret, determined to take a proper holiday for his health, stays incognito in Paris with his wife instead of leaving for Les Sables-d'Olonne. Reading the papers, he learns that Eveline Jave has been found naked in a cupboard in her doctor husband's laboratory on boulevard Haussmann, after a fatal digitalis injection.",
+        "fr": "Maigret, qui veut prendre de vraies vacances pour sa santé, reste incognito à Paris avec sa femme plutôt que de partir aux Sables-d'Olonne. En lisant les journaux, il apprend qu'Eveline Jave a été trouvée nue dans un placard du laboratoire de son mari médecin, boulevard Haussmann, après une injection de digitaline."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1957"
+      },
+      "chrono": 50
+    },
+    {
+      "list_id": "b_ppri3sw3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret voyage"
+      },
+      "synopsis": {
+        "en": "Maigret is sent to the Hôtel George-V in Paris, where the wealthy financier Colonel David Ward has been found drowned in his bathtub. A countess connected to Ward attempted suicide in the same hotel the night before.",
+        "fr": "Maigret est envoyé à l'hôtel George-V, à Paris, où le riche financier, le colonel David Ward, a été retrouvé noyé dans sa baignoire. Une comtesse liée à Ward a tenté de se suicider dans le même hôtel la nuit précédente."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1957"
+      },
+      "chrono": 51
+    },
+    {
+      "list_id": "b_a7cgnxvr",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Scrupules de Maigret"
+      },
+      "synopsis": {
+        "en": "At the Quai des Orfèvres, Maigret sees Xavier Marton, a shy toy-department manager convinced that his wife wants to poison him. The next day it is the wife who comes to say her husband is losing his mind, and Maigret, troubled, no longer knows whom to believe.",
+        "fr": "Au quai des Orfèvres, Maigret reçoit Xavier Marton, timide chef de rayon aux jouets, persuadé que sa femme veut l'empoisonner. Le lendemain, c'est l'épouse qui vient affirmer que son mari perd la raison, et Maigret, troublé, ne sait plus lequel croire."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1958"
+      },
+      "chrono": 52
+    },
+    {
+      "list_id": "b_s1vhxblg",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et les Témoins récalcitrants"
+      },
+      "synopsis": {
+        "en": "Maigret is called to the Lachaume family house on the Quai de la Gare in Ivry. Léonard Lachaume, co-head of a struggling biscuit factory, has been murdered in his bed, and the family gives the commissaire a cold welcome.",
+        "fr": "Maigret est appelé dans la maison des Lachaume, quai de la Gare, à Ivry. Léonard Lachaume, codirecteur d'une biscuiterie en difficulté, a été assassiné dans son lit, et la famille réserve un accueil glacial au commissaire."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1959"
+      },
+      "chrono": 53
+    },
+    {
+      "list_id": "b_1z8u3wo9",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Une confidence de Maigret"
+      },
+      "synopsis": {
+        "en": "In Paris, over after-dinner liqueurs, Maigret tells Dr Pardon about an old case. It had begun with the discovery of Christine Fontane-Josset, murdered in her home.",
+        "fr": "À Paris, après dîner et en dégustant des liqueurs, Maigret raconte au docteur Pardon une ancienne affaire. Elle avait commencé par la découverte de Christine Fontane-Josset, assassinée chez elle."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1959"
+      },
+      "chrono": 54
+    },
+    {
+      "list_id": "b_h6rehsza",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret aux assises"
+      },
+      "synopsis": {
+        "en": "Maigret testifies before the Paris assize court, recounting an investigation he led eight months earlier. It began with the deaths of an elderly woman and a young girl lodging with her, killings that also put a large sum of money within the murderer's reach.",
+        "fr": "Maigret témoigne devant la cour d'assises de Paris et y raconte l'enquête qu'il a menée huit mois plus tôt. Celle-ci avait commencé par la mort d'une vieille dame et d'une jeune fille qui logeait chez elle, deux crimes qui laissaient aussi le meurtrier disposer d'une forte somme d'argent."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1960"
+      },
+      "chrono": 55
+    },
+    {
+      "list_id": "b_lf69hpnn",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et les Vieillards"
+      },
+      "synopsis": {
+        "en": "Early one morning Maigret is summoned by the head of the Police Judiciaire: the Ministry of Foreign Affairs urgently wants an investigation into the death of Count Armand de Saint-Hilaire, a retired ambassador, found shot at his family home on rue Saint-Dominique.",
+        "fr": "Tôt un matin, Maigret est convoqué chez le directeur de la Police judiciaire : le ministère des Affaires étrangères réclame d'urgence une enquête sur la mort du comte Armand de Saint-Hilaire, ancien ambassadeur, retrouvé abattu dans sa demeure familiale de la rue Saint-Dominique."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1960"
+      },
+      "chrono": 56
+    },
+    {
+      "list_id": "b_b9u476m5",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Voleur paresseux"
+      },
+      "synopsis": {
+        "en": "Maigret is called to the Bois de Boulogne, where a man has been found one night with his skull crushed. His superiors hint that he has other priorities while holdups are on the rise, but he goes to the scene at Inspector Fumel's request.",
+        "fr": "Maigret est appelé au bois de Boulogne, où un homme a été retrouvé de nuit le crâne fracassé. Ses supérieurs lui rappellent que les attaques à main armée se multiplient, mais il se rend sur place à la demande de l'inspecteur Fumel."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1961"
+      },
+      "chrono": 57
+    },
+    {
+      "list_id": "b_twb60yr6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et les Braves Gens"
+      },
+      "synopsis": {
+        "en": "On rue Notre-Dame-des-Champs in Paris, Maigret takes up a case in a respectable bourgeois household. René Josselin, a retired factory director, has been shot twice while his wife and daughter were at the theatre and his son-in-law, a paediatrician, had been lured away by a call about a nonexistent patient.",
+        "fr": "Rue Notre-Dame-des-Champs, à Paris, Maigret enquête dans une famille bourgeoise bien rangée. René Josselin, ancien directeur d'usine, a été tué de deux coups de revolver pendant que sa femme et sa fille étaient au théâtre et que son gendre, pédiatre, avait été attiré ailleurs par un faux appel."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1962"
+      },
+      "chrono": 58
+    },
+    {
+      "list_id": "b_f60axw54",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Client du samedi"
+      },
+      "synopsis": {
+        "en": "Maigret is at his Paris flat, though he is usually at the Quai des Orfèvres. Léonard Planchon, the owner of a paint company, who has come on several Saturdays and left without being seen, finally visits him at home to confide a troubling matter.",
+        "fr": "Maigret est chez lui, dans son appartement parisien, alors qu'il se trouve d'ordinaire au quai des Orfèvres. Léonard Planchon, patron d'une société de peinture, qui était venu plusieurs samedis sans être reçu, s'y présente enfin pour lui confier une affaire troublante."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1962"
+      },
+      "chrono": 59
+    },
+    {
+      "list_id": "b_faefl406",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Clochard"
+      },
+      "synopsis": {
+        "en": "One March night on the Seine, at the quai des Célestins near the Pont Marie, two bargemen pull a gravely injured tramp from the river. The attempt on his life sets Maigret's investigation in motion.",
+        "fr": "Une nuit de mars, sur la Seine, au quai des Célestins près du pont Marie, deux mariniers sortent de l'eau un clochard grièvement blessé. Cette tentative de meurtre met Maigret en route."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1963"
+      },
+      "chrono": 60
+    },
+    {
+      "list_id": "b_984jxffu",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Colère de Maigret"
+      },
+      "synopsis": {
+        "en": "In the Pigalle district, Antonio Farano, manager of the Paris-Strip, reports that his brother-in-law, cabaret owner Émile Boulay, has disappeared. Shortly afterwards Boulay is found strangled near the Père-Lachaise cemetery.",
+        "fr": "Dans le quartier de Pigalle, Antonio Farano, gérant du Paris-Strip, signale la disparition de son beau-frère Émile Boulay, patron de cabaret. Peu après, on retrouve le corps de Boulay étranglé près du Père-Lachaise."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1963"
+      },
+      "chrono": 61
+    },
+    {
+      "list_id": "b_2njur2cg",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Fantôme"
+      },
+      "synopsis": {
+        "en": "On avenue Junot in Paris, Maigret is woken the morning after a grueling interrogation: one of his inspectors tells him that Lognon, nicknamed Malgracieux, has survived an attempt on his life.",
+        "fr": "Avenue Junot, à Paris, Maigret est tiré du sommeil au lendemain d'un interrogatoire éprouvant : un de ses inspecteurs lui annonce que Lognon, dit « le Malgracieux », vient d'être victime d'une tentative de meurtre, dont il a réchappé."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1964"
+      },
+      "chrono": 62
+    },
+    {
+      "list_id": "b_gzrt6v7z",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret se défend"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret is woken near midnight by a call from a young provincial woman in distress and goes to take her to a decent hotel. The next day the police prefect summons him: she has accused him of attempted rape, and the prefect suggests he resign.",
+        "fr": "À Paris, Maigret est réveillé vers minuit par l'appel d'une jeune provinciale en détresse et va la conduire dans un hôtel convenable. Le lendemain, le préfet de police le convoque : elle l'accuse de tentative de viol et lui suggère de démissionner."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1964"
+      },
+      "chrono": 63
+    },
+    {
+      "list_id": "b_05jyhnzq",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Patience de Maigret"
+      },
+      "synopsis": {
+        "en": "Manuel Palmari, a crime boss who sometimes worked as a police informant, is murdered in Paris even though Maigret had been keeping a close watch on his mistress, Aline. The investigation unfolds almost entirely inside one apartment building on rue des Acacias.",
+        "fr": "Manuel Palmari, caïd parfois indicateur de police, est assassiné à Paris, alors que Maigret surveillait de près sa maîtresse, Aline. L'enquête se déroule presque entièrement dans un seul immeuble de la rue des Acacias."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1965"
+      },
+      "chrono": 64
+    },
+    {
+      "list_id": "b_40uwxtvs",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et l'Affaire Nahour"
+      },
+      "synopsis": {
+        "en": "Maigret is woken in the night by his friend Dr Pardon, who has treated a wounded young woman brought in by a companion who then slipped away. The next morning Maigret is called to a mansion near Parc Montsouris, where Félix Nahour, a Lebanese professional gambler, has been murdered.",
+        "fr": "Maigret est réveillé en pleine nuit par son ami le docteur Pardon, qui vient de soigner une jeune femme blessée amenée par un compagnon aussitôt disparu. Au matin, il est appelé dans un hôtel particulier près du parc Montsouris, où Félix Nahour, joueur professionnel libanais, a été assassiné."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1966"
+      },
+      "chrono": 65
+    },
+    {
+      "list_id": "b_ns44u5sz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Voleur de Maigret"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret has his wallet stolen on the platform of a bus, but the next morning it comes back to him with his police medal. The thief then telephones to ask for a meeting, where he tells Maigret that his wife has been shot dead at home.",
+        "fr": "À Paris, on vole le portefeuille de Maigret sur la plate-forme d'un autobus ; le lendemain, il le reçoit en retour avec sa médaille de policier. Le voleur lui téléphone alors pour demander un rendez-vous, où il lui apprend que sa femme a été tuée d'un coup de feu chez eux."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1967"
+      },
+      "chrono": 66
+    },
+    {
+      "list_id": "b_natirid5",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret à Vichy"
+      },
+      "synopsis": {
+        "en": "Maigret is taking a health cure in Vichy when Hélène Lange, a woman of independent means who has lived in the town for nine years, is murdered. The investigation is led by Lecœur, a former inspector of his now a commissaire in Clermont-Ferrand, while Maigret follows from the sidelines.",
+        "fr": "Maigret fait une cure à Vichy lorsque Hélène Lange, une rentière installée en ville depuis neuf ans, y est assassinée. L'enquête est menée par Lecœur, ancien inspecteur de Maigret devenu commissaire à Clermont-Ferrand, et Maigret suit l'affaire en marge."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 67
+    },
+    {
+      "list_id": "b_zfqzgatg",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret hésite"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret goes to the large, luxurious flat of the lawyer Émile Parendon on avenue de Marigny, after the police trace an anonymous letter there warning that a crime will soon be committed. Parendon lets him look into his household.",
+        "fr": "À Paris, Maigret se rend chez l'avocat Émile Parendon, avenue de Marigny, après que la police a remonté jusqu'à cet appartement une lettre anonyme annonçant un crime prochain. Parendon l'autorise à enquêter au sein de sa maison."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 68
+    },
+    {
+      "list_id": "b_qrh3x1yb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Ami d'enfance de Maigret"
+      },
+      "synopsis": {
+        "en": "At the Police Judiciaire, Maigret is visited by Léon Florentin, a former schoolmate he has not seen for years. Florentin says his lover, Josée, was shot dead that very day in the flat she rented, and that he was hiding nearby at the time.",
+        "fr": "À la Police judiciaire, Maigret reçoit Léon Florentin, un ancien camarade d'école qu'il n'avait pas vu depuis des années. Florentin raconte que sa maîtresse, Josée, a été tuée d'un coup de feu le jour même dans l'appartement qu'elle louait, et qu'il se cachait non loin de là."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 69
+    },
+    {
+      "list_id": "b_zq8i4061",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Tueur"
+      },
+      "synopsis": {
+        "en": "In 1960s Paris, between the Bastille and the Île Saint-Louis, Maigret investigates the death of Antoine Batille, a 21-year-old student found stabbed seven times on rue Popincourt.",
+        "fr": "Dans le Paris des années 1960, entre la Bastille et l'île Saint-Louis, Maigret enquête sur la mort d'Antoine Batille, un étudiant de vingt et un ans retrouvé poignardé de sept coups rue Popincourt."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1969"
+      },
+      "chrono": 70
+    },
+    {
+      "list_id": "b_sz3jzhej",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et le Marchand de vin"
+      },
+      "synopsis": {
+        "en": "Oscar Chabut, a wine merchant, is murdered in Paris, near rue Fortuny, as he leaves a rendezvous house with his secretary. Maigret takes charge of the investigation.",
+        "fr": "Oscar Chabut, marchand de vin, est assassiné à Paris, près de la rue Fortuny, alors qu'il sort d'une maison de rendez-vous avec sa secrétaire. Maigret prend l'enquête en charge."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 71
+    },
+    {
+      "list_id": "b_r6c8wyib",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Folle de Maigret"
+      },
+      "synopsis": {
+        "en": "In Paris, an elderly widow, Léontine Antoine de Caramé, begs Maigret for protection, saying objects move around her home and she is being followed. Maigret hesitates too long, and she is strangled in her flat.",
+        "fr": "À Paris, une vieille dame, Léontine Antoine de Caramé, supplie Maigret de la protéger : des objets bougent chez elle et elle se sent suivie. Maigret tarde à réagir, et elle est étranglée dans son appartement."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 72
+    },
+    {
+      "list_id": "b_ilhf99a3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et l'Homme tout seul"
+      },
+      "synopsis": {
+        "en": "In the Les Halles district of Paris, a man is found dead in an abandoned room. He lived so isolated that nobody knows anything about him, so Maigret sets out to trace his family and past.",
+        "fr": "Aux Halles, à Paris, on trouve mort dans une pièce abandonnée un homme qui vivait si isolé que personne ne sait rien de lui. Maigret cherche à retrouver sa famille et son passé."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 73
+    },
+    {
+      "list_id": "b_x65tllmc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et l'Indicateur"
+      },
+      "synopsis": {
+        "en": "In Paris, Maigret takes on the case of Maurice Marcia, a restaurateur found murdered on avenue Junot, where his body seems to have been moved. He learns that Marcia left his well-known restaurant shortly after a phone call.",
+        "fr": "À Paris, Maigret enquête sur la mort de Maurice Marcia, restaurateur retrouvé assassiné avenue Junot, où son corps semble avoir été déplacé. Il apprend que Marcia a quitté son célèbre restaurant peu après un coup de téléphone."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 74
+    },
+    {
+      "list_id": "b_qlvf04me",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Maigret et Monsieur Charles"
+      },
+      "synopsis": {
+        "en": "Nathalie Sabin-Levesque, a wealthy Parisian, asks Maigret to find her husband, a respected notary missing for over a month. Maigret finds a lonely woman in a large flat, and a husband who led a double life.",
+        "fr": "Nathalie Sabin-Levesque, une riche Parisienne, vient demander à Maigret de retrouver son mari, notaire respecté, disparu depuis plus d'un mois. Maigret découvre une femme seule dans un grand appartement, et un mari qui menait une double vie."
+      },
+      "authors": [
+        "Georges Simenon"
+      ],
+      "releases": {
+        "fr": "1972"
+      },
+      "chrono": 75
+    }
+  ]
+}
