@@ -1,0 +1,195 @@
+{
+  "name": "The Witcher",
+  "list_id": "s_69l7box8",
+  "books": [
+    {
+      "list_id": "b_gknzdqyz",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Rozdroże kruków",
+        "fr": "La Croisée des corbeaux"
+      },
+      "synopsis": {
+        "en": "Fresh out of Kaer Morhen, young Geralt takes on his first witcher contracts. His sense of justice soon lands him in trouble, until an old witcher, Preston Holt, takes him under his wing to teach him the trade on the road.",
+        "fr": "Tout juste sorti de Kaer Morhen, le jeune Geralt enchaîne ses premiers contrats de sorceleur. Son sens de la justice le met vite dans de sales draps, jusqu'à ce qu'un vieux sorceleur, Preston Holt, le prenne sous son aile pour lui apprendre le métier sur les routes."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "2024",
+        "fr": "2025"
+      },
+      "chrono": 1,
+      "notes": "Roman · préquelle : la jeunesse de Geralt"
+    },
+    {
+      "list_id": "b_xxd4hr3s",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Ostatnie życzenie",
+        "fr": "Le Dernier Vœu"
+      },
+      "synopsis": {
+        "en": "Wounded, Geralt of Rivia recovers at the temple of Melitele, in the care of the priestess Nenneke. Between conversations, he recalls past contracts: a princess turned into a striga, a beast that is not quite one, and how he met the bard Dandelion and the sorceress Yennefer.",
+        "fr": "Blessé, Geralt de Riv se remet de ses plaies au temple de Melitele, auprès de la prêtresse Nenneke. Entre deux conversations, il se souvient de ses contrats passés : une princesse changée en strige, une bête qui n'en est pas tout à fait une, sa rencontre avec le barde Jaskier et la magicienne Yennefer."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1993",
+        "fr": "2003"
+      },
+      "chrono": 2,
+      "notes": "Recueil de nouvelles"
+    },
+    {
+      "list_id": "b_9sckbhmc",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Sezon burz",
+        "fr": "La Saison des orages"
+      },
+      "synopsis": {
+        "en": "Arrested in Kerack over a matter beyond him, Geralt has his swords stolen. To get them back he must deal with the sorceress Lytta Neyd and get caught up in the schemes of powerful mages. The novel takes place between two stories of The Last Wish.",
+        "fr": "Arrêté à Kerack pour une affaire qui le dépasse, Geralt se fait voler ses épées. Pour les retrouver, il doit fréquenter la magicienne Lytta Neyd et se mêler aux intrigues de puissants sorciers. Le roman se déroule entre deux nouvelles du Dernier Vœu."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "2013",
+        "fr": "2015"
+      },
+      "chrono": 3,
+      "notes": "Roman · se déroule entre deux nouvelles du Dernier Vœu"
+    },
+    {
+      "list_id": "b_6xv6rgbr",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Miecz przeznaczenia",
+        "fr": "L'Épée de la providence"
+      },
+      "synopsis": {
+        "en": "A second story collection: Geralt joins knights and mages on a dragon hunt, keeps meeting Yennefer in a stormy relationship, and crosses paths with a runaway girl in the forest of Brokilon. Little by little, destiny and the Law of Surprise take center stage.",
+        "fr": "Second recueil de nouvelles : Geralt part chasser un dragon aux côtés de chevaliers et de magiciens, revoit Yennefer au fil d'une liaison orageuse et croise, dans la forêt de Brokilon, une fillette en fuite. Peu à peu, la question du destin et de la loi de la Surprise prend toute sa place."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1992",
+        "fr": "2008"
+      },
+      "chrono": 4,
+      "notes": "Recueil de nouvelles"
+    },
+    {
+      "list_id": "b_l7zgenk2",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Krew elfów",
+        "fr": "Le Sang des elfes"
+      },
+      "synopsis": {
+        "en": "The war with Nilfgaard has ravaged the North and the kings are preparing the next one. Geralt hides young Ciri at Kaer Morhen, where the witchers train her, then entrusts her to Yennefer so she can learn to master her powers, while spies hunt for her.",
+        "fr": "La guerre contre Nilfgaard a ravagé le Nord et les rois préparent la suivante. Geralt cache la jeune Ciri à Kaer Morhen, où les sorceleurs l'entraînent, puis la confie à Yennefer pour qu'elle apprenne à maîtriser ses pouvoirs, alors que des espions la recherchent."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1994",
+        "fr": "2008"
+      },
+      "chrono": 5,
+      "notes": "Saga, tome 1"
+    },
+    {
+      "list_id": "b_z42tr7hz",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Czas pogardy",
+        "fr": "Le Temps du mépris"
+      },
+      "synopsis": {
+        "en": "Yennefer takes Ciri to the school of magic at Aretuza, while the mages of the North gather on the island of Thanedd. Geralt joins them there, as plots thicken between kings, mages and Nilfgaard, which is preparing a new offensive.",
+        "fr": "Yennefer conduit Ciri à l'école de magie d'Aretuza, tandis que les magiciens du Nord se réunissent sur l'île de Thanedd. Geralt les y rejoint, alors que les complots se nouent entre souverains, magiciens et Nilfgaard, qui prépare une nouvelle offensive."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1995",
+        "fr": "2009"
+      },
+      "chrono": 6,
+      "notes": "Saga, tome 2"
+    },
+    {
+      "list_id": "b_yvgel6d8",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Chrzest ognia",
+        "fr": "Le Baptême du feu"
+      },
+      "synopsis": {
+        "en": "Still wounded, Geralt heads south in search of Ciri, across lands ravaged by war. On the way an unlikely company forms around him: Dandelion, the archer Milva, a band of dwarves led by Zoltan Chivay and a mysterious barber-surgeon, Regis.",
+        "fr": "Encore blessé, Geralt part vers le sud à la recherche de Ciri, à travers des terres ravagées par la guerre. En chemin se forme autour de lui une compagnie improbable : Jaskier, l'archère Milva, des nains menés par Zoltan Chivay et un mystérieux barbier-chirurgien, Regis."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1996",
+        "fr": "2010"
+      },
+      "chrono": 7,
+      "notes": "Saga, tome 3"
+    },
+    {
+      "list_id": "b_wtv8s42u",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Wieża Jaskółki",
+        "fr": "La Tour de l'hirondelle"
+      },
+      "synopsis": {
+        "en": "Wounded and hunted, Ciri finds shelter in the marshes with an old hermit, Vysogota, to whom she tells her story. Meanwhile Geralt's company keeps searching, and a ruthless bounty hunter, Leo Bonhart, is on the girl's trail.",
+        "fr": "Blessée et traquée, Ciri trouve refuge dans les marais chez un vieil ermite, Vysogota, à qui elle raconte son histoire. Pendant ce temps, la compagnie de Geralt poursuit sa route, et un chasseur de primes impitoyable, Leo Bonhart, s'est lancé sur les traces de la jeune fille."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1997",
+        "fr": "2010"
+      },
+      "chrono": 8,
+      "notes": "Saga, tome 4"
+    },
+    {
+      "list_id": "b_7nxwzztd",
+      "original_language": "pl",
+      "titles": {
+        "pl": "Pani Jeziora",
+        "fr": "La Dame du lac"
+      },
+      "synopsis": {
+        "en": "Ciri finds herself in an unknown world, among elves who expect a great deal from her. Meanwhile Geralt's company spends the winter in the duchy of Toussaint, as the war between the North and Nilfgaard nears its end.",
+        "fr": "Ciri se retrouve dans un monde inconnu, chez des elfes qui attendent beaucoup d'elle. De son côté, la compagnie de Geralt passe l'hiver dans le duché de Toussaint, pendant que la guerre entre le Nord et Nilfgaard approche de son dénouement."
+      },
+      "authors": [
+        "Andrzej Sapkowski"
+      ],
+      "releases": {
+        "pl": "1999",
+        "fr": "2011"
+      },
+      "chrono": 9,
+      "notes": "Saga, tome 5"
+    }
+  ]
+}
