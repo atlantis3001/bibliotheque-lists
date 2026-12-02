@@ -1,0 +1,1316 @@
+{
+  "name": "Agatha Christie",
+  "list_id": "s_f6expn3d",
+  "books": [
+    {
+      "list_id": "b_rmlku575",
+      "original_language": "en",
+      "titles": {
+        "en": "The Mysterious Affair at Styles",
+        "fr": "La Mystérieuse Affaire de Styles"
+      },
+      "synopsis": {
+        "en": "During the First World War, Captain Hastings is staying at Styles Court in Essex with an old friend. When the wealthy mistress of the house dies of poisoning, he turns to Hercule Poirot, a Belgian refugee living nearby, to investigate.",
+        "fr": "Pendant la Première Guerre mondiale, le capitaine Hastings séjourne à Styles Court, dans l'Essex, chez un vieil ami. Quand la riche maîtresse des lieux meurt empoisonnée, il fait appel à Hercule Poirot, réfugié belge installé non loin, pour mener l'enquête."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1921"
+      },
+      "chrono": 1,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_joiqv3m7",
+      "original_language": "en",
+      "titles": {
+        "en": "The Secret Adversary",
+        "fr": "Mr Brown"
+      },
+      "synopsis": {
+        "en": "London, 1920: Tommy and Tuppence, two penniless young people back from the war, set up a small business as adventurers for hire. Their first case sends them after a missing young woman, Jane Finn, who may hold a highly sought-after secret document.",
+        "fr": "Londres, 1920 : Tommy et Tuppence, deux jeunes gens démobilisés et sans le sou, fondent une petite agence d'aventuriers. Leur première affaire les lance sur la piste d'une jeune femme disparue, Jane Finn, qui détiendrait un document secret très convoité."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1922"
+      },
+      "chrono": 2,
+      "notes": "Tommy et Tuppence"
+    },
+    {
+      "list_id": "b_ypqz5o55",
+      "original_language": "en",
+      "titles": {
+        "en": "The Murder on the Links",
+        "fr": "Le Crime du golf"
+      },
+      "synopsis": {
+        "en": "Summoned to northern France by a wealthy man who fears for his life, Hercule Poirot and Hastings reach Merlinville-sur-Mer too late: Paul Renauld has just been found stabbed in a freshly dug grave beside a golf course.",
+        "fr": "Appelé en France par un riche homme d'affaires qui craint pour sa vie, Hercule Poirot arrive à Merlinville-sur-Mer avec Hastings, mais trop tard : Paul Renauld vient d'être retrouvé poignardé dans une tombe fraîchement creusée près d'un terrain de golf."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1923"
+      },
+      "chrono": 3,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_k3xna310",
+      "original_language": "en",
+      "titles": {
+        "en": "The Man in the Brown Suit",
+        "fr": "L'Homme au complet marron"
+      },
+      "synopsis": {
+        "en": "In London, adventurous young Anne Beddingfeld sees a man fall onto the live rail at Hyde Park Corner tube station. She picks up a cryptic note dropped at the scene, and that scrap of paper sets her on a trail leading all the way to South Africa.",
+        "fr": "À Londres, la jeune et audacieuse Anne Beddingfeld voit un homme tomber sur les rails du métro à Hyde Park Corner. Elle ramasse un mystérieux billet tombé à terre, et ce simple bout de papier l'entraîne dans une aventure qui la mène jusqu'en Afrique du Sud."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1924"
+      },
+      "chrono": 4,
+      "notes": "Colonel Race"
+    },
+    {
+      "list_id": "b_u0t8xt3q",
+      "original_language": "en",
+      "titles": {
+        "en": "The Secret of Chimneys",
+        "fr": "Le Secret de Chimneys"
+      },
+      "synopsis": {
+        "en": "Lord Caterham reluctantly agrees, at George Lomax's urging, to host a weekend party at his country house, Chimneys. Soon after the guests arrive, a man is killed in the house, and the police settle in among them.",
+        "fr": "Lord Caterham accepte à contrecœur, sur l'insistance de George Lomax, de recevoir un week-end d'invités dans sa demeure de Chimneys. Peu après leur arrivée, un meurtre est commis dans la maison, et la police s'installe parmi les hôtes."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1925"
+      },
+      "chrono": 5,
+      "notes": "Superintendant Battle"
+    },
+    {
+      "list_id": "b_7517w5ab",
+      "original_language": "en",
+      "titles": {
+        "en": "The Murder of Roger Ackroyd",
+        "fr": "Le Meurtre de Roger Ackroyd"
+      },
+      "synopsis": {
+        "en": "In the village of King's Abbot, Dr Sheppard is called to a wealthy widow's death. That same evening his friend Roger Ackroyd is found stabbed in his study, and Hercule Poirot, living quietly in retirement nearby, is asked to investigate.",
+        "fr": "Dans le village de King's Abbot, le docteur Sheppard est appelé pour constater la mort d'une riche veuve. Le soir même, son ami Roger Ackroyd est retrouvé poignardé dans son bureau, et Hercule Poirot, retiré dans le coin, est prié d'enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1926"
+      },
+      "chrono": 6,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_gzavse5z",
+      "original_language": "en",
+      "titles": {
+        "en": "The Big Four",
+        "fr": "Les Quatre"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot is startled when a former Secret Service man collapses in his room after speaking of the Big Four, a formidable international crime cartel. With Hastings at his side, Poirot sets out to unmask this shadowy organisation.",
+        "fr": "Hercule Poirot est stupéfait quand un ancien agent secret s'effondre dans sa chambre après avoir évoqué les Quatre, une redoutable organisation criminelle internationale. Avec Hastings, Poirot se lance à la poursuite de ce cartel de l'ombre."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1927"
+      },
+      "chrono": 7,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_1db8iidq",
+      "original_language": "en",
+      "titles": {
+        "en": "The Mystery of the Blue Train",
+        "fr": "Le Train bleu"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot boards the Blue Train bound for the French Riviera. By morning, an American heiress, Ruth Kettering, has been found strangled in her compartment.",
+        "fr": "Hercule Poirot embarque à bord du Train bleu, en route pour la Côte d'Azur. Au matin, une riche héritière américaine, Ruth Kettering, est retrouvée étranglée dans son compartiment."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1928"
+      },
+      "chrono": 8,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_3yw0avtw",
+      "original_language": "en",
+      "titles": {
+        "en": "The Seven Dials Mystery",
+        "fr": "Les Sept Cadrans"
+      },
+      "synopsis": {
+        "en": "At Chimneys, a country house rented for the season, guests play a prank on the sleepy Gerry Wade by hiding eight alarm clocks in his room. The next morning he is found dead in bed, a sleeping draught on his nightstand.",
+        "fr": "À Chimneys, loué pour la saison, des invités jouent un tour au dormeur Gerry Wade en cachant huit réveils dans sa chambre. Le lendemain matin, on le trouve mort dans son lit, un somnifère sur sa table de nuit."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1929"
+      },
+      "chrono": 9,
+      "notes": "Superintendant Battle"
+    },
+    {
+      "list_id": "b_qhd4a9uz",
+      "original_language": "en",
+      "titles": {
+        "en": "The Murder at the Vicarage",
+        "fr": "L'Affaire Protheroe"
+      },
+      "synopsis": {
+        "en": "In the village of St Mary Mead, Colonel Protheroe, a magistrate and churchwarden disliked by nearly everyone, is found shot dead at the vicar's desk. Miss Marple, a sharp-eyed neighbour of the vicarage, begins to investigate.",
+        "fr": "Dans le village de St Mary Mead, le colonel Protheroe, magistrat et marguillier détesté de tous, est retrouvé abattu dans le bureau du pasteur. Miss Marple, voisine du presbytère et fine observatrice, se met à enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1930"
+      },
+      "chrono": 10,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_5lk8nwyp",
+      "original_language": "en",
+      "titles": {
+        "en": "The Sittaford Mystery",
+        "fr": "Cinq Heures vingt-cinq"
+      },
+      "synopsis": {
+        "en": "On a snowy evening on Dartmoor, a table-turning séance announces that Captain Trevelyan has been murdered. Alarmed for his friend, Major Burnaby sets off on foot through the snow towards Exhampton, where the captain lives.",
+        "fr": "Par une soirée de neige sur Dartmoor, une séance de spiritisme annonce que le capitaine Trevelyan a été assassiné. Inquiet pour son ami, le major Burnaby se met en route à pied dans la neige vers Exhampton, où vit le capitaine."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1931"
+      },
+      "chrono": 11
+    },
+    {
+      "list_id": "b_g61uqt92",
+      "original_language": "en",
+      "titles": {
+        "en": "Peril at End House",
+        "fr": "La Maison du péril"
+      },
+      "synopsis": {
+        "en": "On holiday in Cornwall, Hercule Poirot and Hastings meet Nick Buckley, the owner of End House, just after a bullet narrowly misses her. Poirot is convinced she is in danger and sets out to protect her.",
+        "fr": "En vacances en Cornouailles, Hercule Poirot et Hastings font la connaissance de Nick Buckley, propriétaire de End House, juste après qu'une balle l'a frôlée. Poirot est convaincu qu'elle est en danger et décide de la protéger."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1932"
+      },
+      "chrono": 12,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_d683wv88",
+      "original_language": "en",
+      "titles": {
+        "en": "Lord Edgware Dies",
+        "fr": "Le Couteau sur la nuque"
+      },
+      "synopsis": {
+        "en": "After a show by the impressionist Carlotta Adams, actress Jane Wilkinson asks Hercule Poirot to persuade her husband, Lord Edgware, to grant her a divorce. The next morning Edgware is found murdered at his London home.",
+        "fr": "Après un spectacle de l'imitatrice Carlotta Adams, l'actrice Jane Wilkinson demande à Hercule Poirot de convaincre son mari, lord Edgware, de lui accorder le divorce. Le lendemain matin, celui-ci est retrouvé assassiné chez lui, à Londres."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1933"
+      },
+      "chrono": 13,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_bzb9w1zv",
+      "original_language": "en",
+      "titles": {
+        "en": "Murder on the Orient Express",
+        "fr": "Le Crime de l'Orient-Express"
+      },
+      "synopsis": {
+        "en": "When heavy snowfall stops the Orient Express in the night, Hercule Poirot, on his way back to London, is drawn into a murder investigation aboard the train. Trapped with a closed circle of passengers who each have secrets, he must find the truth.",
+        "fr": "Bloqué par d'épaisses chutes de neige, l'Orient-Express s'immobilise en pleine nuit. Hercule Poirot, qui rentrait à Londres, doit mener l'enquête sur un meurtre commis à bord, parmi des voyageurs qui ont tous leurs secrets."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1934"
+      },
+      "chrono": 14,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_00w8fo71",
+      "original_language": "en",
+      "titles": {
+        "en": "Why Didn't They Ask Evans?",
+        "fr": "Pourquoi pas Evans ?"
+      },
+      "synopsis": {
+        "en": "Bobby Jones, the fourth son of a vicar, is playing golf in the Welsh seaside town of Marchbolt when he finds a man dying below the cliff. The stranger's last words, \"Why didn't they ask Evans?\", launch him into a puzzling mystery.",
+        "fr": "Bobby Jones, quatrième fils d'un pasteur, joue au golf dans la station galloise de Marchbolt quand il découvre un homme mourant au pied de la falaise. Les dernières paroles de l'inconnu, « Pourquoi n'ont-ils pas demandé à Evans ? », le lancent dans une énigme."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1934"
+      },
+      "chrono": 15
+    },
+    {
+      "list_id": "b_kgnm48ap",
+      "original_language": "en",
+      "titles": {
+        "en": "Three Act Tragedy",
+        "fr": "Drame en trois actes"
+      },
+      "synopsis": {
+        "en": "At a dinner party given in Cornwall by stage actor Sir Charles Cartwright, the Reverend Babbington dies after sipping a cocktail. When another guest later dies too, Hercule Poirot and his friends begin to investigate.",
+        "fr": "Lors d'un dîner donné en Cornouailles par l'acteur Sir Charles Cartwright, le révérend Babbington meurt après avoir bu un cocktail. Quand un autre convive décède à son tour, Hercule Poirot et ses amis commencent à enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1935"
+      },
+      "chrono": 16,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_d2fkg0d7",
+      "original_language": "en",
+      "titles": {
+        "en": "Death in the Clouds",
+        "fr": "La Mort dans les nuages"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot is among the passengers on a flight from Paris to London when Madame Giselle, a French moneylender, is found dead in the rear cabin. A dart lies on the floor, and the question is how anyone could have killed her unnoticed.",
+        "fr": "Dans l'avion qui relie Paris à Londres, Hercule Poirot est l'un des passagers quand on découvre Madame Giselle, prêteuse sur gages française, morte dans la cabine arrière. Une fléchette est retrouvée au sol : comment a-t-on pu la tuer sans que personne ne remarque rien ?"
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1935"
+      },
+      "chrono": 17,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_2e166zn6",
+      "original_language": "en",
+      "titles": {
+        "en": "The A.B.C. Murders",
+        "fr": "A.B.C. contre Poirot"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot receives a letter signed A.B.C. announcing a coming crime. As murders follow, with victims whose names run in alphabetical order and no apparent motive, Poirot and Hastings join Chief Inspector Japp's investigation.",
+        "fr": "Hercule Poirot reçoit une lettre signée A.B.C. qui annonce un crime imminent. Quand les meurtres se succèdent, avec des victimes dont les noms suivent l'ordre alphabétique et sans mobile apparent, Poirot et Hastings rejoignent l'inspecteur Japp."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1936"
+      },
+      "chrono": 18,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_o1h65i66",
+      "original_language": "en",
+      "titles": {
+        "en": "Murder in Mesopotamia",
+        "fr": "Meurtre en Mésopotamie"
+      },
+      "synopsis": {
+        "en": "Nurse Amy Leatheran is hired to look after Louise Leidner, wife of an archaeologist, at a dig in Iraq, where Louise fears a threat from her past. When Louise is found dead in her bedroom, Hercule Poirot is called in.",
+        "fr": "L'infirmière Amy Leatheran est engagée pour soigner Louise Leidner, épouse d'un archéologue, sur un chantier de fouilles en Irak, où celle-ci se sent menacée. Quand Louise est retrouvée morte dans sa chambre, Hercule Poirot est appelé à la rescousse."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1936"
+      },
+      "chrono": 19,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_kxon8l18",
+      "original_language": "en",
+      "titles": {
+        "en": "Cards on the Table",
+        "fr": "Cartes sur table"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot is invited to dinner by Mr Shaitana, a wealthy collector fascinated by criminals who escaped justice. The evening ends after a game of bridge, when Shaitana is found stabbed and every guest had the opportunity to do it.",
+        "fr": "Hercule Poirot est invité à dîner par M. Shaitana, riche collectionneur fasciné par les criminels qui ont échappé à la justice. La soirée s'achève par une partie de bridge, au terme de laquelle Shaitana est retrouvé poignardé, chaque invité ayant pu commettre le crime."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1936"
+      },
+      "chrono": 20,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_7pl6tpwk",
+      "original_language": "en",
+      "titles": {
+        "en": "Dumb Witness",
+        "fr": "Témoin muet"
+      },
+      "synopsis": {
+        "en": "Wealthy spinster Emily Arundell writes to Hercule Poirot, convinced someone tried to kill her after a fall at her home. By the time he arrives, he learns she has died, and her family had blamed the fall on her dog's ball.",
+        "fr": "Miss Emily Arundell, riche vieille demoiselle, écrit à Hercule Poirot, persuadée qu'on a tenté de la tuer après une chute chez elle. Lorsque Poirot arrive, il apprend qu'elle est déjà morte, alors que sa famille avait attribué la chute à la balle de son chien."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1937"
+      },
+      "chrono": 21,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_bwwi67xy",
+      "original_language": "en",
+      "titles": {
+        "en": "Death on the Nile",
+        "fr": "Mort sur le Nil"
+      },
+      "synopsis": {
+        "en": "Holidaying in Aswan, Hercule Poirot is approached by heiress Linnet Doyle, who asks for his help, but he declines. Her jealous former friend Jacqueline de Bellefort follows Linnet and her new husband onto the Nile steamer Karnak.",
+        "fr": "En vacances à Assouan, Hercule Poirot est approché par l'héritière Linnet Doyle, qui sollicite son aide, mais il refuse. Jacqueline de Bellefort, son ancienne amie jalouse, les suit pourtant, elle et son nouveau mari, sur le vapeur Karnak qui remonte le Nil."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1937"
+      },
+      "chrono": 22,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_i3oj9b8n",
+      "original_language": "en",
+      "titles": {
+        "en": "Appointment with Death",
+        "fr": "Rendez-vous avec la mort"
+      },
+      "synopsis": {
+        "en": "On holiday in Jerusalem, Hercule Poirot overhears a young man say that his stepmother has got to be killed. Soon afterwards, on a trip to Petra, the domineering Mrs Boynton is found dead, and Poirot offers to solve the case within twenty-four hours.",
+        "fr": "En vacances à Jérusalem, Hercule Poirot entend un jeune homme déclarer qu'il faut que sa belle-mère meure. Peu après, au cours d'une excursion à Petra, la tyrannique Mrs Boynton est retrouvée morte, et Poirot s'engage à résoudre l'affaire en vingt-quatre heures."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1938"
+      },
+      "chrono": 23,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_va67pr3b",
+      "original_language": "en",
+      "titles": {
+        "en": "Hercule Poirot's Christmas",
+        "fr": "Le Noël d'Hercule Poirot"
+      },
+      "synopsis": {
+        "en": "Millionaire Simeon Lee unexpectedly invites his estranged family to spend Christmas at his home, and they greet the gesture with suspicion. On Christmas Eve a crash and a scream ring out; they break down his locked door and find him dead, and Hercule Poirot investigates.",
+        "fr": "Le millionnaire Simeon Lee invite sa famille désunie à passer Noël chez lui, ce qui éveille la méfiance de tous. Le soir de Noël, un grand fracas et un cri retentissent ; la porte de sa chambre est forcée et on le trouve mort, ce qui amène Hercule Poirot à enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1938"
+      },
+      "chrono": 24,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_6sav6lkg",
+      "original_language": "en",
+      "titles": {
+        "en": "Murder Is Easy",
+        "fr": "Un meurtre est-il facile ?"
+      },
+      "synopsis": {
+        "en": "On a train, retired policeman Luke Fitzwilliam meets Miss Pinkerton, who says she is going to report a serial killer in her village. When she dies and the next person on her list dies as well, Luke travels to Wychwood under Ashe to investigate.",
+        "fr": "Dans un train, Luke Fitzwilliam, policier à la retraite, croise Miss Pinkerton, qui lui confie vouloir dénoncer un tueur en série dans son village. Quand elle meurt, puis que la prochaine personne de sa liste disparaît aussi, Luke part pour Wychwood under Ashe."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1939"
+      },
+      "chrono": 25,
+      "notes": "Superintendant Battle"
+    },
+    {
+      "list_id": "b_35hp4hw2",
+      "original_language": "en",
+      "titles": {
+        "en": "And Then There Were None",
+        "fr": "Ils étaient dix"
+      },
+      "synopsis": {
+        "en": "Ten people with nothing in common gather on a remote island off the Devon coast, invited by a host who never appears. A recording accuses each of them of a past death, and then they begin dying one by one.",
+        "fr": "Dix personnes que rien ne relie sont réunies sur une île isolée au large du Devon, à l'invitation d'un hôte qui ne se montre jamais. Un enregistrement accuse chacune d'une mort passée, puis elles commencent à mourir l'une après l'autre."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1939"
+      },
+      "chrono": 26,
+      "notes": "Ancien titre français : Dix Petits Nègres"
+    },
+    {
+      "list_id": "b_fuz1ah3q",
+      "original_language": "en",
+      "titles": {
+        "en": "Sad Cypress",
+        "fr": "Je ne suis pas coupable"
+      },
+      "synopsis": {
+        "en": "Elinor Carlisle and Roddy Welman are engaged and expect to inherit from their wealthy aunt, Laura Welman. Their plans are shaken when Elinor receives an anonymous letter claiming that someone is currying favour with the aunt.",
+        "fr": "Elinor Carlisle et Roddy Welman, fiancés, comptent hériter de leur riche tante Laura Welman. Leurs projets sont troublés quand Elinor reçoit une lettre anonyme affirmant que quelqu'un cherche à s'attirer les faveurs de la tante."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1940"
+      },
+      "chrono": 27,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_w82e5mi6",
+      "original_language": "en",
+      "titles": {
+        "en": "One, Two, Buckle My Shoe",
+        "fr": "Un, deux, trois..."
+      },
+      "synopsis": {
+        "en": "Hercule Poirot visits his dentist, Dr Morley. Soon afterwards he learns that Morley has been found dead of a gunshot wound; the police call it suicide, but Poirot has doubts and starts to investigate.",
+        "fr": "Hercule Poirot se rend chez son dentiste, le docteur Morley. Peu après, il apprend que celui-ci a été trouvé mort d'une balle ; la police conclut au suicide, mais Poirot en doute et commence à enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1940"
+      },
+      "chrono": 28,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_v54mgt7d",
+      "original_language": "en",
+      "titles": {
+        "en": "Evil Under the Sun",
+        "fr": "Les Vacances d'Hercule Poirot"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot takes a quiet holiday at a secluded Devon hotel, where he notices Arlena Marshall, a flirtatious former actress many guests dislike. When she is murdered during his stay, he is drawn into the investigation.",
+        "fr": "Hercule Poirot prend des vacances tranquilles dans un hôtel isolé du Devon, où il remarque Arlena Marshall, ancienne actrice séductrice dont beaucoup de clients ne veulent pas. Quand elle est assassinée pendant son séjour, il se met à enquêter."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1941"
+      },
+      "chrono": 29,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_c9xhmjdv",
+      "original_language": "en",
+      "titles": {
+        "en": "N or M?",
+        "fr": "N ou M ?"
+      },
+      "synopsis": {
+        "en": "With the Second World War under way, Tommy and Tuppence Beresford, now middle-aged, feel sidelined. Tommy is sent undercover to a seaside boarding house to track down German spies, but Tuppence is determined to be in on it.",
+        "fr": "La Seconde Guerre mondiale a commencé et Tommy et Tuppence Beresford, désormais quinquagénaires, se sentent mis à l'écart. Tommy est envoyé sous couverture dans une pension de famille balnéaire pour démasquer des espions allemands, mais Tuppence compte bien y être aussi."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1941"
+      },
+      "chrono": 30,
+      "notes": "Tommy et Tuppence"
+    },
+    {
+      "list_id": "b_wkwr2l40",
+      "original_language": "en",
+      "titles": {
+        "en": "The Body in the Library",
+        "fr": "Un cadavre dans la bibliothèque"
+      },
+      "synopsis": {
+        "en": "At Gossington Hall, home of Colonel and Dolly Bantry, the body of a young woman nobody knows is found on the library hearth rug. Dolly calls her friend Miss Marple while the police begin their investigation.",
+        "fr": "Au manoir de Gossington Hall, chez le colonel et Dolly Bantry, on découvre sur le tapis de la bibliothèque le corps d'une jeune femme que personne ne connaît. Dolly appelle son amie Miss Marple, tandis que la police commence l'enquête."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1942"
+      },
+      "chrono": 31,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_wwri7614",
+      "original_language": "en",
+      "titles": {
+        "en": "Five Little Pigs",
+        "fr": "Cinq Petits Cochons"
+      },
+      "synopsis": {
+        "en": "Sixteen years after Caroline Crale was convicted of poisoning her husband, her daughter Carla receives a letter in which her mother protests her innocence. She asks Hercule Poirot to reopen the case, and he questions the five people present that day.",
+        "fr": "Seize ans après la condamnation de Caroline Crale pour l'empoisonnement de son mari, sa fille Carla reçoit une lettre où sa mère clame son innocence. Elle demande à Hercule Poirot de rouvrir le dossier, et il interroge les cinq personnes présentes ce jour-là."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1942"
+      },
+      "chrono": 32,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_kj79s75v",
+      "original_language": "en",
+      "titles": {
+        "en": "The Moving Finger",
+        "fr": "La Plume empoisonnée"
+      },
+      "synopsis": {
+        "en": "Jerry Burton, recovering from an accident, moves with his sister Joanna to the quiet Devon town of Lymstock. They soon receive an anonymous letter falsely claiming they are lovers, and learn that many residents have had similar letters.",
+        "fr": "Jerry Burton, convalescent, s'installe avec sa soeur Joanna dans la paisible ville de Lymstock, dans le Devon. Ils reçoivent bientôt une lettre anonyme qui les accuse faussement d'être amants, et découvrent que beaucoup d'habitants en ont reçu de semblables."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1943"
+      },
+      "chrono": 33,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_6dst3lia",
+      "original_language": "en",
+      "titles": {
+        "en": "Towards Zero",
+        "fr": "L'Heure zéro"
+      },
+      "synopsis": {
+        "en": "Bedridden Lady Tressilian hosts guests at her seaside home, Gull's Point. Tennis star Nevile Strange insists on bringing both his new wife, Kay, and his former wife, Audrey, making the house party an uncomfortable one.",
+        "fr": "Lady Tressilian, clouée au lit, invite du monde dans sa maison du bord de mer à Gull's Point. Le champion de tennis Nevile Strange insiste pour amener à la fois sa nouvelle épouse Kay et son ex-femme Audrey, ce qui rend l'ambiance du séjour très tendue."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1944"
+      },
+      "chrono": 34,
+      "notes": "Superintendant Battle"
+    },
+    {
+      "list_id": "b_2zqww79e",
+      "original_language": "en",
+      "titles": {
+        "en": "Death Comes as the End",
+        "fr": "La mort n'est pas une fin"
+      },
+      "synopsis": {
+        "en": "In ancient Egypt, the mortuary priest Imhotep brings home a new concubine, Nofret, who soon stirs resentment in his family. When deaths begin, the household fears a curse.",
+        "fr": "Dans l'Égypte antique, le prêtre Imhotep ramène du nord une nouvelle concubine, Nofret, qui suscite vite des rancoeurs dans sa famille. Quand surviennent des morts, la maisonnée redoute une malédiction."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1945"
+      },
+      "chrono": 35
+    },
+    {
+      "list_id": "b_zdz6fk6m",
+      "original_language": "en",
+      "titles": {
+        "en": "Sparkling Cyanide",
+        "fr": "Meurtre au champagne"
+      },
+      "synopsis": {
+        "en": "Rosemary Barton dies after drinking cyanide-laced champagne at a London restaurant, and the death is ruled a suicide. A year later, anonymous letters convince her husband, George, that she was murdered, and he sets out to re-stage the dinner with the same guests.",
+        "fr": "Rosemary Barton meurt après avoir bu du champagne au cyanure dans un restaurant londonien, et l'on conclut au suicide. Un an plus tard, des lettres anonymes persuadent son mari George qu'elle a été assassinée, et il décide de reconstituer le dîner avec les mêmes invités."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1945"
+      },
+      "chrono": 36,
+      "notes": "Colonel Race"
+    },
+    {
+      "list_id": "b_0kyu4085",
+      "original_language": "en",
+      "titles": {
+        "en": "The Hollow",
+        "fr": "Le Vallon"
+      },
+      "synopsis": {
+        "en": "Invited to lunch by Lucy Angkatell, Hercule Poirot finds a bleeding man by the swimming pool, with the other guests around him. He first takes it for a scene staged for his amusement, but Dr John Christow is really dead.",
+        "fr": "Invité à déjeuner chez Lucy Angkatell, Hercule Poirot découvre au bord de la piscine un homme en sang, entouré des autres invités. Il croit d'abord à une mise en scène destinée à l'amuser, mais le docteur John Christow est bel et bien mort."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1946"
+      },
+      "chrono": 37,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_xm7bk11r",
+      "original_language": "en",
+      "titles": {
+        "en": "Taken at the Flood",
+        "fr": "Le Flux et le Reflux"
+      },
+      "synopsis": {
+        "en": "In 1944, Gordon Cloade marries Rosaleen Underhay, a widow he met on a ship, and days later an air raid destroys his London home. Only Rosaleen and her brother David survive, and since no new will was made, she inherits his fortune.",
+        "fr": "En 1944, Gordon Cloade épouse Rosaleen Underhay, une veuve rencontrée sur un bateau. Quelques jours plus tard, un raid aérien détruit sa maison de Londres : seuls Rosaleen et son frère David survivent, et faute de nouveau testament, c'est elle qui hérite de la fortune."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1948"
+      },
+      "chrono": 38,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_z7xqas9z",
+      "original_language": "en",
+      "titles": {
+        "en": "Crooked House",
+        "fr": "La Maison biscornue"
+      },
+      "synopsis": {
+        "en": "Three generations of the wealthy Leonides family live under the rule of patriarch Aristide, who is poisoned with his own eye medicine. His granddaughter Sophia tells her fiancé Charles Hayward they cannot marry until the killer is found, and Charles investigates with Chief Inspector Taverner.",
+        "fr": "Trois générations de la riche famille Leonides vivent sous le toit du patriarche Aristide, empoisonné avec son propre collyre. Sophia dit alors à son fiancé Charles Hayward qu'ils ne pourront se marier avant que le coupable soit démasqué, et Charles enquête avec l'inspecteur Taverner."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1949"
+      },
+      "chrono": 39
+    },
+    {
+      "list_id": "b_4kvdw3op",
+      "original_language": "en",
+      "titles": {
+        "en": "A Murder Is Announced",
+        "fr": "Un meurtre sera commis le..."
+      },
+      "synopsis": {
+        "en": "In the village of Chipping Cleghorn, a newspaper notice announces a murder at Little Paddocks, home of Letitia Blacklock, and curious neighbours gather. At the stated time the lights go out, a masked gunman bursts in, and a man lies dead; Miss Marple and Inspector Craddock investigate.",
+        "fr": "Dans le village de Chipping Cleghorn, une annonce de journal prévoit un meurtre à Little Paddocks, chez Letitia Blacklock. Les voisins curieux s'y rassemblent ; à l'heure dite, les lumières s'éteignent, un inconnu fait irruption armé d'un revolver, et un homme est mort."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1950"
+      },
+      "chrono": 40,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_iz5ejmt7",
+      "original_language": "en",
+      "titles": {
+        "en": "They Came to Baghdad",
+        "fr": "Rendez-vous à Bagdad"
+      },
+      "synopsis": {
+        "en": "A summit of world powers is planned in Baghdad, but its secrecy has been breached and a shadowy group means to sabotage it. Adventurous Victoria Jones finds a dying spy in her hotel room, and his last words draw her into the plot.",
+        "fr": "Un sommet des grandes puissances doit se tenir à Bagdad, mais son secret a été éventé et un groupe de l'ombre prépare un sabotage. Victoria Jones, jeune femme aventureuse, trouve un espion mourant dans sa chambre d'hôtel, et ses dernières paroles l'entraînent dans l'affaire."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1951"
+      },
+      "chrono": 41
+    },
+    {
+      "list_id": "b_qggsssjt",
+      "original_language": "en",
+      "titles": {
+        "en": "Mrs McGinty's Dead",
+        "fr": "Mrs McGinty est morte"
+      },
+      "synopsis": {
+        "en": "Superintendent Spence asks Hercule Poirot to find evidence that could halt the execution of James Bentley, convicted of murdering his elderly landlady, Mrs McGinty. Poirot travels to the village of Broadhinny, where most people think Bentley is guilty.",
+        "fr": "Le surintendant Spence demande à Hercule Poirot de trouver de quoi empêcher l'exécution de James Bentley, condamné pour le meurtre de sa logeuse, Mrs McGinty. Poirot se rend dans le village de Broadhinny, où presque tout le monde croit Bentley coupable."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1952"
+      },
+      "chrono": 42,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_kac7fm3q",
+      "original_language": "en",
+      "titles": {
+        "en": "They Do It with Mirrors",
+        "fr": "Jeux de glaces"
+      },
+      "synopsis": {
+        "en": "Visiting London, Miss Marple agrees to call on her old school friend Carrie Louise Serrocold at Stonygates, a sprawling Victorian mansion, after Carrie Louise's sister voices concern. Several relatives are gathered there, and the household is soon thrown into turmoil.",
+        "fr": "De passage à Londres, Miss Marple accepte de rendre visite à son amie d'école Carrie Louise Serrocold à Stonygates, un vaste manoir victorien, car la soeur de celle-ci s'inquiète pour elle. À son arrivée, plusieurs proches sont réunis et la maison est bientôt bouleversée."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1952"
+      },
+      "chrono": 43,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_m4z2ocge",
+      "original_language": "en",
+      "titles": {
+        "en": "After the Funeral",
+        "fr": "Les Indiscrétions d'Hercule Poirot"
+      },
+      "synopsis": {
+        "en": "After the funeral of wealthy Richard Abernethie, his relatives gather at Enderby Hall for the reading of the will. The next day his sister Cora, who had claimed he was murdered, is found dead, and Hercule Poirot is called in.",
+        "fr": "Après l'enterrement du riche Richard Abernethie, ses proches se réunissent à Enderby Hall pour la lecture du testament. Le lendemain, sa soeur Cora, qui avait déclaré qu'il avait été assassiné, est retrouvée morte, et Hercule Poirot est appelé à la rescousse."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1953"
+      },
+      "chrono": 44,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_9solcu0i",
+      "original_language": "en",
+      "titles": {
+        "en": "A Pocket Full of Rye",
+        "fr": "Une poignée de seigle"
+      },
+      "synopsis": {
+        "en": "When London businessman Rex Fortescue dies of suspected poisoning, Scotland Yard Inspector Neele takes charge. Miss Marple soon arrives to help, as the investigation grows to include further deaths.",
+        "fr": "Rex Fortescue, homme d'affaires londonien, meurt d'un empoisonnement présumé, et l'inspecteur Neele de Scotland Yard prend l'affaire en main. Miss Marple ne tarde pas à le rejoindre, tandis que l'enquête s'étend à d'autres décès."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1953"
+      },
+      "chrono": 45,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_cj0l4gsh",
+      "original_language": "en",
+      "titles": {
+        "en": "Destination Unknown",
+        "fr": "Destination inconnue"
+      },
+      "synopsis": {
+        "en": "In Casablanca, Hilary Craven, a deserted wife and grieving mother, is contemplating suicide when British agent Jessop offers her a dangerous alternative. She agrees to impersonate a dying woman to help find a missing nuclear scientist, and sets off for an unknown destination.",
+        "fr": "À Casablanca, Hilary Craven, femme abandonnée et endeuillée, songe au suicide quand l'agent britannique Jessop lui propose une mission dangereuse. Elle accepte de se faire passer pour une mourante afin de retrouver un savant atomiste disparu, et s'embarque vers une destination inconnue."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1954"
+      },
+      "chrono": 46
+    },
+    {
+      "list_id": "b_jqzuz1ew",
+      "original_language": "en",
+      "titles": {
+        "en": "Hickory Dickory Dock",
+        "fr": "Pension Vanilos"
+      },
+      "synopsis": {
+        "en": "Hercule Poirot becomes intrigued by a strange run of petty thefts and vandalism at a student hostel on Hickory Road, where Mrs Hubbard is the warden. He comes to suspect something darker lies behind the incidents.",
+        "fr": "Hercule Poirot s'intéresse à une série de petits vols et d'actes de vandalisme dans une résidence d'étudiants de Hickory Road, dont Mrs Hubbard est la directrice. Il soupçonne bientôt que quelque chose de plus sombre se cache derrière ces incidents."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1955"
+      },
+      "chrono": 47,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_we2edjxz",
+      "original_language": "en",
+      "titles": {
+        "en": "Dead Man's Folly",
+        "fr": "Poirot joue le jeu"
+      },
+      "synopsis": {
+        "en": "Crime writer Ariadne Oliver invites Hercule Poirot to Nasse House in Devon, where she is staging a Murder Hunt for a village fête. She has noticed people in the household quietly altering her plans and admits a real murder would hardly surprise her.",
+        "fr": "La romancière Ariadne Oliver invite Hercule Poirot à Nasse House, dans le Devon, où elle organise une chasse au meurtre pour une fête de village. Elle sent que des gens de la maison modifient discrètement son jeu et admet qu'un vrai meurtre ne la surprendrait guère."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1956"
+      },
+      "chrono": 48,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_9uvzd6xl",
+      "original_language": "en",
+      "titles": {
+        "en": "4:50 from Paddington",
+        "fr": "Le Train de 16 h 50"
+      },
+      "synopsis": {
+        "en": "On her way to visit her friend Miss Marple, Elspeth McGillicuddy glimpses a woman being strangled in a passing train. Miss Marple then sends Lucy Eyelesbarrow, a freelance housekeeper, to work at nearby Rutherford Hall, where the body is thought to have been thrown.",
+        "fr": "En train pour rendre visite à son amie Miss Marple, Elspeth McGillicuddy aperçoit, par la vitre d'un train qui roule en sens inverse, un homme étrangler une femme. Miss Marple envoie alors Lucy Eyelesbarrow, gouvernante hors pair, travailler à Rutherford Hall, où le corps a dû être jeté."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1957"
+      },
+      "chrono": 49,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_9ah83u4z",
+      "original_language": "en",
+      "titles": {
+        "en": "Ordeal by Innocence",
+        "fr": "Témoin indésirable"
+      },
+      "synopsis": {
+        "en": "Two years after a man is convicted of murdering his mother, geophysicist Arthur Calgary comes forward with an alibi he did not know he could provide. His account reopens a family's grief and raises the question of who the real killer was.",
+        "fr": "Deux ans après la condamnation d'un jeune homme pour le meurtre de sa mère, le géophysicien Arthur Calgary se présente avec un alibi qu'il ignorait pouvoir fournir. Son témoignage rouvre le deuil d'une famille et pose la question du véritable coupable."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1958"
+      },
+      "chrono": 50
+    },
+    {
+      "list_id": "b_6aqyzcw7",
+      "original_language": "en",
+      "titles": {
+        "en": "Cat Among the Pigeons",
+        "fr": "Le Chat et les Pigeons"
+      },
+      "synopsis": {
+        "en": "Revolution breaks out in Ramat, and Prince Ali Yusuf asks his pilot to smuggle a fortune in jewels out of the country. The pilot hides them in the tennis racquet of his niece, a pupil at Meadowbank school, just before both men die in a plane crash.",
+        "fr": "Une révolution éclate au Ramat, et le prince Ali Yusuf charge son pilote de faire sortir du pays une fortune en pierres précieuses. Le pilote les cache dans la raquette de tennis de sa nièce, élève au pensionnat de Meadowbank, juste avant que les deux hommes ne disparaissent dans un accident d'avion."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1959"
+      },
+      "chrono": 51,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_pvxr3797",
+      "original_language": "en",
+      "titles": {
+        "en": "The Pale Horse",
+        "fr": "Le Cheval pâle"
+      },
+      "synopsis": {
+        "en": "A dying woman confesses to a Catholic priest and hands him a list of names along with a dark secret, but he is killed in the fog before he can act. As police investigate, Mark Easterbrook starts piecing together clues that draw him into the case.",
+        "fr": "Une mourante se confesse à un prêtre catholique et lui remet une liste de noms ainsi qu'un lourd secret, mais il est tué dans le brouillard avant d'avoir pu agir. Mark Easterbrook rassemble peu à peu des indices qui l'attirent dans l'affaire."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1961"
+      },
+      "chrono": 52
+    },
+    {
+      "list_id": "b_5qlojv4s",
+      "original_language": "en",
+      "titles": {
+        "en": "The Mirror Crack'd from Side to Side",
+        "fr": "Le miroir se brisa"
+      },
+      "synopsis": {
+        "en": "In St Mary Mead, Miss Marple trips and is helped up by Heather Badcock, who invites her in for tea and chats excitedly about their new neighbour, American film star Marina Gregg. Soon after, Heather collapses and dies at a fête hosted by Marina and her husband.",
+        "fr": "À St Mary Mead, Miss Marple trébuche et est relevée par Heather Badcock, qui l'invite à prendre le thé et lui parle avec enthousiasme de leur nouvelle voisine, l'actrice américaine Marina Gregg. Peu après, Heather s'effondre et meurt lors d'une fête organisée par Marina et son mari."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1962"
+      },
+      "chrono": 53,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_t23wzuco",
+      "original_language": "en",
+      "titles": {
+        "en": "The Clocks",
+        "fr": "Les Pendules"
+      },
+      "synopsis": {
+        "en": "Typist Sheila Webb arrives for an appointment at Wilbraham Crescent and finds a well-dressed man stabbed to death, surrounded by six clocks, four stopped at 4:13. Intelligence agent Colin Lamb, who crosses her path, enlists Hercule Poirot to solve the case from his armchair.",
+        "fr": "La dactylo Sheila Webb se rend à un rendez-vous à Wilbraham Crescent et y trouve un homme poignardé, entouré de six pendules dont quatre arrêtées à 4 h 13. Colin Lamb, agent des services secrets, la croise et demande à Hercule Poirot de résoudre l'affaire depuis son fauteuil."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1963"
+      },
+      "chrono": 54,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_1jcqw2rc",
+      "original_language": "en",
+      "titles": {
+        "en": "A Caribbean Mystery",
+        "fr": "Le major parlait trop"
+      },
+      "synopsis": {
+        "en": "Recovering at a hotel on the Caribbean island of St Honoré, Miss Marple listens to Major Palgrave, a talkative fellow guest, tell of a man who got away with murdering several wives. In the middle of the story, the Major abruptly changes the subject.",
+        "fr": "En convalescence dans un hôtel de l'île de Saint-Honoré, aux Caraïbes, Miss Marple écoute le major Palgrave, un voisin bavard, raconter l'histoire d'un homme qui aurait assassiné plusieurs épouses. En pleine histoire, le major change brusquement de sujet."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1964"
+      },
+      "chrono": 55,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_zk3n3yz7",
+      "original_language": "en",
+      "titles": {
+        "en": "At Bertram's Hotel",
+        "fr": "À l'hôtel Bertram"
+      },
+      "synopsis": {
+        "en": "Miss Marple spends a two-week London holiday at Bertram's Hotel, an establishment that recreates the Edwardian era with modern comforts. When a clergyman goes missing amid a string of train robberies, Chief Inspector Davy begins looking into the hotel and its guests.",
+        "fr": "Miss Marple passe quinze jours de vacances à Londres à l'hôtel Bertram, un établissement qui perpétue l'atmosphère de l'époque édouardienne. Quand un chanoine disparaît au milieu d'une série de vols de train, le commissaire Davy s'intéresse à l'hôtel et à ses clients."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1965"
+      },
+      "chrono": 56,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_8dwp1iai",
+      "original_language": "en",
+      "titles": {
+        "en": "Third Girl",
+        "fr": "La Troisième Fille"
+      },
+      "synopsis": {
+        "en": "Young Norma Restarick seeks out Hercule Poirot, fearing she may have committed a murder, but flees when she sees him in person. Poirot takes up the case, learning that his friend Ariadne Oliver sent her, and becomes convinced a killing lies behind her fears.",
+        "fr": "La jeune Norma Restarick vient trouver Hercule Poirot en craignant d'avoir commis un meurtre, mais s'enfuit en le voyant en personne. Poirot, poussé par son amie Ariadne Oliver, prend l'affaire et se persuade qu'un crime se cache derrière ses craintes."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1966"
+      },
+      "chrono": 57,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_x76godrx",
+      "original_language": "en",
+      "titles": {
+        "en": "Endless Night",
+        "fr": "La Nuit qui ne finit pas"
+      },
+      "synopsis": {
+        "en": "Michael Rogers, a restless 22-year-old former chauffeur, dreams of owning a house designed by the architect Rudolf Santonix. He falls for wealthy heiress Ellie Guteman, whom he meets at Gipsy's Acre, and they plan to build their dream home there.",
+        "fr": "Michael Rogers, jeune homme de vingt-deux ans, ancien chauffeur, rêve de posséder une maison conçue par l'architecte Rudolf Santonix. Il tombe amoureux de la riche héritière Ellie Guteman, rencontrée à Gipsy's Acre, et le couple décide de s'y faire construire sa demeure."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1967"
+      },
+      "chrono": 58
+    },
+    {
+      "list_id": "b_6jxz23ky",
+      "original_language": "en",
+      "titles": {
+        "en": "By the Pricking of My Thumbs",
+        "fr": "Mon petit doigt m'a dit"
+      },
+      "synopsis": {
+        "en": "Tommy and Tuppence visit Tommy's aunt Ada at a retirement home, Sunny Ridge, where Tuppence is startled by a fellow resident's cryptic remark. After Ada dies and that resident disappears, Tuppence sets out to trace a painting of a riverside house.",
+        "fr": "Tommy et Tuppence rendent visite à la tante Ada, dans une maison de retraite, Sunny Ridge, où une pensionnaire fait une remarque énigmatique qui trouble Tuppence. Après la mort de la tante, cette pensionnaire disparaît, et Tuppence part sur la piste d'un tableau représentant une maison au bord de l'eau."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1968"
+      },
+      "chrono": 59,
+      "notes": "Tommy et Tuppence"
+    },
+    {
+      "list_id": "b_2q4hrl2e",
+      "original_language": "en",
+      "titles": {
+        "en": "Hallowe'en Party",
+        "fr": "Le Crime d'Halloween"
+      },
+      "synopsis": {
+        "en": "At a children's Hallowe'en party, 13-year-old Joyce Reynolds claims to have once witnessed a murder. After the party she is found drowned in an apple-bobbing bucket, and mystery novelist Ariadne Oliver calls on Hercule Poirot.",
+        "fr": "Lors d'un goûter d'Halloween pour enfants, Joyce Reynolds, treize ans, prétend avoir assisté jadis à un meurtre. Après la fête, elle est retrouvée noyée dans un seau pour jeu de pommes, et la romancière Ariadne Oliver fait appel à Hercule Poirot."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1969"
+      },
+      "chrono": 60,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_j15yrfjp",
+      "original_language": "en",
+      "titles": {
+        "en": "Passenger to Frankfurt",
+        "fr": "Passager pour Francfort"
+      },
+      "synopsis": {
+        "en": "Sir Stafford Nye, a British diplomat flying home from Malaya, has his journey disrupted at Frankfurt airport when a woman tells him her life is in danger and asks for help. He lends her his passport, boarding pass and cloak, which draws him into a world of spies and secret groups.",
+        "fr": "Sir Stafford Nye, diplomate britannique, voit son vol de retour de Malaisie perturbé à l'aéroport de Francfort : une femme lui dit que sa vie est en danger et lui demande de l'aider. Il lui prête son passeport, sa carte d'embarquement et sa cape, ce qui l'entraîne dans un monde d'espions."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1970"
+      },
+      "chrono": 61
+    },
+    {
+      "list_id": "b_z3vkwbni",
+      "original_language": "en",
+      "titles": {
+        "en": "Nemesis",
+        "fr": "Némésis"
+      },
+      "synopsis": {
+        "en": "Miss Marple receives a letter from the solicitors of the late millionaire Jason Rafiel, who leaves her £20,000 if she completes a task not yet defined. She agrees and joins a coach tour he arranged beforehand.",
+        "fr": "Miss Marple reçoit une lettre du notaire de Jason Rafiel, millionnaire récemment décédé, qui lui lègue vingt mille livres si elle accomplit une mission encore indéfinie. Elle accepte et se joint à une excursion en autocar organisée par le défunt."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1971"
+      },
+      "chrono": 62,
+      "notes": "Miss Marple"
+    },
+    {
+      "list_id": "b_1rew877s",
+      "original_language": "en",
+      "titles": {
+        "en": "Elephants Can Remember",
+        "fr": "Une mémoire d'éléphant"
+      },
+      "synopsis": {
+        "en": "At a literary luncheon, Ariadne Oliver is approached by Mrs Burton-Cox, who questions the truth behind the deaths of Celia Ravenscroft's parents, found shot twelve years earlier. Oliver asks her friend Hercule Poirot to settle the matter.",
+        "fr": "Lors d'un déjeuner littéraire, Ariadne Oliver est abordée par Mrs Burton-Cox, qui s'interroge sur la mort des parents de Celia Ravenscroft, retrouvés abattus douze ans plus tôt. Oliver demande à son ami Hercule Poirot de tirer l'affaire au clair."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1972"
+      },
+      "chrono": 63,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_3f1cvlun",
+      "original_language": "en",
+      "titles": {
+        "en": "Postern of Fate",
+        "fr": "Le Cheval à bascule"
+      },
+      "synopsis": {
+        "en": "Retired from detective work, Tommy and Tuppence Beresford settle into a new home, the Laurels, in Hollowquay. While sorting old children's books, Tuppence finds a hidden message in a copy of The Black Arrow suggesting a governess did not die naturally.",
+        "fr": "Retirés de l'espionnage, Tommy et Tuppence Beresford s'installent dans une nouvelle maison, Les Lauriers, à Hollowquay. En triant les vieux livres pour enfants, Tuppence découvre dans un exemplaire de La Flèche noire un message laissant entendre qu'une gouvernante n'est pas morte de cause naturelle."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1973"
+      },
+      "chrono": 64,
+      "notes": "Tommy et Tuppence"
+    },
+    {
+      "list_id": "b_alhpo6hz",
+      "original_language": "en",
+      "titles": {
+        "en": "Curtain",
+        "fr": "Hercule Poirot quitte la scène"
+      },
+      "synopsis": {
+        "en": "Now old and infirm, Hercule Poirot summons the recently widowed Hastings to Styles Court, the scene of their first case. Poirot believes a person at the guest house is linked to five earlier murders and warns that another is about to happen.",
+        "fr": "Hercule Poirot, vieilli et infirme, convoque Hastings, veuf depuis peu, à Styles Court, là où ils ont résolu leur première affaire. Poirot affirme qu'une personne de la pension est liée à cinq meurtres passés et qu'un nouveau crime est imminent."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1975"
+      },
+      "chrono": 65,
+      "notes": "Hercule Poirot"
+    },
+    {
+      "list_id": "b_nazjgwr4",
+      "original_language": "en",
+      "titles": {
+        "en": "Sleeping Murder",
+        "fr": "La Dernière Énigme"
+      },
+      "synopsis": {
+        "en": "Newlywed Gwenda Reed moves from New Zealand to England and buys Hillside, an old house she feels oddly drawn to. At a London performance of The Duchess of Malfi she screams after a vision of a man strangling a blonde woman, and she and her husband turn to Miss Marple.",
+        "fr": "Gwenda Reed, jeune mariée venue de Nouvelle-Zélande, achète une vieille maison, Hillside, qui l'attire étrangement. Au théâtre, devant La Duchesse d'Amalfi, elle hurle en croyant voir un homme étrangler une femme blonde ; elle et son mari font alors appel à Miss Marple."
+      },
+      "authors": [
+        "Agatha Christie"
+      ],
+      "releases": {
+        "en": "1976"
+      },
+      "chrono": 66,
+      "notes": "Miss Marple"
+    }
+  ]
+}
