@@ -1,0 +1,564 @@
+{
+  "name": "Honor Harrington",
+  "list_id": "s_5ifs96jj",
+  "books": [
+    {
+      "list_id": "b_4gr33oze",
+      "original_language": "en",
+      "titles": {
+        "en": "On Basilisk Station",
+        "fr": "Mission Basilic"
+      },
+      "synopsis": {
+        "en": "Newly promoted Commander Honor Harrington gets a light cruiser fitted with experimental weapons, then is sent to remote Basilisk Station, a post seen as a dumping ground for officers out of favor. With the Star Kingdom's attention on Haven, she must hold it almost alone.",
+        "fr": "Honor Harrington, tout juste promue capitaine de frégate, reçoit un croiseur léger à l'armement expérimental et se voit reléguée à la station Basilic, aux confins du royaume de Manticore. Seule sur place, alors que Havre menace, elle doit tenir ce poste que l'on dit réservé aux officiers disgraciés."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1992",
+        "fr": "1999"
+      },
+      "chrono": 1,
+      "notes": "Série principale, tome 1"
+    },
+    {
+      "list_id": "b_981fds43",
+      "original_language": "en",
+      "titles": {
+        "en": "The Honor of the Queen",
+        "fr": "Pour l'honneur de la reine"
+      },
+      "synopsis": {
+        "en": "Three years on, Captain Honor Harrington escorts a diplomatic mission to Grayson, a world with strongly patriarchal customs. Manticore needs allies against Haven, which is courting Grayson's rival Masada, and a woman in uniform makes the welcome a cold one.",
+        "fr": "Trois ans plus tard, Honor, devenue capitaine, escorte une mission diplomatique vers Grayson, une planète aux mœurs très patriarcales. Manticore cherche des alliés contre Havre, qui courtise de son côté le voisin rival, Masada, et la présence d'une femme officier complique d'emblée les relations."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "2000"
+      },
+      "chrono": 2,
+      "notes": "Série principale, tome 2"
+    },
+    {
+      "list_id": "b_qztggel1",
+      "original_language": "en",
+      "titles": {
+        "en": "The Short Victorious War",
+        "fr": "Une guerre victorieuse et brève"
+      },
+      "synopsis": {
+        "en": "Haven, crushed by inflation and debt, bets that a quick war on Manticore will distract its people from their troubles. Honor returns to duty with a brand-new battlecruiser as Havenite probing operations begin against the Star Kingdom's allies.",
+        "fr": "La République populaire de Havre, minée par l'inflation et la dette, décide qu'une guerre rapide contre Manticore détournera son peuple de ses misères. Honor reprend du service à la tête d'un nouveau croiseur de bataille, tandis que des opérations de sondage visent les alliés du royaume."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "2001"
+      },
+      "chrono": 3,
+      "notes": "Série principale, tome 3"
+    },
+    {
+      "list_id": "b_2e5ey8t6",
+      "original_language": "en",
+      "titles": {
+        "en": "Field of Dishonor",
+        "fr": "Au champ du déshonneur"
+      },
+      "synopsis": {
+        "en": "Honor comes home to Manticore a hero as the Star Kingdom formally declares war on Haven. But Pavel Young, the arrogant aristocrat she humiliated, has lost nothing of his hatred and his political connections, and he looks for revenge away from the front.",
+        "fr": "De retour à Manticore, Honor est accueillie en héroïne alors que le royaume déclare officiellement la guerre à Havre. Mais Pavel Young, aristocrate qu'elle a humilié et qui s'est servi de ses puissants appuis, n'a rien oublié et cherche à se venger, loin du champ de bataille."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "2001"
+      },
+      "chrono": 4,
+      "notes": "Série principale, tome 4"
+    },
+    {
+      "list_id": "b_28fk3nph",
+      "original_language": "en",
+      "titles": {
+        "en": "Flag in Exile",
+        "fr": "Pavillon de l'exil"
+      },
+      "synopsis": {
+        "en": "After a scandal, Honor withdraws to Grayson to run her Steading and heal. Drafted into training the young Grayson navy, she faces steadholders hostile to the Protector's reforms while Haven plans a strike against the planet.",
+        "fr": "Après un scandale, Honor se retire sur Grayson pour s'occuper de son domaine et panser ses blessures. Appelée à former la jeune flotte grayson, elle voit les seigneurs rivaux résister aux réformes du Protecteur tandis que Havre prépare une frappe contre la planète."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "2002"
+      },
+      "chrono": 5,
+      "notes": "Série principale, tome 5"
+    },
+    {
+      "list_id": "b_44l8d5m9",
+      "original_language": "en",
+      "titles": {
+        "en": "Honor Among Enemies",
+        "fr": "Mascarade silésienne"
+      },
+      "synopsis": {
+        "en": "Honor's political enemies give her command of an experimental Q-ship and send her to hunt pirates in the Silesian Confederacy. Her crew is rough, the region is disputed with the Andermani Empire, and Havenite raiders are secretly at work there.",
+        "fr": "Les ennemis politiques d'Honor lui confient le commandement d'un navire-piège expérimental, avec pour mission de nettoyer la Silésie des pirates. Équipage médiocre, région disputée entre Manticore et l'Empire andermien, et des corsaires havriens qui rôdent en secret : l'affaire s'annonce périlleuse."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "2003"
+      },
+      "chrono": 6,
+      "notes": "Série principale, tome 6 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_pcg0izli",
+      "original_language": "en",
+      "titles": {
+        "en": "In Enemy Hands",
+        "fr": "Aux mains de l'ennemi"
+      },
+      "synopsis": {
+        "en": "Now a commodore, Honor escorts a convoy toward the Adler system when a Havenite ambush threatens the merchant ships. Protecting them may cost her her own freedom, with a ruthless regime ready to take her.",
+        "fr": "Promue commodore, Honor escorte un convoi en direction du système d'Adler quand une embuscade havrienne menace les navires marchands. Elle doit choisir entre sauver la flotte de commerce et sa propre liberté, et risque de tomber aux mains d'un régime sans pitié."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "2004"
+      },
+      "chrono": 7,
+      "notes": "Série principale, tome 7 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_0r1j8huv",
+      "original_language": "en",
+      "titles": {
+        "en": "More Than Honor",
+        "fr": "Autour d'Honor"
+      },
+      "synopsis": {
+        "en": "A collection of three short stories and an essay. David Weber tells how young Stephanie Harrington met the treecats; David Drake and S. M. Stirling each contribute a tale, and a background piece covers space travel, colonisation and the major powers.",
+        "fr": "Recueil de trois nouvelles et d'un essai. David Weber y raconte la rencontre de la petite Stephanie Harrington et des chats-des-arbres ; David Drake et S. M. Stirling signent chacun un récit, et un texte détaille l'univers : voyage spatial, colonisation et grandes puissances."
+      },
+      "authors": [
+        "David Weber",
+        "David Drake",
+        "S. M. Stirling"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2013"
+      },
+      "chrono": 8,
+      "notes": "Autour d'Honor (recueil), tome 1"
+    },
+    {
+      "list_id": "b_ylnwvtgh",
+      "original_language": "en",
+      "titles": {
+        "en": "Echoes of Honor",
+        "fr": "La Disparue de l'enfer"
+      },
+      "synopsis": {
+        "en": "A recording seems to show Honor's execution, and both Manticore and Grayson hold state funerals. In truth she is held on the prison planet Hades, while Havenite Admiral McQueen launches hard-hitting offensives against the Star Kingdom.",
+        "fr": "Honor semble avoir été exécutée, une vidéo à l'appui, et Manticore comme Grayson organisent des funérailles nationales. En réalité elle est détenue sur la planète-prison Hades, tandis que l'amiral havrien McQueen lance de rudes offensives contre le royaume."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2005"
+      },
+      "chrono": 9,
+      "notes": "Série principale, tome 8 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_1g4zd1pu",
+      "original_language": "en",
+      "titles": {
+        "en": "Worlds of Honor",
+        "fr": "Les Mondes d'Honor"
+      },
+      "synopsis": {
+        "en": "An anthology of five stories by Weber, Linda Evans, Jane Lindskold and Roland J. Green. It features treecats and early human contacts, a contested regency, Honor leading a rescue after an avalanche on Gryphon, and a proxy war on Silvestria.",
+        "fr": "Recueil de cinq nouvelles de Weber, Linda Evans, Jane Lindskold et Roland J. Green. On y suit des chats-des-arbres et leurs premiers humains, une régence disputée, un sauvetage mené par Honor après une avalanche à Gryphon et une guerre par procuration sur Silvestria."
+      },
+      "authors": [
+        "David Weber",
+        "Linda Evans",
+        "Jane Lindskold",
+        "Roland J. Green"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2013"
+      },
+      "chrono": 10,
+      "notes": "Autour d'Honor (recueil), tome 2"
+    },
+    {
+      "list_id": "b_wza2z74j",
+      "original_language": "en",
+      "titles": {
+        "en": "Ashes of Victory",
+        "fr": "Les Cendres de la victoire"
+      },
+      "synopsis": {
+        "en": "Honor reaches Manticore to find she was thought dead. Her injuries keep her off active duty, so she is posted to the naval academy while the Star Kingdom secretly readies a powerful new strike fleet against Haven.",
+        "fr": "Honor rentre à Manticore, qu'elle croyait ne plus revoir, et apprend qu'on la tenait pour morte. Blessée, elle est nommée à l'académie navale, tandis que la flotte prépare en secret une nouvelle force offensive contre Havre."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2007"
+      },
+      "chrono": 11,
+      "notes": "Série principale, tome 9 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_wzc0zvuz",
+      "original_language": "en",
+      "titles": {
+        "en": "Changer of Worlds",
+        "fr": "Une aspirante nommée Harrington"
+      },
+      "synopsis": {
+        "en": "An anthology of four stories by David Weber and Eric Flint. It follows midshipwoman Honor on her first cruise, the treecats at her family home, a young Zilwicki caught in a conflict on Old Earth, and the struggle for power in Haven's government.",
+        "fr": "Recueil de quatre récits de David Weber et Eric Flint. On y suit Honor aspirante lors de sa première croisière, les chats-des-arbres chez elle, une jeune Zilwicki prise dans un conflit sur la Terre et la lutte pour le pouvoir à la tête de l'État havrien."
+      },
+      "authors": [
+        "David Weber",
+        "Eric Flint"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2014"
+      },
+      "chrono": 12,
+      "notes": "Autour d'Honor (recueil), tome 3"
+    },
+    {
+      "list_id": "b_4ngupjeu",
+      "original_language": "en",
+      "titles": {
+        "en": "War of Honor",
+        "fr": "Plaies d'honneur"
+      },
+      "synopsis": {
+        "en": "Five years after the truce, Manticore and Haven still have no peace treaty, and the High Ridge government finds that convenient. Honor is sent to Sidemore as the Andermani Empire and a Haven fearful of expansion add to the tension.",
+        "fr": "Cinq ans après la trêve, Manticore et Havre n'ont toujours pas signé la paix, et le gouvernement High Ridge s'arrange de cette situation. Honor est envoyée à Sidemore, où l'Empire andermien et la Ligue solarienne inquiètent déjà le royaume."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2007"
+      },
+      "chrono": 13,
+      "notes": "Série principale, tome 10 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_fk6yzu2r",
+      "original_language": "en",
+      "titles": {
+        "en": "The Service of the Sword",
+        "fr": "Au service du sabre"
+      },
+      "synopsis": {
+        "en": "An anthology of six stories by Weber, Lindskold, Zahn, Ringo, Flint and Mitchell. They add history to the Honorverse, from early colonial days to espionage, including a tale of Victor Cachat, and slot in between the novels.",
+        "fr": "Recueil de six nouvelles de Weber, Lindskold, Zahn, Ringo, Flint et Mitchell. Elles explorent l'histoire de l'univers d'Honor, de colonisation en espionnage, et suivent notamment Victor Cachat, en s'intercalant entre plusieurs romans."
+      },
+      "authors": [
+        "David Weber",
+        "Jane Lindskold",
+        "Timothy Zahn",
+        "John Ringo",
+        "Eric Flint",
+        "Victor Mitchell"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2017"
+      },
+      "chrono": 14,
+      "notes": "Autour d'Honor (recueil), tome 4"
+    },
+    {
+      "list_id": "b_uk7axdbd",
+      "original_language": "en",
+      "titles": {
+        "en": "Crown of Slaves",
+        "fr": "La Couronne des esclaves"
+      },
+      "synopsis": {
+        "en": "Anton Zilwicki, his adopted daughter Berry, Princess Ruth and Professor Du Havel travel to Erewhon for a funeral. There, among Havenite agents, Solarian officers and mercenaries, they are drawn into the fight against genetic slavery.",
+        "fr": "Anton Zilwicki, sa fille adoptive Berry, la princesse Ruth et le professeur Du Havel se rendent à Erewhon pour des funérailles. Là, entre agents havriens, officiers solariens et mercenaires, ils se retrouvent pris dans la lutte contre l'esclavage génétique."
+      },
+      "authors": [
+        "David Weber",
+        "Eric Flint"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2012"
+      },
+      "chrono": 15,
+      "notes": "La Couronne des esclaves, tome 1"
+    },
+    {
+      "list_id": "b_74u3cyln",
+      "original_language": "en",
+      "titles": {
+        "en": "The Shadow of Saganami",
+        "fr": "L'Ombre de Saganami"
+      },
+      "synopsis": {
+        "en": "Captain Aivars Terekhov, a former prisoner of war, takes the heavy cruiser Hexapuma on her shakedown cruise to guard the Talbott Cluster, which is voting on joining Manticore. Powerful Solarian interests want that vote to fail.",
+        "fr": "Le capitaine Aivars Terekhov, ancien prisonnier de guerre, commande le croiseur lourd Hexapuma pour sa première mission : protéger l'amas de Talbott, qui doit voter son rattachement à Manticore. Certains, côté solarien, ont tout intérêt à le faire échouer."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2010"
+      },
+      "chrono": 16,
+      "notes": "Saganami, tome 1"
+    },
+    {
+      "list_id": "b_j11wh3op",
+      "original_language": "en",
+      "titles": {
+        "en": "At All Costs",
+        "fr": "Coûte que coûte"
+      },
+      "synopsis": {
+        "en": "With the war against Haven resumed and going badly, Honor commands Eighth Fleet and raids enemy territory to push the Havenites onto the defensive. Meanwhile Haven's president still hopes to find a path to peace.",
+        "fr": "Havre a repris la guerre contre Manticore, qui l'affronte avec de lourdes pertes. Honor commande la huitième flotte pour porter des raids chez l'ennemi et le pousser à se replier, tandis que la présidente havrienne cherche encore la paix."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2009"
+      },
+      "chrono": 17,
+      "notes": "Série principale, tome 11 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_6jd86t04",
+      "original_language": "en",
+      "titles": {
+        "en": "Storm from the Shadows",
+        "fr": "L'Ennemi dans l'ombre"
+      },
+      "synopsis": {
+        "en": "In the Talbott Cluster, Rear Admiral Michelle Henke, Honor's protégée, must deal with the arrogance of Solarian League officers while the League's frontier services and Mesa's agents maneuver against annexation and provoke an incident.",
+        "fr": "Dans l'amas de Talbott, la contre-amirale Michelle Henke, amie d'Honor, doit contenir l'arrogance de la Ligue solarienne et de ses officiers, tandis que les services de la Ligue et ceux de Mesa manœuvrent contre l'annexion et poussent le royaume à l'incident."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2011"
+      },
+      "chrono": 18,
+      "notes": "Saganami, tome 2"
+    },
+    {
+      "list_id": "b_7j0jn6ln",
+      "original_language": "en",
+      "titles": {
+        "en": "Torch of Freedom",
+        "fr": "Torche de la liberté"
+      },
+      "synopsis": {
+        "en": "Anton Zilwicki and Victor Cachat are undercover on Mesa when the planet attacks Torch. In the chaos they try to get out with a leading scientist who wants to defect, while young Queen Berry grows close to a new bodyguard.",
+        "fr": "Anton Zilwicki et Victor Cachat infiltrent Mesa lorsque la planète attaque Torche. Dans le chaos, ils tentent de s'enfuir avec un scientifique de premier plan prêt à changer de camp, pendant que la jeune reine Berry se rapproche de son garde du corps."
+      },
+      "authors": [
+        "David Weber",
+        "Eric Flint"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2012"
+      },
+      "chrono": 19,
+      "notes": "La Couronne des esclaves, tome 2"
+    },
+    {
+      "list_id": "b_z7kojf4a",
+      "original_language": "en",
+      "titles": {
+        "en": "Mission of Honor",
+        "fr": "En mission"
+      },
+      "synopsis": {
+        "en": "Manticore is still at war with Haven, and the Solarian League is turning hostile. Honor is sent to Haven to negotiate peace, just as the Star Kingdom finds itself more vulnerable than ever.",
+        "fr": "Manticore est toujours en guerre contre Havre, et la Ligue solarienne devient menaçante. Honor est envoyée négocier la paix sur Havre, au moment où le royaume se retrouve plus vulnérable que jamais."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2011"
+      },
+      "chrono": 20,
+      "notes": "Série principale, tome 12 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_kedsqj6v",
+      "original_language": "en",
+      "titles": {
+        "en": "A Rising Thunder",
+        "fr": "L'orage gronde"
+      },
+      "synopsis": {
+        "en": "Tension between Manticore and the Solarian League mounts as the Star Empire withdraws its merchants and seizes several wormholes. The Mandarins back an invasion plan while Cachat and Zilwicki tell Haven's president about Mesa's role.",
+        "fr": "La tension monte entre Manticore et la Ligue solarienne : le royaume retire ses marchands et prend le contrôle de plusieurs trous de ver. Les Mandarins préparent l'invasion, tandis que Cachat et Zilwicki alertent la présidente havrienne sur le rôle de Mesa."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2013"
+      },
+      "chrono": 21,
+      "notes": "Série principale, tome 13 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_bc7lyjia",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow of Freedom",
+        "fr": "L'Ombre de la liberté"
+      },
+      "synopsis": {
+        "en": "Dozens of independence-minded Verge systems receive arms and promises from a man posing as a Manticoran agent, leaving Manticore as the fall guy. Admiral Henke sends Captain Terekhov to defend Manticore's honor in the Talbott Cluster and the Verge.",
+        "fr": "Des dizaines de systèmes de la Bordure aspirent à l'indépendance quand un faux émissaire manticorien leur offre armes et soutien au nom du royaume. La contre-amirale Henke envoie le capitaine Terekhov protéger l'honneur de Manticore dans l'amas de Talbott et dans la Bordure."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2014"
+      },
+      "chrono": 22,
+      "notes": "Saganami, tome 3"
+    },
+    {
+      "list_id": "b_xzyjk8ux",
+      "original_language": "en",
+      "titles": {
+        "en": "Cauldron of Ghosts",
+        "fr": "Les Bas-fonds de Mesa"
+      },
+      "synopsis": {
+        "en": "Anton Zilwicki and Victor Cachat go back to Mesa to expose the Mesan Alignment, an old conspiracy seeking a society ranked by genetics. Haven and Manticore have allied against it, and unrest is rising among Mesa's enslaved population.",
+        "fr": "Anton Zilwicki et Victor Cachat retournent sur Mesa pour dévoiler l'Alignement mesan, vieille conspiration prônant une société fondée sur la génétique. Havre et Manticore se sont alliés contre elle, et sur la planète la révolte gronde parmi les esclaves."
+      },
+      "authors": [
+        "David Weber",
+        "Eric Flint"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2014"
+      },
+      "chrono": 23,
+      "notes": "La Couronne des esclaves, tome 3"
+    },
+    {
+      "list_id": "b_4wvbnc7e",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow of Victory",
+        "fr": "L'Ombre de la victoire"
+      },
+      "synopsis": {
+        "en": "The Verge is stirring with revolts against tyrannical governments backed by the Solarian League. Sinead Terekhov and others face a Mesan provocateur who, falsely claiming to speak for Manticore, promises these worlds support that does not exist.",
+        "fr": "La Bordure solarienne brûle de révoltes contre des gouvernements tyranniques soutenus par la Ligue. Sinead Terekhov et d'autres officiers y affrontent un agent provocateur mesan qui, sous la fausse bannière de Manticore, promet à ces mondes un soutien qui n'existe pas."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2016"
+      },
+      "chrono": 24,
+      "notes": "Saganami, tome 4 · année VF à vérifier (Wikipédia indique 2011, impossible)"
+    },
+    {
+      "list_id": "b_lukfglty",
+      "original_language": "en",
+      "titles": {
+        "en": "Uncompromising Honor",
+        "fr": "Sans concession"
+      },
+      "synopsis": {
+        "en": "Manticore is at war with the Solarian League, whose Mandarins refuse to see that the Mesan Alignment is manipulating them. Honor and her allies answer new atrocities as the League plans Operation Buccaneer against orbital infrastructure.",
+        "fr": "Manticore est en guerre contre la Ligue solarienne, que dirigent des Mandarins aveugles à la manipulation de l'Alignement mesan. Honor et ses alliés répondent à de nouvelles atrocités, tandis que la Ligue prépare l'opération Buccaneer contre les infrastructures."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2020"
+      },
+      "chrono": 25,
+      "notes": "Série principale, tome 14 · 2 volumes en VF"
+    },
+    {
+      "list_id": "b_g6fqhaa5",
+      "original_language": "en",
+      "titles": {
+        "en": "Toll of Honor",
+        "fr": "La Rançon de l'honneur"
+      },
+      "synopsis": {
+        "en": "Lieutenant Brandy Bolgeo comes home wounded from the Battle of Hancock Station, bitter toward Pavel Young, a cowardly aristocrat shielded by powerful allies. Young now targets Paul Tankersley and Honor, who is ready to face him.",
+        "fr": "La lieutenante Brandy Bolgeo rentre blessée de la bataille de Hancock, rongée par le deuil et la rancœur envers Pavel Young, aristocrate lâche protégé par ses alliés. Young s'attaque maintenant à Paul Tankersley et à Honor, qui est prête à l'affronter."
+      },
+      "authors": [
+        "David Weber"
+      ],
+      "releases": {
+        "en": "2024"
+      },
+      "chrono": 26,
+      "notes": "Série principale, tome 15 · 2 volumes en VF · VF annoncée pour le 28 janvier 2027"
+    }
+  ]
+}
