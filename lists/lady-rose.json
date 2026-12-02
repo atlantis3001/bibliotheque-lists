@@ -1,0 +1,90 @@
+{
+  "name": "Lady Rose",
+  "list_id": "s_obgvv15o",
+  "books": [
+    {
+      "list_id": "b_k0a63xbk",
+      "original_language": "en",
+      "titles": {
+        "en": "Snobbery with Violence",
+        "fr": "Meurtre et séduction"
+      },
+      "synopsis": {
+        "en": "Lady Rose Summer's London season is ruined by her brief fling with the suffragettes. At a society house party she is drawn into a discreet inquiry led by Captain Harry Cathcart, which began as a check on a dubious suitor and turns into a murder case.",
+        "fr": "Après une saison londonienne gâchée par ses flirts avec les suffragettes, Lady Rose Summer se retrouve mêlée à une enquête discrète menée par le capitaine Harry Cathcart lors d’une réception mondaine. Ce qui devait être une simple affaire de prétendant douteux tourne au crime."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2021"
+      },
+      "chrono": 1,
+      "notes": "Tome 1 · paru en VF sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_za3ta5gq",
+      "original_language": "en",
+      "titles": {
+        "en": "Hasty Death",
+        "fr": "Soupçons et préjugés"
+      },
+      "synopsis": {
+        "en": "Lady Rose has left her comfortable home and is struggling as a typist in London. When the idle young Freddy Pomfret is found shot dead in his flat, she goes back into high society to investigate, helped by Captain Harry Cathcart and Scotland Yard.",
+        "fr": "Lady Rose a quitté le confort familial et peine comme dactylo à Londres. Quand Freddy Pomfret, un jeune oisif, est retrouvé abattu dans son appartement, elle s’en mêle et retourne dans la haute société, aux côtés du capitaine Harry Cathcart et de Scotland Yard."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2021"
+      },
+      "chrono": 2,
+      "notes": "Tome 2 · paru en VF sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_0p84n97f",
+      "original_language": "en",
+      "titles": {
+        "en": "Sick of Shadows",
+        "fr": "Raison et châtiments"
+      },
+      "synopsis": {
+        "en": "To avoid being shipped off to India with the other debutantes, Lady Rose is engaged in name only to Captain Harry Cathcart. She befriends Dolly Tremaine, a young girl overwhelmed by her first London season, who is soon found drowned in a river.",
+        "fr": "Pour éviter d’être envoyée aux Indes avec les autres débutantes, Lady Rose est fiancée de pure forme au capitaine Harry Cathcart. Elle se lie d’amitié avec Dolly Tremaine, jeune provinciale perdue dans la saison londonienne, que l’on retrouve bientôt noyée dans la rivière."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2021"
+      },
+      "chrono": 3,
+      "notes": "Tome 3 · paru en VF sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_lbnb2zv6",
+      "original_language": "en",
+      "titles": {
+        "en": "Our Lady of Pain",
+        "fr": "Passions et trahisons"
+      },
+      "synopsis": {
+        "en": "Lady Rose's sham engagement to Captain Harry Cathcart is shaken when the voluptuous Frenchwoman Dolores Duval hangs on his arm. Rose's father breaks it off and plans to send her to India again; after Rose threatens Dolores, the woman is found dead and Rose is suspected.",
+        "fr": "Le fiancé de façade de Lady Rose, le capitaine Harry Cathcart, voit la voluptueuse Française Dolores Duval se pendre à son bras. Le père de Rose rompt les fiançailles et veut de nouveau l’envoyer aux Indes ; après une scène de dispute, Dolores est retrouvée morte et Rose est soupçonnée."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2021"
+      },
+      "chrono": 4,
+      "notes": "Tome 4 · paru en VF sous le nom M. C. Beaton"
+    }
+  ]
+}
