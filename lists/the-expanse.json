@@ -1,0 +1,216 @@
+{
+  "name": "The Expanse",
+  "list_id": "s_pymfc00a",
+  "books": [
+    {
+      "list_id": "b_vm7obhw3",
+      "original_language": "en",
+      "titles": {
+        "en": "Leviathan Wakes",
+        "fr": "L'Éveil du Léviathan"
+      },
+      "synopsis": {
+        "en": "In the 23rd century, humanity has settled the solar system, and Earth, Mars and the Belt live in an uneasy balance. Jim Holden, executive officer of an ice hauler, answers a distress call and stumbles on a secret that could start a war. On Ceres, detective Miller is hired to find a missing young woman, Julie Mao.",
+        "fr": "Au XXIIIᵉ siècle, l'humanité a colonisé le système solaire et la Terre, Mars et la Ceinture vivent dans un équilibre fragile. Jim Holden, second d'un transporteur de glace, répond à un appel de détresse et tombe sur un secret qui pourrait déclencher une guerre. Sur Cérès, l'inspecteur Miller est chargé de retrouver une jeune femme disparue, Julie Mao."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2014"
+      },
+      "chrono": 1,
+      "notes": "Tome 1"
+    },
+    {
+      "list_id": "b_l1l1f1ow",
+      "original_language": "en",
+      "titles": {
+        "en": "Caliban's War",
+        "fr": "La Guerre de Caliban"
+      },
+      "synopsis": {
+        "en": "On Ganymede, the breadbasket of the outer planets, a Martian marine sees her squad wiped out by an unknown creature, while a botanist searches for his daughter, taken just before the attack. Holden and the crew of the Rocinante get involved, as UN politician Chrisjen Avasarala tries to keep Earth and Mars from going to war.",
+        "fr": "Sur Ganymède, grenier des planètes extérieures, une marine martienne voit son escouade décimée par une créature inconnue, tandis qu'un botaniste cherche sa fille enlevée juste avant l'attaque. Holden et l'équipage du Rocinante s'en mêlent, pendant qu'à l'ONU Chrisjen Avasarala tente d'empêcher la Terre et Mars d'entrer en guerre."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2015"
+      },
+      "chrono": 2,
+      "notes": "Tome 2"
+    },
+    {
+      "list_id": "b_wc383fbn",
+      "original_language": "en",
+      "titles": {
+        "en": "Abaddon's Gate",
+        "fr": "La Porte d'Abaddon"
+      },
+      "synopsis": {
+        "en": "A giant ring has appeared beyond the orbit of Uranus. Earth, Mars and the Belt send a fleet to study it, carrying soldiers, scientists, artists and a Methodist pastor. The Rocinante is drawn into the expedition, while someone plots revenge against Holden.",
+        "fr": "Un anneau gigantesque est apparu au-delà de l'orbite d'Uranus. La Terre, Mars et la Ceinture envoient une flotte de vaisseaux l'étudier, chargés de militaires, de scientifiques, d'artistes et d'une pasteure méthodiste. Le Rocinante se retrouve entraîné dans l'expédition, pendant que quelqu'un prépare sa vengeance contre Holden."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2016"
+      },
+      "chrono": 3,
+      "notes": "Tome 3"
+    },
+    {
+      "list_id": "b_e1z0dfxi",
+      "original_language": "en",
+      "titles": {
+        "en": "Cibola Burn",
+        "fr": "Les Feux de Cibola"
+      },
+      "synopsis": {
+        "en": "The ring opens the way to a thousand worlds. On the first of them, Belter refugees who settled without permission clash with a company holding the official charter. Holden is sent as a mediator to a planet whose alien ruins are starting to wake up.",
+        "fr": "L'anneau ouvre l'accès à un millier de mondes. Sur le premier d'entre eux, des réfugiés belters installés sans autorisation s'opposent à une compagnie qui détient la concession officielle. Holden est envoyé en médiateur sur une planète dont les ruines extraterrestres commencent à se réveiller."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2017"
+      },
+      "chrono": 4,
+      "notes": "Tome 4"
+    },
+    {
+      "list_id": "b_87hxv82k",
+      "original_language": "en",
+      "titles": {
+        "en": "Nemesis Games",
+        "fr": "Les Jeux de Némésis"
+      },
+      "synopsis": {
+        "en": "The Rocinante is in dry dock and its crew scatters to settle their pasts: Amos goes back to Earth, Naomi faces her former life in the Belt, Alex returns to Mars, Holden stays on Tycho. That is when a wave of attacks shakes the whole solar system.",
+        "fr": "Le Rocinante est en cale sèche et son équipage se disperse pour régler son passé : Amos retourne sur Terre, Naomi renoue avec sa vie d'avant dans la Ceinture, Alex rentre sur Mars, Holden reste sur Tycho. C'est le moment que choisit une série d'attaques pour ébranler tout le système solaire."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2018"
+      },
+      "chrono": 5,
+      "notes": "Tome 5"
+    },
+    {
+      "list_id": "b_9e5xaua2",
+      "original_language": "en",
+      "titles": {
+        "en": "Babylon's Ashes",
+        "fr": "Les Cendres de Babylone"
+      },
+      "synopsis": {
+        "en": "The solar system reels from unprecedented blows, and a radical Belter fleet holds the inner planets under threat. The Rocinante's crew joins a fragile coalition trying to end the conflict, while the colonies beyond the gates worry about their supplies.",
+        "fr": "Le système solaire se remet de coups sans précédent, et une flotte belter radicale tient les planètes intérieures sous la menace. L'équipage du Rocinante rejoint une coalition fragile qui cherche à mettre fin au conflit, alors que les colonies au-delà des portes s'inquiètent pour leur ravitaillement."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2019"
+      },
+      "chrono": 6,
+      "notes": "Tome 6"
+    },
+    {
+      "list_id": "b_wubwq493",
+      "original_language": "en",
+      "titles": {
+        "en": "Persepolis Rising",
+        "fr": "Le Soulèvement de Persépolis"
+      },
+      "synopsis": {
+        "en": "Thirty years have passed: a thousand worlds are settled and the Transport Union manages traffic through the gates. From a forgotten system, Laconia emerges with far superior technology and demands everyone's submission. Holden and an aging Rocinante crew find themselves at the heart of the resistance.",
+        "fr": "Trente ans ont passé : un millier de mondes sont colonisés et l'Union des transports régit le passage des portes. Venue d'un système oublié, Laconia surgit avec une technologie très en avance et exige la soumission de tous. Holden et un équipage du Rocinante vieillissant se retrouvent au cœur de la résistance."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2019"
+      },
+      "chrono": 7,
+      "notes": "Tome 7"
+    },
+    {
+      "list_id": "b_4182v95w",
+      "original_language": "en",
+      "titles": {
+        "en": "Tiamat's Wrath",
+        "fr": "La Colère de Tiamat"
+      },
+      "synopsis": {
+        "en": "The Laconian empire rules thirteen hundred worlds, and the Rocinante's crew is scattered between the resistance and the enemy capital. Meanwhile, Laconia's experiments draw the attention of whatever wiped out the builders of the gates.",
+        "fr": "L'empire laconien règne sur treize cents mondes et l'équipage du Rocinante est dispersé entre la résistance et la capitale ennemie. Pendant ce temps, les expériences de Laconia attirent l'attention de ce qui a anéanti les bâtisseurs des portes."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2021"
+      },
+      "chrono": 8,
+      "notes": "Tome 8"
+    },
+    {
+      "list_id": "b_f555wr2e",
+      "original_language": "en",
+      "titles": {
+        "en": "Leviathan Falls",
+        "fr": "La Chute du Léviathan"
+      },
+      "synopsis": {
+        "en": "The Laconian empire is faltering and the threat from beyond the gates is growing. The last of the Rocinante's crew must find a way to save all of humanity, hunted by a Laconian colonel sent to bring back a fugitive.",
+        "fr": "L'empire laconien vacille et la menace venue d'au-delà des portes grandit. Les derniers fidèles du Rocinante doivent trouver comment sauver l'humanité tout entière, poursuivis par un colonel laconien chargé de retrouver un fugitif."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2022"
+      },
+      "chrono": 9,
+      "notes": "Tome 9"
+    },
+    {
+      "list_id": "b_ilhwfxa1",
+      "original_language": "en",
+      "titles": {
+        "en": "Memory's Legion",
+        "fr": "La Légion des souvenirs"
+      },
+      "synopsis": {
+        "en": "Collection of the series' novellas and short stories, from the invention of the Epstein drive to after the last book. It tells Amos's youth in Baltimore, Fred Johnson's past, Bobbie's nephew on Mars and the stories of other side characters.",
+        "fr": "Recueil des novellas et nouvelles de la série, de l'invention du moteur Epstein jusqu'après le dernier tome. On y découvre l'enfance d'Amos à Baltimore, le passé de Fred Johnson, le neveu de Bobbie sur Mars et d'autres personnages secondaires de l'univers."
+      },
+      "authors": [
+        "James S. A. Corey"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 10,
+      "notes": "Recueil des novellas (Drive, The Churn, The Butcher of Anderson Station, Gods of Risk, The Vital Abyss, Strange Dogs, Auberon, The Sins of Our Fathers…), d'avant le tome 1 à après le tome 9"
+    }
+  ]
+}
