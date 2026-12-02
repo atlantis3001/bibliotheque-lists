@@ -1,0 +1,3510 @@
+{
+  "name": "SAS",
+  "list_id": "s_rtncpod3",
+  "books": [
+    {
+      "list_id": "b_1mul5ofo",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS à Istanbul"
+      },
+      "synopsis": {
+        "en": "A US nuclear submarine has vanished during exercises in the Bosphorus. The CIA sends Malko Linge to Istanbul to investigate its disappearance.",
+        "fr": "Un sous-marin nucléaire américain a disparu pendant des exercices dans le Bosphore. La CIA envoie Malko Linge à Istanbul pour enquêter sur cette disparition."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1965"
+      },
+      "chrono": 1
+    },
+    {
+      "list_id": "b_iyznwqey",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS contre CIA"
+      },
+      "synopsis": {
+        "en": "The KGB warns the CIA that General Schalberg, its station chief in Iran, is allegedly plotting a coup against the Shah. Malko Linge is tasked with getting to the bottom of the matter.",
+        "fr": "Le KGB prévient la CIA que le général Schalberg, son chef de poste en Iran, préparerait un coup d'État contre le chah. Malko Linge est chargé de démêler cette affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1965"
+      },
+      "chrono": 2
+    },
+    {
+      "list_id": "b_7fjycfcv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Opération Apocalypse"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1965"
+      },
+      "chrono": 3
+    },
+    {
+      "list_id": "b_q8tujy58",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Samba pour SAS"
+      },
+      "synopsis": {
+        "en": "In Rio de Janeiro, Malko Linge, posing as an American vice-consul, must negotiate the purchase of land holding a manganese deposit for a company controlled by the CIA, against rivals backed by other powers.",
+        "fr": "À Rio de Janeiro, Malko Linge, sous couverture de vice-consul américain, doit négocier l'achat d'un terrain contenant un gisement de manganèse pour le compte d'une société contrôlée par la CIA, face à des concurrents soutenus par d'autres puissances."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1966"
+      },
+      "chrono": 4
+    },
+    {
+      "list_id": "b_emxr6h3u",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rendez-vous à San Francisco"
+      },
+      "synopsis": {
+        "en": "The CIA sends Malko Linge to San Francisco's Chinatown, where he must solve a deadly riddle. He wonders whether he will need to learn Mandarin to see it through.",
+        "fr": "La CIA envoie Malko Linge à San Francisco, dans le quartier chinois, où il doit résoudre une énigme mortelle. Il se demande s'il lui faudra apprendre le mandarin pour s'en sortir."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1966"
+      },
+      "chrono": 5
+    },
+    {
+      "list_id": "b_2t7stwch",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Dossier Kennedy"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1967"
+      },
+      "chrono": 6
+    },
+    {
+      "list_id": "b_yxyw247r",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS broie du noir"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1967"
+      },
+      "chrono": 7
+    },
+    {
+      "list_id": "b_5qqwhbbz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS aux Caraïbes"
+      },
+      "synopsis": {
+        "en": "A cryptologist vanishes while on holiday in the Bahamas, and the NSA doubts that a body found later is his. Malko Linge is sent to investigate, but a local mob boss stands in his way.",
+        "fr": "Un cryptologue disparaît pendant ses vacances aux Bahamas, et la NSA doute que le corps retrouvé plus tard soit le sien. Malko Linge est envoyé enquêter, mais un chef mafieux local lui met des bâtons dans les roues."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1967"
+      },
+      "chrono": 8
+    },
+    {
+      "list_id": "b_pqdk8ky1",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS à l'ouest de Jérusalem"
+      },
+      "synopsis": {
+        "en": "Shortly after the Six-Day War, Malko Linge is drawn into the secret war between Israel and the Arab states. The action takes place in Europe, not in Israel as the title might suggest.",
+        "fr": "Quelques mois après la guerre des Six Jours, Malko Linge est plongé dans la guerre secrète que se livrent Israël et les pays arabes. L'action se déroule en Europe, et non en Israël comme le titre pourrait le laisser croire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1967"
+      },
+      "chrono": 9
+    },
+    {
+      "list_id": "b_w1w1kqrp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Or de la rivière Kwaï"
+      },
+      "synopsis": {
+        "en": "A former CIA agent and friend of Malko Linge disappears in Thailand. Malko investigates in Bangkok and then in Kuala Lumpur.",
+        "fr": "Un ancien agent de la CIA, ami de Malko Linge, disparaît en Thaïlande. Malko mène l'enquête à Bangkok puis à Kuala Lumpur."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 10
+    },
+    {
+      "list_id": "b_fmpoi38t",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Magie noire à New York"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 11
+    },
+    {
+      "list_id": "b_bqzyvdna",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Trois Veuves de Hong-Kong"
+      },
+      "synopsis": {
+        "en": "A CIA computer flags a possible threat connected to Hong Kong. Malko Linge is to meet an informant, but the man has died in a crash, and three women then each claim to be his widow.",
+        "fr": "Un ordinateur de la CIA signale une menace possible du côté de Hong Kong. Malko Linge doit rencontrer un informateur, mais celui-ci est mort dans un accident ; trois femmes affirment alors être sa veuve."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 12
+    },
+    {
+      "list_id": "b_1tfpw2j1",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Abominable Sirène"
+      },
+      "synopsis": {
+        "en": "In Copenhagen, Malko Linge, still recovering from serious injuries, must bring out an East German defector. The job looks routine, but he is not the only one looking for the man.",
+        "fr": "À Copenhague, Malko Linge, encore convalescent après de graves blessures, doit exfiltrer un transfuge est-allemand. La mission paraît simple, mais il n'est pas le seul à rechercher cet homme."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1968"
+      },
+      "chrono": 13
+    },
+    {
+      "list_id": "b_y0ut1llm",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Pendus de Bagdad"
+      },
+      "synopsis": {
+        "en": "In Iraq under the Baathist dictatorship, shaken by the Kurdish rebellion, Malko Linge finds himself held in a prison near Baghdad.",
+        "fr": "Dans l'Irak de la dictature baasiste, secoué par la rébellion kurde, Malko Linge se retrouve prisonnier dans une prison près de Bagdad."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1969"
+      },
+      "chrono": 14
+    },
+    {
+      "list_id": "b_pk5afdgo",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Panthère d'Hollywood"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1969"
+      },
+      "chrono": 15
+    },
+    {
+      "list_id": "b_w0odezcb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Escale à Pago-Pago"
+      },
+      "synopsis": {
+        "en": "A severed finger is found inside a moray eel off New Caledonia. Malko Linge sets out to trace a missing CIA agent, searching Fiji and then the Samoan islands.",
+        "fr": "Un doigt sectionné est retrouvé dans une murène au large de la Nouvelle-Calédonie. Malko Linge cherche à retrouver un agent de la CIA disparu, d'abord vers les îles Fidji, puis vers les Samoa."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1969"
+      },
+      "chrono": 16
+    },
+    {
+      "list_id": "b_4viuobzk",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Amok à Bali"
+      },
+      "synopsis": {
+        "en": "The CIA learns that over 80 tons of weapons are being shipped from Czechoslovakia to Indonesia aboard the cargo ship Bremen. Malko Linge is sent to Jakarta to find out whether the Soviets mean to destabilise the region.",
+        "fr": "La CIA apprend qu'une cargaison de plus de 80 tonnes d'armes quitte la Tchécoslovaquie pour l'Indonésie à bord du cargo Bremen. Malko Linge est envoyé à Jakarta pour comprendre si les Soviétiques veulent déstabiliser la région."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 17
+    },
+    {
+      "list_id": "b_ijn0mqbp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Que viva Guevara"
+      },
+      "synopsis": {
+        "en": "In December 1970 in Caracas, Venezuela, the CIA assigns Malko Linge to infiltrate a communist cell suspected of planning bombings.",
+        "fr": "En décembre 1970 à Caracas, au Venezuela, la CIA charge Malko Linge d'infiltrer une cellule communiste soupçonnée de préparer des attentats à la bombe."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 18
+    },
+    {
+      "list_id": "b_qffdnfmf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Cyclone à l'ONU"
+      },
+      "synopsis": {
+        "en": "In New York, a mysterious adversary is corrupting UN diplomats to sway votes. Malko Linge must find out who is behind it and put a stop to it.",
+        "fr": "À New York, un adversaire inconnu corrompt des diplomates de l'ONU pour influencer des votes. Malko Linge doit découvrir qui est derrière ces manoeuvres et y mettre fin."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 19
+    },
+    {
+      "list_id": "b_5dl4sdxf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mission à Saïgon"
+      },
+      "synopsis": {
+        "en": "In July 1970, the CIA sends Malko Linge to South Vietnam without telling him why. In Saigon he meets station chief Richard Zansky and soon becomes a target.",
+        "fr": "En juillet 1970, la CIA envoie Malko Linge dans le Sud-Vietnam sans lui dire pourquoi. À Saïgon, il rencontre le chef de poste Richard Zansky et devient rapidement une cible."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1970"
+      },
+      "chrono": 20
+    },
+    {
+      "list_id": "b_nl5sp3gc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Bal de la comtesse Adler"
+      },
+      "synopsis": {
+        "en": "After the execution of a KGB colonel who had passed secrets to the West, Soviet colonel Boris Okolov defects from Romania with the help of Countess Samantha Adler. She takes refuge at Malko Linge's castle in Liezen, Austria.",
+        "fr": "Après l'exécution d'un colonel du KGB qui renseignait l'Ouest, le colonel soviétique Boris Okolov passe à l'Ouest depuis la Roumanie avec l'aide de la comtesse Samantha Adler. Elle trouve refuge au château de Malko Linge, à Liezen, en Autriche."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 21
+    },
+    {
+      "list_id": "b_b5y7rhhe",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Parias de Ceylan"
+      },
+      "synopsis": {
+        "en": "In Ceylon, where tensions run high between the Buddhist Sinhalese and the Hindu Tamils, Malko Linge must look into Diana Vorhund, an idealistic young woman suspected of helping Sinhalese communists.",
+        "fr": "À Ceylan, où les tensions sont vives entre Cinghalais bouddhistes et Tamouls hindous, Malko Linge doit enquêter sur Diana Vorhund, une jeune idéaliste soupçonnée d'aider les communistes cinghalais."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 22
+    },
+    {
+      "list_id": "b_ws3rifi1",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Massacre à Amman"
+      },
+      "synopsis": {
+        "en": "In Jordan, the CIA backs King Hussein. A major warns of a coup plotted from within the king's circle, then is murdered before naming anyone. Malko Linge is rushed to Amman.",
+        "fr": "En Jordanie, la CIA soutient le roi Hussein. Un major lui apprend qu'un coup d'État se prépare dans l'entourage du roi, puis est assassiné avant de livrer un nom. Malko Linge est dépêché à Amman."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 23
+    },
+    {
+      "list_id": "b_9zl08bcp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Requiem pour Tontons Macoutes"
+      },
+      "synopsis": {
+        "en": "In Haiti in spring 1971, shortly after the death of François Duvalier, the country is going through political and social uncertainty under the shadow of the Tontons Macoutes. Malko Linge is sent there by the CIA.",
+        "fr": "En Haïti, au printemps 1971, peu après la mort de François Duvalier, le pays vit une période d'incertitude politique et sociale sous la menace des Tontons Macoutes. Malko Linge y est envoyé par la CIA."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1971"
+      },
+      "chrono": 24
+    },
+    {
+      "list_id": "b_g31ijfks",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Homme de Kabul"
+      },
+      "synopsis": {
+        "en": "A plane carrying Lin Biao, Mao's designated successor, crashes in Afghanistan after he flees China. The CIA sends Malko Linge to Kabul to find out whether he is alive and who is holding him.",
+        "fr": "Un avion transportant Lin Biao, successeur désigné de Mao, s'écrase en Afghanistan après sa fuite de Chine. La CIA envoie Malko Linge à Kaboul pour savoir s'il est vivant et qui le détient."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1972"
+      },
+      "chrono": 25
+    },
+    {
+      "list_id": "b_nju8ijz6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mort à Beyrouth"
+      },
+      "synopsis": {
+        "en": "In Beirut, Soviet agents kill the brothers of a Lebanese trader who is selling Boeing 707s to China. Under DEA cover, Malko Linge must protect the merchant and see the contracts through.",
+        "fr": "À Beyrouth, des agents soviétiques tuent les frères d'un négociant libanais qui vend des Boeing 707 à la Chine. Sous couverture de la DEA, Malko Linge doit protéger ce marchand et faire aboutir les contrats."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1972"
+      },
+      "chrono": 26
+    },
+    {
+      "list_id": "b_zrg4nref",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Safari à La Paz"
+      },
+      "synopsis": {
+        "en": "In Bolivia, the CIA wants to distance itself from Klaus Heinkel, an exposed former Nazi torturer. Malko Linge must supply his official fingerprints so the authorities can identify him.",
+        "fr": "En Bolivie, la CIA veut se désolidariser de Klaus Heinkel, un ancien tortionnaire nazi démasqué. Malko Linge doit fournir ses empreintes officielles aux autorités pour permettre son identification."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1972"
+      },
+      "chrono": 27
+    },
+    {
+      "list_id": "b_9syqzerx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Héroïne de Vientiane"
+      },
+      "synopsis": {
+        "en": "In Laos, the CIA has few resources compared with its commitment in Vietnam. Malko Linge is sent to assist the son of a senior agency official, whom his father has sent to produce an objective report.",
+        "fr": "Au Laos, la CIA dispose de peu de moyens comparés à ceux engagés au Vietnam. Malko Linge est envoyé pour assister le fils d'un haut responsable de l'agence, chargé par son père de rédiger un rapport objectif."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1972"
+      },
+      "chrono": 28
+    },
+    {
+      "list_id": "b_w115lzyj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Berlin : Check-point Charlie"
+      },
+      "synopsis": {
+        "en": "In Cold War Berlin, an elderly Nobel laureate who knows Soviet missile secrets wants to defect to the West. Malko Linge must get him across the heavily guarded border.",
+        "fr": "À Berlin, en pleine guerre froide, un vieux prix Nobel qui connaît des secrets sur les missiles soviétiques veut passer à l'Ouest. Malko Linge doit lui faire franchir la frontière très surveillée."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1973"
+      },
+      "chrono": 29
+    },
+    {
+      "list_id": "b_e5ys2npy",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mourir pour Zanzibar"
+      },
+      "synopsis": {
+        "en": "In Zanzibar, Malko Linge is tasked with helping to prepare a coup against Abdel Mkele, the sinister president of the archipelago and vice-president of Tanzania.",
+        "fr": "À Zanzibar, Malko Linge est chargé de préparer un coup d'État contre Abdel Mkele, le sinistre président de l'archipel et vice-président de la Tanzanie."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1973"
+      },
+      "chrono": 30
+    },
+    {
+      "list_id": "b_3qd3eisf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Ange de Montevideo"
+      },
+      "synopsis": {
+        "en": "In Montevideo, a CIA agent is kidnapped by the Tupamaros while hunting their leader. Malko Linge must find him before he is executed.",
+        "fr": "À Montevideo, un agent de la CIA est enlevé par les Tupamaros alors qu'il traquait leur chef. Malko Linge doit le retrouver avant qu'il ne soit exécuté."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1973"
+      },
+      "chrono": 31
+    },
+    {
+      "list_id": "b_54og96sp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Murder Inc., Las Vegas"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1973"
+      },
+      "chrono": 32
+    },
+    {
+      "list_id": "b_ja852xrv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rendez-vous à Boris Gleb"
+      },
+      "synopsis": {
+        "en": "Malko Linge must prevent a Russo-Israeli defector from returning to the USSR or being killed by Israelis, and persuade him to emigrate to the United States.",
+        "fr": "Malko Linge doit empêcher un transfuge russo-israélien de retourner en URSS ou d'être éliminé par des Israéliens, et le convaincre d'émigrer aux États-Unis."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1974"
+      },
+      "chrono": 33
+    },
+    {
+      "list_id": "b_noa4zs01",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Kill Henry Kissinger !"
+      },
+      "synopsis": {
+        "en": "Malko Linge is sent to Kuwait City on 31 December to prevent an attack on Henry Kissinger.",
+        "fr": "Malko Linge est envoyé à Koweït le 31 décembre pour déjouer un attentat contre Henry Kissinger."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1974"
+      },
+      "chrono": 34
+    },
+    {
+      "list_id": "b_rlb5igdx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Roulette cambodgienne"
+      },
+      "synopsis": {
+        "en": "In 1974, Phnom Penh is encircled. The Khmer Rouge demand the removal of General Oung Krom, an anticommunist aide to Lon Nol, and Malko Linge must get him taken off operations.",
+        "fr": "En 1974, Phnom Penh est encerclée. Les Khmers rouges exigent l'éviction du général Oung Krom, un proche anticommuniste de Lon Nol, et Malko Linge doit obtenir qu'il soit écarté des opérations."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1974"
+      },
+      "chrono": 35
+    },
+    {
+      "list_id": "b_76xusw3b",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Furie à Belfast"
+      },
+      "synopsis": {
+        "en": "In Northern Ireland, a CIA agent sent to check on weapons hidden in a whisky distillery is captured by the IRA. Malko Linge too ends up in the thick of the Northern Irish conflict, in Belfast.",
+        "fr": "En Irlande du Nord, un agent de la CIA venu vérifier des armes cachées dans une distillerie de whisky est capturé par l'IRA. Malko Linge se retrouve lui aussi au coeur du conflit nord-irlandais, à Belfast."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1974"
+      },
+      "chrono": 36
+    },
+    {
+      "list_id": "b_31308mcb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Guêpier en Angola"
+      },
+      "synopsis": {
+        "en": "In Luanda, a CIA agent is killed and his killer seizes a confidential courier package. Malko Linge is asked to act as a special courier, in the context of the Angolan civil war and Jonas Savimbi.",
+        "fr": "À Luanda, un agent de la CIA est tué et son meurtrier s'empare d'un courrier confidentiel. Malko Linge doit se faire passer pour un courrier spécial, dans le contexte de la guerre civile angolaise et de Jonas Savimbi."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1975"
+      },
+      "chrono": 37
+    },
+    {
+      "list_id": "b_pi2k2eth",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Otages de Tokyo"
+      },
+      "synopsis": {
+        "en": "In Tokyo, members of the United Red Army take the US ambassador and six staff hostage. They demand a ransom and the release of one of their own, held by the FBI, whom Malko Linge must escort to Japan.",
+        "fr": "À Tokyo, des membres de l'Armée rouge unie prennent en otage l'ambassadeur américain et six collaborateurs. Ils exigent une rançon et la libération d'un des leurs, détenu par le FBI, que Malko Linge doit escorter jusqu'au Japon."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1975"
+      },
+      "chrono": 38
+    },
+    {
+      "list_id": "b_un67bsgx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Ordre règne à Santiago"
+      },
+      "synopsis": {
+        "en": "In Chile, under the military junta and its secret police DINA, a leader of the MIR has taken refuge in the Italian embassy in Santiago. Malko Linge is drawn into the affair.",
+        "fr": "Au Chili, sous la junte militaire et la police secrète DINA, un dirigeant du MIR s'est réfugié à l'ambassade d'Italie à Santiago. Malko Linge est entraîné dans cette affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1975"
+      },
+      "chrono": 39
+    },
+    {
+      "list_id": "b_6nc74tl9",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Sorciers du Tage"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1975"
+      },
+      "chrono": 40
+    },
+    {
+      "list_id": "b_hbv2ospr",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Embargo"
+      },
+      "synopsis": {
+        "en": "A Saudi businessman orchestrates an Arab oil embargo against the United States, hoping to push it into abandoning Israel. The affair centres partly on Texas, and Malko Linge becomes involved.",
+        "fr": "Un homme d'affaires saoudien orchestre un embargo pétrolier arabe contre les États-Unis, avec l'idée de les pousser à abandonner Israël. L'affaire se noue notamment au Texas, et Malko Linge s'y trouve engagé."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1976"
+      },
+      "chrono": 41
+    },
+    {
+      "list_id": "b_0c73o7rx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Disparu de Singapour"
+      },
+      "synopsis": {
+        "en": "The CIA sends Malko Linge to Singapore to find Tong Lim, a Chinese millionaire who has vanished. The trail starts with a journalist who had followed him and was later found dead.",
+        "fr": "La CIA envoie Malko Linge à Singapour retrouver Tong Lim, un millionnaire chinois qui a disparu. La piste commence avec un journaliste qui l'avait suivi et a été retrouvé mort."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1976"
+      },
+      "chrono": 42
+    },
+    {
+      "list_id": "b_lb624g97",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Compte à rebours en Rhodésie"
+      },
+      "synopsis": {
+        "en": "In 1976, Rhodesia is heading towards independence without strong US opposition. To avoid an outcome like Angola's, the CIA sends Malko Linge to steer the transition.",
+        "fr": "En 1976, la Rhodésie court vers l'indépendance sans que les États-Unis s'y opposent vraiment. Pour éviter un scénario comparable à celui de l'Angola, la CIA envoie Malko Linge infléchir la transition."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1976"
+      },
+      "chrono": 43
+    },
+    {
+      "list_id": "b_7l8rf064",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Meurtre à Athènes"
+      },
+      "synopsis": {
+        "en": "In Athens in 1976, the CIA chief in Greece, Henri Eagleton, has been assassinated. Out of consideration for his widow, Malko Linge sets out to learn why and on whose orders.",
+        "fr": "À Athènes, en 1976, le chef de la CIA en Grèce, Henri Eagleton, a été assassiné. Par égard pour sa veuve, Malko Linge cherche à savoir pourquoi et sur ordre de qui."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1976"
+      },
+      "chrono": 44
+    },
+    {
+      "list_id": "b_gek1g3j8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Trésor du Négus"
+      },
+      "synopsis": {
+        "en": "In Ethiopia, the Negus has been overthrown by Mengistu's Derg. Malko Linge must track down the vast fortune in gold the deposed emperor is said to have amassed, which could fund the opposition to the regime.",
+        "fr": "En Éthiopie, le Négus a été renversé par le Derg de Mengistu. Malko Linge doit retrouver l'immense fortune en or que l'empereur déchu aurait accumulée, et qui pourrait financer l'opposition au régime."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1977"
+      },
+      "chrono": 45
+    },
+    {
+      "list_id": "b_5so0ikk4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Protection pour Teddy Bear"
+      },
+      "synopsis": {
+        "en": "In London, the CIA assigns Malko Linge to protect Silverman, a British businessman whose work would boost the Soviet economy and whom a hitman wants dead.",
+        "fr": "À Londres, la CIA charge Malko Linge de protéger Silverman, un homme d'affaires britannique dont les activités favoriseraient l'économie soviétique et qu'un tueur à gages russe veut voir mort."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1977"
+      },
+      "chrono": 46
+    },
+    {
+      "list_id": "b_j86v2hoj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mission impossible en Somalie"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1977"
+      },
+      "chrono": 47
+    },
+    {
+      "list_id": "b_a4uxeu2b",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Marathon à Spanish Harlem"
+      },
+      "synopsis": {
+        "en": "Malko Linge is urgently sent to New York: the CIA knows the terrorist Carlos has arrived in the city. He must find Juan Carlos Diaz, known as Carlos, in the Puerto Rican neighbourhood of Spanish Harlem and neutralise him.",
+        "fr": "Malko Linge est envoyé d'urgence à New York : la CIA sait que le terroriste Carlos est arrivé en ville. Il doit retrouver Juan Carlos Diaz, dit Carlos, dans le quartier portoricain de Spanish Harlem, et le neutraliser."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1977"
+      },
+      "chrono": 48
+    },
+    {
+      "list_id": "b_evpzzjte",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Naufrage aux Seychelles"
+      },
+      "synopsis": {
+        "en": "A cargo ship carrying 200 tonnes of uranium oxide from South Africa to Israel has sunk off the Seychelles. The CIA wants to stop the Mossad from recovering the cargo, and Malko Linge is tasked with locating the wreck.",
+        "fr": "Un cargo transportant 200 tonnes d'oxyde d'uranium d'Afrique du Sud vers Israël a coulé aux Seychelles. La CIA veut empêcher le Mossad de récupérer la cargaison, et Malko Linge est chargé de localiser l'épave."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1978"
+      },
+      "chrono": 49
+    },
+    {
+      "list_id": "b_luqp9cp7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Printemps de Varsovie"
+      },
+      "synopsis": {
+        "en": "In Cold War Warsaw, Malko Linge is sent to expose a KGB agent who is quietly manipulating the Polish opposition. The story opens with a prologue in Vienna in 1977.",
+        "fr": "À Varsovie, en pleine guerre froide, Malko Linge est envoyé démasquer un agent du KGB qui manipule discrètement l'opposition polonaise. L'histoire s'ouvre par un prologue à Vienne en 1977."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1978"
+      },
+      "chrono": 50
+    },
+    {
+      "list_id": "b_31znmxlf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Gardien d'Israël"
+      },
+      "synopsis": {
+        "en": "In 1978, Malko is sent to Israel to check whether an Israeli general is a KGB mole, as a dying Soviet colonel claimed. The CIA needs to know if the lead is genuine or a disinformation ploy.",
+        "fr": "En 1978, Malko est envoyé en Israël pour vérifier si un général israélien est une taupe du KGB, comme l'affirme un colonel soviétique avant de mourir. La CIA veut savoir s'il s'agit d'une vraie piste ou d'une manœuvre de désinformation."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1978"
+      },
+      "chrono": 51
+    },
+    {
+      "list_id": "b_xq61ekvt",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Panique au Zaïre"
+      },
+      "synopsis": {
+        "en": "Zaire, 1978. Some Belgian circles, resentful of Mobutu, would like to see him overthrown. Under cover as a diamond dealer, Malko is sent by the CIA to uncover the plot and disrupt it.",
+        "fr": "Zaïre, 1978. Certains milieux belges, rancuniers envers Mobutu, voudraient le renverser. Malko, sous couverture de trafiquant de diamants, est chargé par la CIA de découvrir le complot et de le déjouer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1978"
+      },
+      "chrono": 52
+    },
+    {
+      "list_id": "b_oih0k33b",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Croisade à Managua"
+      },
+      "synopsis": {
+        "en": "Managua, 1979, shortly before Somoza's regime falls. A CIA officer has vanished, and Malko must find out whether she is alive and bring her home. In a country where the dictatorship is wobbling, the mission soon turns political.",
+        "fr": "Managua, 1979, quelques semaines avant la chute de Somoza. Une agente de la CIA a disparu et Malko doit savoir si elle est vivante pour la ramener. Dans un pays où la dictature vacille, la mission devient vite politique."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1979"
+      },
+      "chrono": 53
+    },
+    {
+      "list_id": "b_2w2indrp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Voir Malte et mourir"
+      },
+      "synopsis": {
+        "en": "In Malta, Malko must find a CIA informant and get him out safely.",
+        "fr": "À Malte, Malko doit retrouver un informateur de la CIA et le mettre en sécurité."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1979"
+      },
+      "chrono": 54
+    },
+    {
+      "list_id": "b_xudshues",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Shanghaï Express"
+      },
+      "synopsis": {
+        "en": "China, 1979. A very senior official close to Deng Xiaoping is suspected of being a Soviet double agent. China's security chief asks for a Western agent, Malko, to identify and intercept this \"red man\".",
+        "fr": "Chine, 1979. Un très haut responsable proche de Deng Xiaoping est soupçonné d'être un agent double soviétique. Le chef de la sécurité chinoise demande à la CIA un agent occidental, Malko, pour identifier et intercepter cet « homme rouge »."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1979"
+      },
+      "chrono": 55
+    },
+    {
+      "list_id": "b_mqznjuoc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Opération Matador"
+      },
+      "synopsis": {
+        "en": "In Los Angeles, confidential CIA documents have been stolen. A ransom has been paid, but the agency wants proof that no copies exist and that no further leaks will follow. Malko is sent to make sure.",
+        "fr": "À Los Angeles, des documents confidentiels de la CIA ont été volés. Une rançon a été versée, mais l'agence veut avoir la certitude qu'il n'existe pas de copies et qu'aucune autre fuite ne suivra. Malko est chargé de le vérifier."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1979"
+      },
+      "chrono": 56
+    },
+    {
+      "list_id": "b_uli7nd43",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Duel à Barranquilla"
+      },
+      "synopsis": {
+        "en": "Colombia, 1980. Two drug couriers are executed, one working for the DEA and the other for the CIA. Malko investigates in Bogota and Barranquilla a suspected alliance between Cuban intelligence, guerrillas and drug traffickers.",
+        "fr": "Colombie, 1980. Deux passeurs de drogue sont exécutés, l'un travaillant pour la DEA, l'autre pour la CIA. Malko enquête à Bogota et Barranquilla sur une possible alliance entre les services cubains, la guérilla et les trafiquants."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1980"
+      },
+      "chrono": 57
+    },
+    {
+      "list_id": "b_m5j07nzw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Piège à Budapest"
+      },
+      "synopsis": {
+        "en": "A Soviet interior minister is kidnapped in Budapest. A Hungarian émigré's visit to the British embassy in London ties the case to the CIA, which sends Malko to investigate.",
+        "fr": "Un ministre soviétique de l'Intérieur est enlevé à Budapest. La visite d'un émigré hongrois à l'ambassade britannique de Londres relie l'affaire à la CIA, qui envoie Malko enquêter."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1980"
+      },
+      "chrono": 58
+    },
+    {
+      "list_id": "b_phii4ubx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Carnage à Abu Dhabi"
+      },
+      "synopsis": {
+        "en": "Two young Western women are murdered in Abu Dhabi. The CIA sends Malko to look into a plot against Emir Zayed.",
+        "fr": "Deux jeunes Occidentales sont assassinées à Abu Dhabi. La CIA envoie Malko enquêter sur un complot visant l'émir Zayed."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1980"
+      },
+      "chrono": 59
+    },
+    {
+      "list_id": "b_c26j3xka",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Terreur à San Salvador"
+      },
+      "synopsis": {
+        "en": "Enrico Chacon, a violent anti-Castro Cuban once backed by the CIA, has become a liability. Malko is sent to El Salvador to let him know he has fallen out of favor with the agency.",
+        "fr": "Enrico Chacon, un Cubain anticastriste violent autrefois soutenu par la CIA, est devenu encombrant. Malko est envoyé au Salvador pour lui faire comprendre qu'il n'a plus la faveur de l'agence."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1980"
+      },
+      "chrono": 60
+    },
+    {
+      "list_id": "b_jlv460yi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Complot du Caire"
+      },
+      "synopsis": {
+        "en": "Egypt, 1980. Islamist extremists plot to assassinate President Sadat with Libyan intelligence backing and seek a Sam 7 missile. After a bombing at Cairo's Sheraton hotel, the CIA sends Malko to investigate.",
+        "fr": "Égypte, 1980. Des islamistes préparent l'assassinat du président Sadate avec l'appui des services libyens, et cherchent un missile Sam 7. Après un attentat à l'hôtel Sheraton du Caire, la CIA envoie Malko enquêter."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1981"
+      },
+      "chrono": 61
+    },
+    {
+      "list_id": "b_fdz48ii8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Vengeance romaine"
+      },
+      "synopsis": {
+        "en": "Red Army Faction terrorists have attacked Malko's castle. He pursues them to Rome, where they have taken refuge with the Red Brigades.",
+        "fr": "Des terroristes de la Fraction armée rouge ont attaqué le château de Malko. Il les poursuit jusqu'à Rome, où ils se sont réfugiés auprès des Brigades rouges."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1981"
+      },
+      "chrono": 62
+    },
+    {
+      "list_id": "b_a4ut9s75",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Des armes pour Khartoum"
+      },
+      "synopsis": {
+        "en": "In Khartoum, the CIA station chief was kidnapped by a Chadian militia that Washington had refused to arm. His deputy's wife is then abducted, and Malko must quietly help him, amid the Libya-Sudan rivalry over Chad.",
+        "fr": "À Khartoum, le chef de poste de la CIA a été enlevé par une milice tchadienne à qui Washington avait refusé des armes. Son adjoint voit sa femme enlevée à son tour ; Malko doit l'aider discrètement, dans le contexte de la rivalité entre la Libye et le Soudan."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1981"
+      },
+      "chrono": 63
+    },
+    {
+      "list_id": "b_12zia0ip",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tornade sur Manille"
+      },
+      "synopsis": {
+        "en": "An East German hitman was hired to kill Ferdinand Marcos. After his arrest in Bangkok, Malko takes his place to infiltrate the plot and identify who is behind it, in Manila.",
+        "fr": "Un tueur est-allemand avait été engagé pour éliminer Ferdinand Marcos. Après son arrestation à Bangkok, Malko prend sa place pour infiltrer le complot et en identifier le commanditaire, à Manille."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1981"
+      },
+      "chrono": 64
+    },
+    {
+      "list_id": "b_1isk80jk",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Fugitif de Hambourg"
+      },
+      "synopsis": {
+        "en": "An East German colonel defects across the Berlin Wall. His mistress raises doubts: is he a genuine dissident or a double agent? Malko must find out.",
+        "fr": "Un colonel est-allemand passe à l'Ouest en franchissant le Mur. Sa maîtresse laisse planer un doute : est-il un véritable dissident ou un agent double ? Malko doit le déterminer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1982"
+      },
+      "chrono": 65
+    },
+    {
+      "list_id": "b_lt2ysuqt",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Objectif Reagan"
+      },
+      "synopsis": {
+        "en": "Malko must find out who is planning to assassinate President Reagan.",
+        "fr": "Malko doit découvrir qui prépare l'assassinat du président Reagan."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1982"
+      },
+      "chrono": 66
+    },
+    {
+      "list_id": "b_vs6yv29q",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rouge Grenade"
+      },
+      "synopsis": {
+        "en": "Grenada is turning into a second Cuba under Cuban and Soviet influence, with missile-base plans threatening Venezuela. Malko, helped by a Venezuelan spy, tries to establish whether Maurice Bishop has a secret pact with Cuba.",
+        "fr": "La Grenade devient une seconde Cuba sous influence cubaine et soviétique, avec des projets de bases de missiles menaçant le Venezuela. Malko, aidé d'un espion vénézuélien, cherche à établir l'existence d'un pacte secret entre Maurice Bishop et Cuba."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1982"
+      },
+      "chrono": 67
+    },
+    {
+      "list_id": "b_k1cswjkf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Commando sur Tunis"
+      },
+      "synopsis": {
+        "en": "Malko must foil a Libyan plot to assassinate Tunisian President Bourguiba.",
+        "fr": "Malko doit déjouer un complot libyen visant à assassiner le président tunisien Bourguiba."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1982"
+      },
+      "chrono": 68
+    },
+    {
+      "list_id": "b_ru0131de",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Tueur de Miami"
+      },
+      "synopsis": {
+        "en": "The CIA assigns Malko to the DEA to stop a major drug deal being prepared in Florida.",
+        "fr": "La CIA détache Malko auprès de la DEA pour empêcher un important trafic de drogue en préparation en Floride."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1983"
+      },
+      "chrono": 69
+    },
+    {
+      "list_id": "b_p1cnf8o3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Filière bulgare"
+      },
+      "synopsis": {
+        "en": "The exfiltration of a Soviet defector turns out to be linked to the 1981 attempt on John Paul II, in which Bulgarian intelligence allegedly played a part. Malko is put on the case.",
+        "fr": "L'exfiltration d'un transfuge soviétique se révèle liée à l'attentat de 1981 contre Jean-Paul II, dans lequel les services bulgares auraient joué un rôle. Malko est chargé de l'affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1983"
+      },
+      "chrono": 70
+    },
+    {
+      "list_id": "b_hjx5hnw7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Aventure au Surinam"
+      },
+      "synopsis": {
+        "en": "In Suriname, the new junta plans to execute Julius Harb, a founder of the coup who has turned against it. The Dutch and the CIA hire Malko to save him.",
+        "fr": "Au Surinam, la nouvelle junte veut exécuter Julius Harb, l'un des fondateurs du coup d'État devenu son opposant. Les Néerlandais et la CIA engagent Malko pour le sauver."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1983"
+      },
+      "chrono": 71
+    },
+    {
+      "list_id": "b_41zw4o6g",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Embuscade à la Khyber Pass"
+      },
+      "synopsis": {
+        "en": "In Peshawar, Malko must thwart a KGB operation to decapitate the Afghan resistance, with help from the resistance's intelligence chief, Sayed Gul.",
+        "fr": "À Peshawar, Malko doit contrecarrer une opération du KGB visant à décapiter la résistance afghane, avec l'aide du chef des services de renseignement de la résistance, Sayed Gul."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1983"
+      },
+      "chrono": 72
+    },
+    {
+      "list_id": "b_5g01mevj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Vol 007 ne répond plus"
+      },
+      "synopsis": {
+        "en": "Montreal, August 1983. A Lithuanian-born KGB agent is abducted by a South Korean commando seeking to dismantle his network. Malko must find him before he is moved, while three intelligence services hunt him.",
+        "fr": "Montréal, août 1983. Un agent du KGB d'origine lituanienne est enlevé par un commando sud-coréen qui veut démanteler son réseau. Malko doit le retrouver avant son transfert, alors que trois services secrets le traquent."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1984"
+      },
+      "chrono": 73
+    },
+    {
+      "list_id": "b_ks7abncl",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Fous de Baalbek"
+      },
+      "synopsis": {
+        "en": "In Beirut, amid fighting between Lebanese factions, a CIA agent has been murdered. Malko must find out what he knew.",
+        "fr": "À Beyrouth, en pleine guerre entre factions libanaises, un agent de la CIA a été assassiné. Malko doit découvrir ce qu'il savait."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1984"
+      },
+      "chrono": 74
+    },
+    {
+      "list_id": "b_jtkfnoza",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Enragés d'Amsterdam"
+      },
+      "synopsis": {
+        "en": "A US Army sergeant's body is found in an Amsterdam canal. Malko investigates for the CIA and Dutch intelligence, alongside the disappearance of a Dutch soldier known for his anti-militarism.",
+        "fr": "Le corps d'un sergent américain est retrouvé dans un canal d'Amsterdam. Malko enquête, pour la CIA et les services néerlandais, en lien avec la disparition d'un soldat néerlandais connu pour son antimilitarisme."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1984"
+      },
+      "chrono": 75
+    },
+    {
+      "list_id": "b_h722q99n",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Putsch à Ouagadougou"
+      },
+      "synopsis": {
+        "en": "Malko must discreetly organize a coup in Burkina Faso.",
+        "fr": "Malko doit organiser discrètement un coup d'État au Burkina Faso."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1984"
+      },
+      "chrono": 76
+    },
+    {
+      "list_id": "b_n8ecxzug",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Blonde de Pretoria"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1985"
+      },
+      "chrono": 77
+    },
+    {
+      "list_id": "b_n1huehap",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Veuve de l'Ayatollah"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1985"
+      },
+      "chrono": 78
+    },
+    {
+      "list_id": "b_1ge6z8fd",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Chasse à l'homme au Pérou"
+      },
+      "synopsis": {
+        "en": "Peru, 1980s: a fragile democracy in economic crisis, with the Maoist Shining Path seeking power. The CIA sends Malko to track down its leader, Manuel Guzman, who has been in hiding for years.",
+        "fr": "Pérou, années 1980, démocratie fragile et crise économique. Le Sentier lumineux, mouvement maoïste, cherche à prendre le pouvoir. Malko est envoyé par la CIA à la recherche de son chef, Manuel Guzman, caché depuis des années."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1985"
+      },
+      "chrono": 79
+    },
+    {
+      "list_id": "b_e4fjtyrb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Affaire Kirsanov"
+      },
+      "synopsis": {
+        "en": "KGB major Gregor Kirsanov, based in Madrid, wants to defect to the West to join the woman he loves and collect a million-dollar reward. Malko is sent to Madrid to make sure the defection goes smoothly.",
+        "fr": "Le major du KGB Gregor Kirsanov, en poste à Madrid, veut passer à l'Ouest pour rejoindre la femme qu'il aime et toucher une récompense d'un million de dollars. Malko est envoyé à Madrid pour que sa défection se passe sans accroc."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1985"
+      },
+      "chrono": 80
+    },
+    {
+      "list_id": "b_lx5xnlr8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mort à Gandhi"
+      },
+      "synopsis": {
+        "en": "India, October 1986, two years after Indira Gandhi's assassination. Malko is sent by the CIA to stop Sikh extremists from assassinating Prime Minister Rajiv Gandhi.",
+        "fr": "Inde, octobre 1986, deux ans après l'assassinat d'Indira Gandhi. Malko est envoyé par la CIA pour empêcher des extrémistes sikhs d'assassiner le Premier ministre Rajiv Gandhi."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1986"
+      },
+      "chrono": 81
+    },
+    {
+      "list_id": "b_60ybv4fj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Danse macabre à Belgrade"
+      },
+      "synopsis": {
+        "en": "In Belgrade, Malko must extract an ASALA terrorist so that he can give information to the CIA.",
+        "fr": "À Belgrade, Malko doit exfiltrer un terroriste de l'Asala afin qu'il livre des informations à la CIA."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1986"
+      },
+      "chrono": 82
+    },
+    {
+      "list_id": "b_8jovz9le",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Coup d'État au Yémen"
+      },
+      "synopsis": {
+        "en": "In Sanaa, a CIA agent is killed with curare on the orders of the KGB station chief, after unknowingly seeing an object later used in an attack. Malko is sent to North Yemen to find out why.",
+        "fr": "À Sanaa, un agent de la CIA est tué au curare sur ordre du chef de poste du KGB, après avoir vu sans le savoir un objet utilisé plus tard dans un attentat. Malko est envoyé au Yémen du Nord pour comprendre pourquoi."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1986"
+      },
+      "chrono": 83
+    },
+    {
+      "list_id": "b_ecvyquyw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Plan Nasser"
+      },
+      "synopsis": {
+        "en": "Malko must prevent an attack being planned in New York.",
+        "fr": "Malko doit empêcher un attentat en préparation à New York."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1986"
+      },
+      "chrono": 84
+    },
+    {
+      "list_id": "b_tcsk7hhu",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Embrouilles à Panama"
+      },
+      "synopsis": {
+        "en": "Malko must help remove Panama's strongman, General Coiba, a thinly veiled stand-in for Noriega.",
+        "fr": "Malko doit aider à éliminer l'homme fort du Panama, le général Coiba, transposition à peine voilée de Noriega."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1987"
+      },
+      "chrono": 85
+    },
+    {
+      "list_id": "b_4146c0rs",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Madone de Stockholm"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1987"
+      },
+      "chrono": 86
+    },
+    {
+      "list_id": "b_erhxkkm1",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Otage d'Oman"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1987"
+      },
+      "chrono": 87
+    },
+    {
+      "list_id": "b_n1rg2ysf",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Escale à Gibraltar"
+      },
+      "synopsis": {
+        "en": "In Gibraltar, Malko must sabotage an exchange of drugs, weapons and money.",
+        "fr": "À Gibraltar, Malko doit saboter un échange de drogue, d'armes et d'argent."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1987"
+      },
+      "chrono": 88
+    },
+    {
+      "list_id": "b_ba6fgyo7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Aventure en Sierra Leone"
+      },
+      "synopsis": {
+        "en": "A Lebanese Shiite terrorist has been reported in Sierra Leone. Malko must find out what Iranian intelligence is plotting there.",
+        "fr": "Un terroriste chiite libanais a été signalé en Sierra Leone. Malko doit découvrir ce que les services iraniens y préparent."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1988"
+      },
+      "chrono": 89
+    },
+    {
+      "list_id": "b_sw0m98jz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Taupe de Langley"
+      },
+      "synopsis": {
+        "en": "Malko must identify a senior CIA official who has been supplying intelligence to the Soviet Union for years.",
+        "fr": "Malko doit identifier un haut responsable de la CIA qui fournit depuis des années des renseignements à l'Union soviétique."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1988"
+      },
+      "chrono": 90
+    },
+    {
+      "list_id": "b_up1d2a10",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Amazones de Pyongyang"
+      },
+      "synopsis": {
+        "en": "A CIA correspondent sent to Kim Jong-il in North Korea is reported murdered. Malko goes to South Korea to find out what she knew about planned attacks on American athletes at the 1988 Seoul Olympics.",
+        "fr": "Une correspondante de la CIA envoyée auprès de Kim Jong-il aurait été assassinée. Malko part en Corée du Sud découvrir ce qu'elle savait d'attentats visant des athlètes américains aux Jeux olympiques de Séoul de 1988."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1988"
+      },
+      "chrono": 91
+    },
+    {
+      "list_id": "b_e7qpkao8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Tueurs de Bruxelles"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1988"
+      },
+      "chrono": 92
+    },
+    {
+      "list_id": "b_5kvt5i5e",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Visa pour Cuba"
+      },
+      "synopsis": {
+        "en": "A Cuban defector, Luis Miguel Bayamo, has secrets he wants to sell to the West. Malko must get him out of Cuba, where a network of informers makes infiltration very difficult.",
+        "fr": "Un transfuge cubain, Luis Miguel Bayamo, détient des secrets qu'il veut vendre à l'Ouest. Malko doit le faire sortir de Cuba, où les informateurs rendent toute infiltration très difficile."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1989"
+      },
+      "chrono": 93
+    },
+    {
+      "list_id": "b_hyvrqhkw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Arnaque à Brunei"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1989"
+      },
+      "chrono": 94
+    },
+    {
+      "list_id": "b_8i7ef8h9",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Loi martiale à Kaboul"
+      },
+      "synopsis": {
+        "en": "Afghan president Najibullah faces fundamentalist threats. The CIA wants Malko to win over warlord Selim Khan so he helps keep Najibullah in power, while the Russians work to thwart the plan.",
+        "fr": "Le président afghan Najibullah est menacé par les fondamentalistes. La CIA veut que Malko retourne le chef de guerre Selim Khan pour qu'il aide à maintenir Najibullah au pouvoir, tandis que les Russes tentent de faire échouer le plan."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1989"
+      },
+      "chrono": 95
+    },
+    {
+      "list_id": "b_lud89bn3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Inconnu de Leningrad"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1989"
+      },
+      "chrono": 96
+    },
+    {
+      "list_id": "b_fftb7typ",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Cauchemar en Colombie"
+      },
+      "synopsis": {
+        "en": "The CIA tasks Malko with stopping the drug trafficker Pedro Garcia Velasquez, known as \"El Mexicano\", by any means, to help the DEA in Colombia.",
+        "fr": "La CIA charge Malko d'arrêter par tous les moyens le trafiquant Pedro Garcia Velasquez, dit « El Mexicano », afin d'aider la DEA en Colombie."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1989"
+      },
+      "chrono": 97
+    },
+    {
+      "list_id": "b_x2yj8fn6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Croisade en Birmanie"
+      },
+      "synopsis": {
+        "en": "The CIA's Bangkok chief believes a Burmese general is plotting a coup. Malko is sent to Burma to assess whether the opposition, led by Aung San Suu Kyi, could take power.",
+        "fr": "À Bangkok, le chef de la CIA croit qu'un général birman prépare un coup d'État. Malko est envoyé en Birmanie évaluer si l'opposition, menée par Aung San Suu Kyi, pourrait prendre le pouvoir."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1990"
+      },
+      "chrono": 98
+    },
+    {
+      "list_id": "b_my97fjpe",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mission à Moscou"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1990"
+      },
+      "chrono": 99
+    },
+    {
+      "list_id": "b_vr798wnr",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Canons de Bagdad"
+      },
+      "synopsis": {
+        "en": "Malko must make sure Iraq cannot develop weapons of mass destruction.",
+        "fr": "Malko doit s'assurer que l'Irak ne puisse pas se doter d'armes de destruction massive."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1990"
+      },
+      "chrono": 100
+    },
+    {
+      "list_id": "b_c500m80r",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Piste de Brazzaville"
+      },
+      "synopsis": {
+        "en": "In the Congo, the CIA sends Malko after Alphonse Loukoula, listed among the dead of the 1989 UTA 772 bombing. If he is alive, he may help identify who sponsored the attack.",
+        "fr": "Au Congo, la CIA envoie Malko sur la piste d'Alphonse Loukoula, que l'on croyait mort dans l'attentat contre le vol UTA 772 en 1989. S'il est vivant, il pourrait permettre d'identifier les commanditaires de l'explosion."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1991"
+      },
+      "chrono": 101
+    },
+    {
+      "list_id": "b_bxt95be6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Solution rouge"
+      },
+      "synopsis": {
+        "en": "In Cambodia, the CIA sends Malko to follow the peace talks. He is caught between the Khmer Rouge faction open to a settlement and the hardliners led by Ta Mok.",
+        "fr": "Au Cambodge, la CIA envoie Malko suivre les pourparlers de paix. Il se retrouve pris entre la faction des Khmers rouges prête à négocier et la ligne dure menée par Ta Mok."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1991"
+      },
+      "chrono": 102
+    },
+    {
+      "list_id": "b_q5c38bka",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Vengeance de Saddam Hussein"
+      },
+      "synopsis": {
+        "en": "After Saddam Hussein's defeat in the Gulf War, Iraq launches a wave of attacks in Europe, code-named Operation Intiqam (\"revenge\"). The CIA has Malko trace the terrorist Adnan Rashid, from Austria to Greece.",
+        "fr": "Après la défaite de Saddam Hussein dans la guerre du Golfe, l'Irak lance en Europe une campagne d'attentats baptisée opération Intiqam (« vengeance »). La CIA charge Malko de remonter la piste du terroriste Adnan Rashid, de l'Autriche à la Grèce."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1991"
+      },
+      "chrono": 103
+    },
+    {
+      "list_id": "b_d56usih7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Manip à Zagreb"
+      },
+      "synopsis": {
+        "en": "During the war in the former Yugoslavia, the CIA sends Malko to Zagreb to infiltrate a group of Croatian extremists, the Ustashi. He must gain their trust amid the old hatred between Serbs and Croats.",
+        "fr": "Pendant la guerre en ex-Yougoslavie, la CIA envoie Malko à Zagreb pour infiltrer un groupe d'extrémistes croates, les Oustachis. Il doit s'y faire accepter dans un climat de haine ancienne entre Serbes et Croates."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1992"
+      },
+      "chrono": 104
+    },
+    {
+      "list_id": "b_hjdgqe5v",
+      "original_language": "fr",
+      "titles": {
+        "fr": "KGB contre KGB"
+      },
+      "synopsis": {
+        "en": "As the Soviet Union falls apart, Malko meets KGB officers who want to leave the country and defect to the West. He must help them while untangling the competing interests of their services.",
+        "fr": "Alors que l'Union soviétique se désagrège, Malko rencontre des agents du KGB qui veulent quitter le pays et passer à l'Ouest. Il doit les aider tout en démêlant les intérêts de leurs services."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1992"
+      },
+      "chrono": 105
+    },
+    {
+      "list_id": "b_vmj13wuh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Disparu des Canaries"
+      },
+      "synopsis": {
+        "en": "In the Canary Islands, the suspicious death of a tycoon draws in the CIA, which sends Malko to find secret documents. He competes with Mossad and Iranian agents.",
+        "fr": "Aux Canaries, la mort suspecte d'un magnat intrigue la CIA, qui envoie Malko retrouver des documents secrets. Il se trouve en concurrence avec des agents du Mossad et des services iraniens."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1992"
+      },
+      "chrono": 106
+    },
+    {
+      "list_id": "b_p2n8a617",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Alerte Plutonium"
+      },
+      "synopsis": {
+        "en": "In Budapest, a small-time crook is found murdered with plutonium 239 in his pockets. Worried about trafficking, the CIA has Malko pose as a buyer to the Russian mafia; the trail also leads to Rio de Janeiro.",
+        "fr": "À Budapest, un petit truand est retrouvé assassiné avec du plutonium 239 dans ses poches. Inquiète d'un trafic, la CIA charge Malko de se faire passer pour un acheteur auprès de la mafia russe ; l'enquête mène aussi à Rio de Janeiro."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1992"
+      },
+      "chrono": 107
+    },
+    {
+      "list_id": "b_z4gme3vj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Coup d'État à Tripoli"
+      },
+      "synopsis": {
+        "en": "In Libya, a coup against Gaddafi is in the works. When a key figure of the plot is murdered in a Tunisian hotel just before the operation, the CIA sends Malko to find out what happened.",
+        "fr": "En Libye, un coup d'État contre Kadhafi se prépare. Quand une figure clé du complot est assassinée dans un hôtel tunisien, juste avant l'opération, la CIA envoie Malko comprendre ce qui s'est passé."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1992"
+      },
+      "chrono": 108
+    },
+    {
+      "list_id": "b_bc15vqw2",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mission Sarajevo"
+      },
+      "synopsis": {
+        "en": "In 1993, during the siege of Sarajevo, a UN-marked aircraft is shot down by a missile near the airport. Stinger missiles may have reached the region, and Malko is sent to investigate in Bosnia.",
+        "fr": "En 1993, pendant le siège de Sarajevo, un avion portant les marques de l'ONU est abattu par un missile près de l'aéroport. Des missiles Stinger auraient été livrés dans la région, et Malko est envoyé enquêter en Bosnie."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1993"
+      },
+      "chrono": 109
+    },
+    {
+      "list_id": "b_lvyjyvwl",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tuez Rigoberta Menchu"
+      },
+      "synopsis": {
+        "en": "In Guatemala, the CIA tasks Malko with foiling a plot against Rigoberta Menchú, the Nobel Peace Prize laureate, as she returns home.",
+        "fr": "Au Guatemala, la CIA charge Malko de déjouer un complot visant Rigoberta Menchú, la lauréate du prix Nobel de la paix, à l'occasion de son retour au pays."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1993"
+      },
+      "chrono": 110
+    },
+    {
+      "list_id": "b_eh2salsq",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Au nom d'Allah"
+      },
+      "synopsis": {
+        "en": "A bombing in Malta kills an IRA member who was smuggling Libyan weapons to Ireland. The CIA sends Malko to stop a deal trading arms for the kidnapping of Salman Rushdie, between Northern Ireland and Libya.",
+        "fr": "Un attentat à Malte tue un membre de l'IRA qui acheminait des armes libyennes vers l'Irlande. La CIA envoie Malko empêcher un échange d'armes contre l'enlèvement de Salman Rushdie, entre l'Irlande du Nord et la Libye."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1993"
+      },
+      "chrono": 111
+    },
+    {
+      "list_id": "b_rc54n0i4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Vengeance à Beyrouth"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1993"
+      },
+      "chrono": 112
+    },
+    {
+      "list_id": "b_p04oce0l",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Trompettes de Jéricho"
+      },
+      "synopsis": {
+        "en": "Malko meets a Palestinian informant who claims to hold information vital to US security. He must decide whether the man can be trusted, against a tense Middle East background.",
+        "fr": "Malko rencontre un informateur palestinien qui affirme détenir des renseignements essentiels pour la sécurité des États-Unis. Il doit déterminer s'il dit vrai, dans le contexte tendu du Proche-Orient."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1994"
+      },
+      "chrono": 113
+    },
+    {
+      "list_id": "b_vq72lm50",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Or de Moscou"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1994"
+      },
+      "chrono": 114
+    },
+    {
+      "list_id": "b_hcz7ogzb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Croisés de l'Apartheid"
+      },
+      "synopsis": {
+        "en": "On the eve of South Africa's first multiracial elections in 1994, Malko arrives in Pretoria. He joins Kevin Wood, a CIA officer working with the ANC, in a country where the transition stirs strong tensions.",
+        "fr": "À la veille des premières élections multiraciales de 1994, Malko arrive à Pretoria. Il y retrouve Kevin Wood, un responsable de la CIA qui travaille avec l'ANC, dans un pays où la transition suscite de fortes tensions."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1994"
+      },
+      "chrono": 115
+    },
+    {
+      "list_id": "b_oi6dmtqh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Traque Carlos"
+      },
+      "synopsis": {
+        "en": "In 1994, Malko tries to find Nabil Tafik, a Syrian officer who was Carlos's handler. The CIA wants documents from him to press Damascus to expel the terrorist; the action takes place in Austria and Germany.",
+        "fr": "En 1994, Malko tente de mettre la main sur Nabil Tafik, un officier syrien qui fut le contact de Carlos. La CIA veut obtenir de lui des documents pour pousser Damas à expulser le terroriste ; l'action se déroule en Autriche et en Allemagne."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1994"
+      },
+      "chrono": 116
+    },
+    {
+      "list_id": "b_3dx4162t",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tuerie à Marrakech"
+      },
+      "synopsis": {
+        "en": "In Morocco, a CIA officer dies in a plane crash. Malko is sent to find those responsible and who is behind them, knowing the officer had been probing Algerian Islamist groups.",
+        "fr": "Au Maroc, un officier de la CIA meurt dans un accident d'avion. Malko est chargé de retrouver les auteurs et leur commanditaire, sachant que l'homme enquêtait sur des groupes islamistes algériens."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1995"
+      },
+      "chrono": 117
+    },
+    {
+      "list_id": "b_b04qrenv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Otage du triangle d'or"
+      },
+      "synopsis": {
+        "en": "In the Golden Triangle, between Burma and Thailand, the CIA's chief of station is held by drug traffickers. Malko must free him alive and strike a blow at the trade, facing the drug lord Khun Sa.",
+        "fr": "Dans le Triangle d'or, entre Birmanie et Thaïlande, le chef du bureau de la CIA est retenu par des trafiquants de drogue. Malko doit le libérer vivant et porter un coup au trafic, face au seigneur de la drogue Khun Sa."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1995"
+      },
+      "chrono": 118
+    },
+    {
+      "list_id": "b_6yvl6dak",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Cartel de Sébastopol"
+      },
+      "synopsis": {
+        "en": "In the middle of the Bosnian war, a Ukrainian arms shipment bound for the Bosnians worries the CIA. Malko investigates it alongside Ukrainian contact Vladimir Sevchenko.",
+        "fr": "En pleine guerre de Bosnie, une livraison d'armes ukrainiennes destinée aux Bosniaques inquiète la CIA. Malko enquête sur ce trafic en compagnie de l'Ukrainien Vladimir Sevchenko."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1995"
+      },
+      "chrono": 119
+    },
+    {
+      "list_id": "b_t2myp5td",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Ramenez-moi la tête d'El Coyote"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1995"
+      },
+      "chrono": 120
+    },
+    {
+      "list_id": "b_oxa70l0v",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Résolution 687"
+      },
+      "synopsis": {
+        "en": "In 1995, a CIA agent working in Iraq is murdered in Jordan, suggesting he had uncovered sensitive information. Malko is sent to Amman, against the backdrop of the disarmament inspections imposed on Iraq by Resolution 687.",
+        "fr": "En 1995, un agent de la CIA en poste en Irak est assassiné en Jordanie, ce qui laisse penser qu'il avait découvert des informations sensibles. Malko est envoyé à Amman, sur fond d'inspections de désarmement imposées à l'Irak par la résolution 687."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1996"
+      },
+      "chrono": 121
+    },
+    {
+      "list_id": "b_bgk0mfoz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Opération Lucifer"
+      },
+      "synopsis": {
+        "en": "In December 1995, a flask of sarin spills in Manhattan and causes several deaths; a note demands that the US stop intervening in Bosnia. The CIA sends Malko to follow the trail to Kyiv.",
+        "fr": "En décembre 1995, un flacon de sarin se répand à Manhattan et fait plusieurs victimes ; un message exige que les États-Unis cessent d'intervenir en Bosnie. La CIA envoie Malko remonter la piste jusqu'à Kiev."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1996"
+      },
+      "chrono": 122
+    },
+    {
+      "list_id": "b_ffrgm1aw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Vengeance tchétchène"
+      },
+      "synopsis": {
+        "en": "On the eve of the Russian presidential election, the Chechen Shamil Basayev plans an attack in Moscow to discredit Yeltsin. Malko must offer the Chechens a deal: renounce it in return for US pressure on Moscow over their independence.",
+        "fr": "À la veille de l'élection présidentielle russe, le Tchétchène Chamil Bassaïev prépare un attentat à Moscou pour discréditer Eltsine. Malko doit proposer aux Tchétchènes de renoncer, en échange d'une pression américaine pour l'indépendance de leur pays."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1996"
+      },
+      "chrono": 123
+    },
+    {
+      "list_id": "b_tqqfo9qh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tu tueras ton prochain"
+      },
+      "synopsis": {
+        "en": "In Belgrade in the summer of 1996, Malko is to meet a man selling photos of massacres in Bosnia, but finds him dead. He learns that a witness who could testify before the war crimes tribunal is under threat.",
+        "fr": "À Belgrade, à l'été 1996, Malko doit rencontrer un vendeur de photos de massacres commis en Bosnie, mais le trouve mort. Il découvre qu'un témoin susceptible de déposer devant le tribunal pénal international est menacé."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1996"
+      },
+      "chrono": 124
+    },
+    {
+      "list_id": "b_xg1xybbd",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Vengez le vol 800"
+      },
+      "synopsis": {
+        "en": "After TWA Flight 800 explodes in mid-air, the CIA sends Malko to check whether a former bin Laden secretary, who had been on an earlier flight, is behind the attack.",
+        "fr": "Après l'explosion en vol du vol 800 de la TWA, la CIA envoie Malko vérifier si un ancien secrétaire de Ben Laden, qui avait voyagé sur un vol précédent, est derrière l'attentat."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1997"
+      },
+      "chrono": 125
+    },
+    {
+      "list_id": "b_2w5e3jwp",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Une lettre pour la Maison-Blanche"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1997"
+      },
+      "chrono": 126
+    },
+    {
+      "list_id": "b_zu1naj2d",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Hong Kong Express"
+      },
+      "synopsis": {
+        "en": "In Hong Kong in late March 1997, days before the handover to China, Malko must check whether an escape route for Chinese dissidents is safe. A dissident couple and their contact have vanished, and he has twelve days to find them.",
+        "fr": "À Hong Kong, fin mars 1997, quelques jours avant la rétrocession à la Chine, Malko doit vérifier si une filière d'évasion de dissidents chinois est sûre. Un couple de dissidents et leur contact ont disparu, et il a douze jours pour les retrouver."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1997"
+      },
+      "chrono": 127
+    },
+    {
+      "list_id": "b_yhdck9ae",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Zaïre adieu"
+      },
+      "synopsis": {
+        "en": "In Kinshasa, a CIA officer is killed. Malko must establish whether he was tied to plots against Kabila's regime, which could undermine the neutrality the United States claims.",
+        "fr": "À Kinshasa, un officier de la CIA est tué. Malko doit déterminer s'il était mêlé à des complots contre le régime de Kabila, ce qui pourrait compromettre la neutralité affichée par les États-Unis."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1997"
+      },
+      "chrono": 128
+    },
+    {
+      "list_id": "b_9i8yk7s8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Manipulation Yggdrasil"
+      },
+      "synopsis": {
+        "en": "In 1997, a former NATO employee claims at a press conference that a NATO special service killed Olof Palme at the CIA's request. She is run over the next day, and Malko must find out whether the Agency was involved.",
+        "fr": "En 1997, une ancienne employée de l'OTAN affirme en conférence de presse qu'un service spécial de l'Alliance a tué Olof Palme, à la demande de la CIA. Renversée par une voiture le lendemain, elle laisse à Malko la tâche de vérifier le rôle de l'Agence."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1998"
+      },
+      "chrono": 129
+    },
+    {
+      "list_id": "b_oa9si742",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mortelle Jamaïque"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1998"
+      },
+      "chrono": 130
+    },
+    {
+      "list_id": "b_thry2jrn",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Peste noire de Bagdad"
+      },
+      "synopsis": {
+        "en": "An anthrax outbreak strikes the US embassy in London. Malko must trace the source of the bacteria before another attack can be launched.",
+        "fr": "Une épidémie d'anthrax frappe l'ambassade américaine à Londres. Malko doit retrouver l'origine des bactéries avant qu'une nouvelle attaque ne soit lancée."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1998"
+      },
+      "chrono": 131
+    },
+    {
+      "list_id": "b_xmluq3o7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Espion du Vatican"
+      },
+      "synopsis": {
+        "en": "At the Vatican, the Swiss Guard commander, his wife and a young guardsman are found dead. The couple were secretly spying, and one of the dead worked for the CIA: Malko suspects more than an ordinary crime.",
+        "fr": "Au Vatican, le commandant de la Garde suisse, sa femme et un jeune garde sont retrouvés morts. Le couple espionnait en secret pour l'Occident, et l'un des corps travaillait pour la CIA : Malko soupçonne autre chose qu'un fait divers."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1998"
+      },
+      "chrono": 132
+    },
+    {
+      "list_id": "b_vywbg98f",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Albanie, mission impossible"
+      },
+      "synopsis": {
+        "en": "In Albania, after a CIA informant is executed, Malko is sent to capture a Sudanese terrorist linked to bin Laden's network, in a still-unstable country.",
+        "fr": "En Albanie, après l'exécution d'un informateur de la CIA, Malko est chargé de capturer un terroriste soudanais lié au réseau de Ben Laden, dans un pays encore instable."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1999"
+      },
+      "chrono": 133
+    },
+    {
+      "list_id": "b_dqo98fnc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Source Yahalom"
+      },
+      "synopsis": {
+        "en": "In New York an American woman is murdered; beside the body lies a false passport made in Romania in 1988 for a Palestinian terrorist. She was the wife of a wealthy Iranian, and the CIA suspects Mossad used the passport. The trail leads Malko to Florida.",
+        "fr": "À New York, une Américaine est assassinée ; près du corps, un faux passeport fabriqué en Roumanie en 1988 pour un terroriste palestinien. La victime est l'épouse d'un riche Iranien, et la CIA soupçonne le Mossad d'avoir utilisé ce passeport. La piste mène Malko en Floride."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1999"
+      },
+      "chrono": 134
+    },
+    {
+      "list_id": "b_6yvfxl7w",
+      "original_language": "fr",
+      "titles": {
+        "fr": "SAS contre PKK"
+      },
+      "synopsis": {
+        "en": "In 1999, the CIA moves to set a trap for Abdullah Öcalan, leader of the PKK, so he can be handed over to Turkey. Malko is tasked with tracking him down.",
+        "fr": "En 1999, la CIA propose de piéger Abdullah Öcalan, chef du PKK, afin de le livrer à la Turquie. Malko est chargé de suivre sa trace."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1999"
+      },
+      "chrono": 135
+    },
+    {
+      "list_id": "b_km1tbr2l",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Bombes sur Belgrade"
+      },
+      "synopsis": {
+        "en": "During NATO's bombing of Serbia at the height of the Kosovo crisis, an MI6 agent suffers a suspicious accident. The CIA gives Malko the case: locate Milosevic's residences in Belgrade to guide the strikes.",
+        "fr": "Pendant les bombardements de l'OTAN sur la Serbie, en pleine crise du Kosovo, un agent du MI6 est victime d'un accident suspect. La CIA confie le dossier à Malko : repérer à Belgrade les résidences de Milosevic pour guider les frappes."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "1999"
+      },
+      "chrono": 136
+    },
+    {
+      "list_id": "b_3tq3blmd",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Piste du Kremlin"
+      },
+      "synopsis": {
+        "en": "In Moscow, the death of a Russian businessman, Igor Zakayev, leads the CIA to send Malko to investigate, against a backdrop of violence linked to the war in Chechnya.",
+        "fr": "À Moscou, la mort d'un homme d'affaires russe, Igor Zakayev, conduit la CIA à envoyer Malko enquêter, sur fond de violence liée à la guerre de Tchétchénie."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2000"
+      },
+      "chrono": 137
+    },
+    {
+      "list_id": "b_vux69ay7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Amour fou du colonel Chang"
+      },
+      "synopsis": {
+        "en": "The CIA tasks Malko with extracting a Taiwanese colonel, Chang. The operation is complicated when the colonel falls for a woman who cannot leave her country.",
+        "fr": "La CIA charge Malko d'exfiltrer un colonel taïwanais, Chang. L'opération se complique quand le colonel s'éprend d'une femme qui ne peut pas quitter son pays."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2000"
+      },
+      "chrono": 138
+    },
+    {
+      "list_id": "b_uh58fepx",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Djihad"
+      },
+      "synopsis": {
+        "en": "A CIA agent is killed with an ice pick. Malko takes over his inquiry, which raises suspicions of nuclear arms trafficking by radical Islamists.",
+        "fr": "Un agent de la CIA est tué à coups de pic à glace. Malko reprend son enquête, qui éveille des soupçons de trafic d'armes nucléaires aux mains d'islamistes radicaux."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2000"
+      },
+      "chrono": 139
+    },
+    {
+      "list_id": "b_lt1iani2",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Enquête sur un génocide"
+      },
+      "synopsis": {
+        "en": "Malko conducts an unofficial inquiry into the 1994 Rwandan genocide, including the attack on the presidential plane, to establish whether the United States played a part.",
+        "fr": "Malko enquête de façon officieuse sur le génocide rwandais de 1994, y compris l'attentat contre l'avion présidentiel, pour déterminer si les États-Unis y ont joué un rôle."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2000"
+      },
+      "chrono": 140
+    },
+    {
+      "list_id": "b_l3vdkjq8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Otage de Jolo"
+      },
+      "synopsis": {
+        "en": "On the island of Jolo in the Philippines, an American is held hostage. The CIA sends Malko to find him and try to free him.",
+        "fr": "Sur l'île de Jolo, aux Philippines, un Américain est retenu en otage. La CIA envoie Malko le retrouver et tenter de le libérer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2001"
+      },
+      "chrono": 141
+    },
+    {
+      "list_id": "b_pwffec2e",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tuez le Pape"
+      },
+      "synopsis": {
+        "en": "An attack near CIA headquarters in Langley kills a Turkish colonel under the Agency's protection. The CIA asks Malko to reopen the question of who really backed Ali Agca in the 1981 attempt on the Pope, starting in Istanbul.",
+        "fr": "Une attaque près du siège de la CIA à Langley tue un colonel turc placé sous sa protection. L'Agence demande à Malko de rouvrir l'enquête sur ceux qui ont réellement armé Ali Agca lors de l'attentat de 1981 contre le pape, en commençant par Istanbul."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2001"
+      },
+      "chrono": 142
+    },
+    {
+      "list_id": "b_wgqz9hhs",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Armageddon"
+      },
+      "synopsis": {
+        "en": "After the murder of a Palestinian officer, Malko investigates a suspected Israeli plot to eliminate Yasser Arafat.",
+        "fr": "Après le meurtre d'un officier palestinien, Malko enquête sur un projet de complot israélien visant à éliminer Yasser Arafat."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2001"
+      },
+      "chrono": 143
+    },
+    {
+      "list_id": "b_zxdo1wzm",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Li Sha-Tin doit mourir"
+      },
+      "synopsis": {
+        "en": "In Vancouver, the CIA wants to bring out a Chinese mobster before Beijing's agents can seize him. Malko is put in charge of the operation, which takes him as far as Las Vegas.",
+        "fr": "À Vancouver, la CIA veut exfiltrer un mafieux chinois avant que les services de Pékin ne mettent la main sur lui. Malko est chargé de cette opération qui le mènera jusqu'à Las Vegas."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2001"
+      },
+      "chrono": 144
+    },
+    {
+      "list_id": "b_ohmo293j",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Roi fou du Népal"
+      },
+      "synopsis": {
+        "en": "In Kathmandu in autumn 2001, the CIA sends Malko to investigate the June massacre of Nepal's royal family. The only witness, a prince's aide-de-camp, has mysteriously vanished, and Malko must find him.",
+        "fr": "À Katmandou, à l'automne 2001, la CIA envoie Malko enquêter sur le massacre de la famille royale du Népal en juin. Le seul témoin, un aide de camp du prince, a mystérieusement disparu, et Malko doit le retrouver."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2002"
+      },
+      "chrono": 145
+    },
+    {
+      "list_id": "b_8pufmp46",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Sabre de Bin Laden"
+      },
+      "synopsis": {
+        "en": "In the wake of 9/11, the CIA tasks Malko with exposing a former Agency officer who helped bin Laden.",
+        "fr": "Au lendemain du 11 septembre, la CIA charge Malko de démasquer un ancien officier de l'Agence qui a aidé Ben Laden."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2002"
+      },
+      "chrono": 146
+    },
+    {
+      "list_id": "b_zibw3y98",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Manip du Karin A"
+      },
+      "synopsis": {
+        "en": "In Lebanon, Malko tries to establish whether Mossad manipulated the seizure of the Karin A, the Palestinian arms ship intercepted by Israel.",
+        "fr": "Au Liban, Malko cherche à savoir si le Mossad a manipulé la saisie du Karin A, le navire d'armes palestinien intercepté par Israël."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2002"
+      },
+      "chrono": 147
+    },
+    {
+      "list_id": "b_kzktqkru",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Bin Laden, la traque"
+      },
+      "synopsis": {
+        "en": "After 9/11, Malko sets out to hunt bin Laden under cover of an aid organization.",
+        "fr": "Après le 11 septembre, Malko se lance sur la piste de Ben Laden, sous la couverture d'une organisation humanitaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2002"
+      },
+      "chrono": 148
+    },
+    {
+      "list_id": "b_dgw8r3vi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Parrain du 17 novembre"
+      },
+      "synopsis": {
+        "en": "In Greece, after a member of the terrorist group 17 November is murdered in a hospital, Malko tries to identify its hidden leader.",
+        "fr": "En Grèce, après le meurtre d'un membre du groupe terroriste 17 Novembre dans un hôpital, Malko cherche à identifier son chef resté dans l'ombre."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2003"
+      },
+      "chrono": 149
+    },
+    {
+      "list_id": "b_wgo5e52r",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Bagdad-Express"
+      },
+      "synopsis": {
+        "en": "A few weeks before the invasion of Iraq, Malko negotiates with a senior Iraqi official in an attempt to avert war.",
+        "fr": "Quelques semaines avant l'invasion de l'Irak, Malko négocie avec un haut responsable irakien pour tenter d'éviter la guerre."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2003"
+      },
+      "chrono": 150
+    },
+    {
+      "list_id": "b_1ammrrq7",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Or d'Al-Qaida"
+      },
+      "synopsis": {
+        "en": "Al-Qaida is moving its gold reserves out of Afghanistan and Pakistan through Dubai. After a failed CIA attempt to seize the shipment, Malko Linge is sent in to take over the operation.",
+        "fr": "Al-Qaïda cherche à faire sortir ses réserves d'or d'Afghanistan et du Pakistan en passant par Dubaï. La CIA échoue à saisir ce convoi et envoie Malko Linge reprendre l'affaire en main."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2003"
+      },
+      "chrono": 151
+    },
+    {
+      "list_id": "b_n9m3tf8y",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Pacte avec le diable"
+      },
+      "synopsis": {
+        "en": "Serbia, summer 2003, shortly after the assassination of Prime Minister Zoran Djindjic. The CIA sends Malko Linge to capture war criminal Milorad Lukovic, linked to the killing, and bring him before the international tribunal.",
+        "fr": "Été 2003 en Serbie, quelques mois après l'assassinat du Premier ministre Zoran Djindjic. La CIA envoie Malko Linge capturer Milorad Lukovic, criminel de guerre lié à cet attentat, pour le remettre au Tribunal pénal international."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2003"
+      },
+      "chrono": 152
+    },
+    {
+      "list_id": "b_pnqk0jmi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Ramenez-les vivants"
+      },
+      "synopsis": {
+        "en": "Bogota, 2003. A plane carrying CIA and DEA personnel crashes in Colombia and the FARC take the passengers hostage. The CIA sends Malko Linge to try to bring them back.",
+        "fr": "Bogota, en 2003. Un avion transportant des membres de la CIA et de la DEA s'écrase en Colombie et les FARC prennent les passagers en otages. La CIA envoie Malko Linge tenter de les récupérer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2004"
+      },
+      "chrono": 153
+    },
+    {
+      "list_id": "b_wnf6kvqb",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Réseau Istanbul"
+      },
+      "synopsis": {
+        "en": "In Istanbul, the British consul general, who also represents MI6, receives a letter in Arabic demanding the release of a prisoner. Malko Linge is drawn into a terrorist threat aimed at Western interests.",
+        "fr": "À Istanbul, le consul général britannique, qui représente aussi le MI6, reçoit une lettre en arabe exigeant la libération d'un prisonnier. Malko Linge se retrouve face à une menace terroriste visant les intérêts occidentaux."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2004"
+      },
+      "chrono": 154
+    },
+    {
+      "list_id": "b_0ek6z4wu",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Jour de la Tchéka"
+      },
+      "synopsis": {
+        "en": "Moscow, 2004. A CIA informant who held secret documents on Vladimir Putin's personal bank accounts is found dead. The CIA asks Malko Linge to recover those documents.",
+        "fr": "Moscou, en 2004. Une informatrice de la CIA détenant des documents secrets sur les comptes bancaires personnels de Vladimir Poutine est retrouvée morte. La CIA demande à Malko Linge de récupérer ces documents."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2004"
+      },
+      "chrono": 155
+    },
+    {
+      "list_id": "b_krv25mvq",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Connexion saoudienne"
+      },
+      "synopsis": {
+        "en": "June 2004, Florida. Malko Linge investigates the death of a drug trafficker turned informant and follows a narcotics network whose head may be a Saudi prince, with links to the Caribbean and Spain.",
+        "fr": "Juin 2004, en Floride. Malko Linge enquête sur la mort d'un narcotrafiquant repenti et remonte un réseau de drogue dont le chef pourrait être un prince saoudien, avec des ramifications aux Caraïbes et en Espagne."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2004"
+      },
+      "chrono": 156
+    },
+    {
+      "list_id": "b_p4jf3bou",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Otages en Irak"
+      },
+      "synopsis": {
+        "en": "Baghdad, in the midst of the insurgency. Terrorists hold two women hostage and threaten to execute them if their demands are not met within eight days. Malko Linge must try to find them.",
+        "fr": "Bagdad, en pleine insurrection. Des terroristes retiennent deux femmes en otages et menacent de les exécuter si leurs exigences ne sont pas satisfaites sous huit jours. Malko Linge doit tenter de les retrouver."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2005"
+      },
+      "chrono": 157
+    },
+    {
+      "list_id": "b_ful5v9z0",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tuez Iouchtchenko !"
+      },
+      "synopsis": {
+        "en": "Kiev, December 2004, amid the disputed Ukrainian presidential election. Candidate Viktor Yushchenko has just been poisoned. Malko Linge must prevent a second attempt and trace the poisoning.",
+        "fr": "Kiev, décembre 2004, en pleine contestation de l'élection présidentielle ukrainienne. Le candidat Viktor Iouchtchenko vient d'être empoisonné. Malko Linge doit empêcher un nouvel attentat et remonter la piste de l'empoisonnement."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2005"
+      },
+      "chrono": 158
+    },
+    {
+      "list_id": "b_uapiwl6i",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Mission : Cuba"
+      },
+      "synopsis": {
+        "en": "Cuba, as Fidel Castro's health declines. Malko Linge is asked to contact opponents of the regime who could lead a transition, while guarding against government informers.",
+        "fr": "Cuba, alors que la santé de Fidel Castro décline. Malko Linge doit entrer en contact avec des opposants au régime capables de conduire une transition, en se méfiant des informateurs du pouvoir."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2005"
+      },
+      "chrono": 159
+    },
+    {
+      "list_id": "b_wg5n1hqv",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Aurore noire"
+      },
+      "synopsis": {
+        "en": "The CIA sends Malko Linge to London to approach the partner of a Pakistani man tied to a secret nuclear program. The trail leads him to Pakistan, then to Mogadishu, in search of a ship carrying a dangerous cargo.",
+        "fr": "La CIA envoie Malko Linge à Londres approcher la compagne d'un Pakistanais lié à un programme nucléaire secret. L'enquête le conduit au Pakistan, puis à Mogadiscio, sur la piste d'un navire à la cargaison dangereuse."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2005"
+      },
+      "chrono": 160
+    },
+    {
+      "list_id": "b_0d2ozhke",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Programme 111"
+      },
+      "synopsis": {
+        "en": "Malko Linge is to receive an Iranian dissident in Austria, then travels to Iran to get out an engineer tied to the country's nuclear and missile effort, known as Program 111. He travels under cover as an Austrian carpet dealer.",
+        "fr": "Malko Linge doit recevoir en Autriche un opposant iranien, puis se rend en Iran pour exfiltrer un ingénieur lié au programme nucléaire et balistique du pays, le « Programme 111 ». Il se fait passer pour un marchand de tapis autrichien."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2006"
+      },
+      "chrono": 161
+    },
+    {
+      "list_id": "b_i52z5qrn",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Que la bête meure"
+      },
+      "synopsis": {
+        "en": "Venezuela. The CIA wants President Hugo Chavez removed and entrusts the matter to Malko Linge.",
+        "fr": "Venezuela. La CIA souhaite l'élimination du président Hugo Chavez et charge Malko Linge de l'affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2006"
+      },
+      "chrono": 162
+    },
+    {
+      "list_id": "b_h5vtw1k6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Trésor de Saddam : 1"
+      },
+      "synopsis": {
+        "en": "Before the 2003 US invasion, a billion dollars was withdrawn from Iraq's central bank, money Saddam Hussein reportedly set aside to fund a future resistance. Malko Linge is tasked with tracking it down.",
+        "fr": "Avant l'invasion américaine de 2003, un milliard de dollars a été retiré de la banque centrale d'Irak, somme que Saddam Hussein aurait mise de côté pour financer une future résistance. Malko Linge est chargé de la retrouver."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2006"
+      },
+      "chrono": 163
+    },
+    {
+      "list_id": "b_3217rrss",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Trésor de Saddam : 2"
+      },
+      "synopsis": {
+        "en": "Continuing the hunt for Saddam Hussein's missing billion dollars, meant to fund the Iraqi resistance. Malko Linge pursues the money through Lebanon and Syria.",
+        "fr": "Suite de la traque du milliard de dollars de Saddam Hussein destiné à financer la résistance irakienne. Malko Linge poursuit ses recherches au Liban et en Syrie."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2006"
+      },
+      "chrono": 164
+    },
+    {
+      "list_id": "b_izk916i8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Dossier K"
+      },
+      "synopsis": {
+        "en": "Serbia and Greece. Malko Linge must find where Radovan Karadzic, wanted for crimes against humanity, is hiding.",
+        "fr": "Serbie et Grèce. Malko Linge doit découvrir où se cache Radovan Karadzic, recherché pour crimes contre l'humanité."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2006"
+      },
+      "chrono": 165
+    },
+    {
+      "list_id": "b_bmeaqs5a",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rouge Liban"
+      },
+      "synopsis": {
+        "en": "Lebanon. Western services and Israel are planning an operation against Hezbollah leader Hassan Nasrallah. Malko Linge is brought in as a consultant for the plan.",
+        "fr": "Liban. Des services occidentaux et Israël préparent une opération contre le chef du Hezbollah, Hassan Nasrallah. Malko Linge est recruté comme consultant pour ce projet."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2007"
+      },
+      "chrono": 166
+    },
+    {
+      "list_id": "b_uf9s0ysc",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Polonium 210"
+      },
+      "synopsis": {
+        "en": "Moscow and London. Malko Linge investigates the murder of Anna Politkovskaya and the polonium-210 poisoning of a former Russian agent, while a special FSB unit keeps watch on him.",
+        "fr": "Moscou et Londres. Malko Linge enquête sur le meurtre d'Anna Politkovskaïa et sur l'empoisonnement au polonium 210 d'un ex-agent russe, sous la surveillance d'un groupe spécial du FSB."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2007"
+      },
+      "chrono": 167
+    },
+    {
+      "list_id": "b_pw1bqmlj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Défecteur de Pyongyang : 1"
+      },
+      "synopsis": {
+        "en": "The CIA convinces a North Korean official who runs a counterfeit-dollar operation funding the nuclear program that he is about to be purged, and he defects. Malko Linge steps in while Pyongyang hunts him.",
+        "fr": "La CIA persuade un dignitaire nord-coréen, qui dirige un trafic de faux dollars finançant le programme nucléaire, qu'il va être purgé, et il fait défection. Malko Linge intervient alors que Pyongyang le fait traquer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2007"
+      },
+      "chrono": 168
+    },
+    {
+      "list_id": "b_b9e7unn3",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Défecteur de Pyongyang : 2"
+      },
+      "synopsis": {
+        "en": "After a break in Bangkok, Malko Linge must retrieve North Korean defector Kim Song Hun with the CIA station chief. A Chinese triad agrees to smuggle him across China while Pyongyang's agents hunt him.",
+        "fr": "Après des vacances à Bangkok, Malko Linge doit récupérer le défecteur nord-coréen Kim Song Hun avec le chef de poste de la CIA. Une triade chinoise accepte de le convoyer à travers la Chine, tandis que Pyongyang le fait traquer."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2007"
+      },
+      "chrono": 169
+    },
+    {
+      "list_id": "b_bvkhs3wh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Otages des Taliban"
+      },
+      "synopsis": {
+        "en": "Afghanistan. Two people posing as Canadian aid workers, in fact CIA agents, are captured by the Taliban, who demand the handover of a drug baron held in the US and a large sum. The CIA calls on Malko Linge.",
+        "fr": "Afghanistan. Deux personnes présentées comme des humanitaires canadiens, en réalité des agents de la CIA, sont capturées par des Taliban. Ceux-ci exigent la remise d'un baron de la drogue détenu aux États-Unis et une forte somme. La CIA appelle Malko Linge."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2007"
+      },
+      "chrono": 170
+    },
+    {
+      "list_id": "b_8u6eduqj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "L'Agenda Kosovo"
+      },
+      "synopsis": {
+        "en": "Kosovo, 2007, as independence approaches. Albanian militants kill five monks near a monastery guarded by KFOR. Malko Linge must find out who ordered the attack.",
+        "fr": "Kosovo, 2007, alors que l'indépendance approche. Des militants albanais tuent cinq moines près d'un monastère protégé par la KFOR. Malko Linge doit découvrir qui a donné l'ordre."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2008"
+      },
+      "chrono": 171
+    },
+    {
+      "list_id": "b_pmm7oqbh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Retour à Shangri-La"
+      },
+      "synopsis": {
+        "en": "The United States, Thailand and Laos. Malko Linge is to assist and oversee General Teng Thao, who wants to free Laos from communism, with the CIA's tacit approval.",
+        "fr": "Aux États-Unis, en Thaïlande et au Laos. Malko Linge doit épauler et superviser le général Teng Thao, qui veut libérer le Laos du communisme, avec l'accord tacite de la CIA."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2008"
+      },
+      "chrono": 172
+    },
+    {
+      "list_id": "b_c78aw4n6",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Al-Qaïda attaque : 1"
+      },
+      "synopsis": {
+        "en": "2008, mainly in Kabul. Malko Linge is sent to Spin Boldak to meet a British agent inside Al-Qaida. He must follow a network of Afghan terrorists and prevent an attack in Europe.",
+        "fr": "2008, principalement à Kaboul. Malko Linge est envoyé à Spin Boldak rencontrer un agent britannique infiltré chez Al-Qaïda. Il doit remonter une filière de terroristes afghans et empêcher un attentat en Europe."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2008"
+      },
+      "chrono": 173
+    },
+    {
+      "list_id": "b_ggezg7bt",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Al-Qaïda attaque : 2"
+      },
+      "synopsis": {
+        "en": "Sequel to Al-Qaïda attaque : with Europe under threat, Malko Linge follows the terrorist network from Afghanistan into Pakistan to stop an attack being prepared.",
+        "fr": "Suite d'Al-Qaïda attaque : alors qu'une menace pèse sur l'Europe, Malko Linge poursuit la filière terroriste d'Afghanistan jusqu'au Pakistan, pour empêcher un attentat en préparation."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2008"
+      },
+      "chrono": 174
+    },
+    {
+      "list_id": "b_973pny5o",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Tuez le Dalaï-Lama"
+      },
+      "synopsis": {
+        "en": "Dharamsala, India. A German woman working as an informant for German intelligence is found murdered. The CIA and German services send Malko Linge to investigate a struggle between Tibetan exiles and Chinese intelligence over the Dalai Lama's succession.",
+        "fr": "Dharamsala, en Inde. Une Allemande informatrice du renseignement allemand est retrouvée assassinée. La CIA et les services allemands envoient Malko Linge enquêter sur un affrontement entre exilés tibétains et services chinois autour de la succession du Dalaï-Lama."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2008"
+      },
+      "chrono": 175
+    },
+    {
+      "list_id": "b_5r4aozw4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Printemps de Tbilissi"
+      },
+      "synopsis": {
+        "en": "Tbilisi, a month after the 2008 Russia-Georgia war. A CIA case officer who was tracking a courier carrying ten million dollars from Azerbaijan has been killed. Malko Linge is sent to investigate.",
+        "fr": "Tbilissi, un mois après la guerre russo-géorgienne de 2008. Un agent de la CIA qui suivait un convoyeur de dix millions de dollars venus d'Azerbaïdjan a été tué. Malko Linge est envoyé enquêter."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2009"
+      },
+      "chrono": 176
+    },
+    {
+      "list_id": "b_d6rfjq2u",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Pirates"
+      },
+      "synopsis": {
+        "en": "Somalia in the grip of warlords, with piracy a major source of income. A Shebab fighter spotted aboard a hijacked ship raises fears of an alliance between jihadists and pirates. The CIA sends Malko Linge to assess the threat.",
+        "fr": "Somalie en pleine anarchie, où la piraterie est une source de revenus majeure. Un combattant Shebab repéré sur un navire détourné fait craindre une alliance entre djihadistes et pirates. La CIA envoie Malko Linge évaluer la menace."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2009"
+      },
+      "chrono": 177
+    },
+    {
+      "list_id": "b_x7fz2ihm",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Bataille des S-300 : 1"
+      },
+      "synopsis": {
+        "en": "Iran, Austria and Russia. The Pasdaran, a state within the state, run Iran's nuclear and missile programs, and Russian S-300 air-defense missiles become a key stake. Malko Linge is drawn into the affair.",
+        "fr": "Iran, Autriche et Russie. Les Pasdarans, véritable État dans l'État, sont au cœur du programme nucléaire et balistique iranien, et la question des missiles S-300 russes devient un enjeu. Malko Linge se retrouve pris dans cette affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2009"
+      },
+      "chrono": 178
+    },
+    {
+      "list_id": "b_r3xk9961",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Bataille des S-300 : 2"
+      },
+      "synopsis": {
+        "en": "Sequel to La Bataille des S-300. The action continues in Russia, where Russian services follow the affair of the S-300 missiles destined for Iran and where Malko Linge is drawn in.",
+        "fr": "Suite de La Bataille des S-300. L'action se poursuit en Russie, où les services russes suivent l'affaire des missiles S-300 destinés à l'Iran, et où Malko Linge est entraîné."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2009"
+      },
+      "chrono": 179
+    },
+    {
+      "list_id": "b_cju4baw4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Piège de Bangkok"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2009"
+      },
+      "chrono": 180
+    },
+    {
+      "list_id": "b_97san01u",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Liste Hariri"
+      },
+      "synopsis": {
+        "en": "Lebanon, February 2005. After the bombing that killed Rafic Hariri, Malko Linge is sent to Beirut to identify who ordered the attack.",
+        "fr": "Liban, février 2005. Après l'attentat qui a tué Rafic Hariri, Malko Linge est envoyé à Beyrouth pour identifier le commanditaire de l'attaque."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2010"
+      },
+      "chrono": 181
+    },
+    {
+      "list_id": "b_g1h2o9xi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Filière suisse"
+      },
+      "synopsis": {
+        "en": "Spain and Switzerland. The story centers on the black market for an Iranian bomb, which Malko Linge is tasked with following.",
+        "fr": "Espagne et Suisse. Le roman se déroule autour du marché noir de la bombe iranienne, que Malko Linge est chargé de suivre."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2010"
+      },
+      "chrono": 182
+    },
+    {
+      "list_id": "b_kol8fot8",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Renegade : 1"
+      },
+      "synopsis": {
+        "en": "On 15 March 2010, four Islamists hijack a small plane heading for the White House. Malko Linge investigates who was behind it, while Iran and Israel each suspect a different party.",
+        "fr": "Le 15 mars 2010, quatre islamistes s'emparent d'un petit avion en direction de la Maison Blanche. Malko Linge enquête sur les commanditaires, alors que l'Iran et Israël soupçonnent chacun une piste différente."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2010"
+      },
+      "chrono": 183
+    },
+    {
+      "list_id": "b_k6sda6og",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Renegade : 2"
+      },
+      "synopsis": {
+        "en": "Sequel to Renegade: the investigation into the plane hijacking continues, and Malko Linge must counter Israeli intelligence operations tied to a plot against Barack Obama.",
+        "fr": "Suite de Renegade : l'enquête sur le détournement d'avion se poursuit et Malko Linge doit déjouer des opérations des services israéliens liées à un complot visant Barack Obama."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2010"
+      },
+      "chrono": 184
+    },
+    {
+      "list_id": "b_ents8eyd",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Féroce Guinée"
+      },
+      "synopsis": {
+        "en": "Guinea-Bissau. A CIA officer who was watching Admiral Bubo Na Tchuto has disappeared. Malko Linge investigates and uncovers links to Colombian drug traffickers and AQIM.",
+        "fr": "Guinée-Bissau. Un agent de la CIA qui surveillait l'amiral Bubo Na Tchuto a disparu. Malko Linge enquête et découvre des liens avec des narcotrafiquants colombiens et AQMI."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2010"
+      },
+      "chrono": 185
+    },
+    {
+      "list_id": "b_spjcdmzi",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Maître des hirondelles"
+      },
+      "synopsis": {
+        "en": "Invited to the Red Cross ball in Monte Carlo, Malko Linge meets Zhanna Khrenkov, who offers to reveal a clandestine espionage network. The affair takes him to London, Vienna and Geneva.",
+        "fr": "Invité au bal de la Croix-Rouge de Monte-Carlo, Malko Linge y rencontre Zhanna Khrenkov, qui lui propose de révéler l'existence d'un réseau d'espionnage clandestin. L'affaire le mène à Londres, Vienne et Genève."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2011"
+      },
+      "chrono": 186
+    },
+    {
+      "list_id": "b_h57x8ewt",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Bienvenue à Nouakchott"
+      },
+      "synopsis": {
+        "en": "A CIA-chartered plane crashes in jihadist-held territory. Six American passengers are taken hostage, and their captor demands the release of three prisoners in Nouakchott. Langley turns to Malko Linge.",
+        "fr": "Un avion affrété par la CIA s'écrase en territoire tenu par des djihadistes. Six passagers américains sont pris en otages et leur ravisseur exige la libération de trois prisonniers à Nouakchott. Langley se tourne vers Malko Linge."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2011"
+      },
+      "chrono": 187
+    },
+    {
+      "list_id": "b_hx0ynr0l",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rouge Dragon : 1"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2011"
+      },
+      "chrono": 188
+    },
+    {
+      "list_id": "b_5fo14rcg",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Rouge Dragon : 2"
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2011"
+      },
+      "chrono": 189
+    },
+    {
+      "list_id": "b_8utb2zx4",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Ciudad Juárez"
+      },
+      "synopsis": {
+        "en": "Ciudad Juarez, a Mexican hub of the cocaine trade. A cartel smuggles Hezbollah terrorists into the United States through a deal with the FARC. Malko Linge is sent to uncover the pipeline.",
+        "fr": "Ciudad Juarez, plaque tournante mexicaine du trafic de cocaïne. Un cartel fait passer des terroristes du Hezbollah aux États-Unis grâce à un accord avec les FARC. Malko Linge est chargé de percer cette filière."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2011"
+      },
+      "chrono": 190
+    },
+    {
+      "list_id": "b_fbtgxymm",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Fous de Benghazi"
+      },
+      "synopsis": {
+        "en": "Post-Qaddafi Libya. The CIA would like to restore a constitutional monarchy around King Idris's grandson to counter the Islamists. Malko Linge is sent to approach the claimant, Ibrahim Al Senoussi.",
+        "fr": "Libye après Kadhafi. La CIA voudrait restaurer une monarchie constitutionnelle autour du petit-fils du roi Idriss pour contrer les islamistes. Malko Linge est chargé d'approcher le prétendant au trône, Ibrahim Al Senoussi."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2012"
+      },
+      "chrono": 191
+    },
+    {
+      "list_id": "b_x2ylyr5l",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Igla S"
+      },
+      "synopsis": {
+        "en": "An FBI agent, Bruce Hathaway, asks an FSB contact for an Igla S missile for a counterintelligence operation, setting off an international crisis. The CIA sends Malko Linge to Moscow to untangle the affair.",
+        "fr": "Un agent du FBI, Bruce Hathaway, demande à un contact du FSB un missile Igla S pour une opération de contre-espionnage, ce qui déclenche une crise internationale. La CIA envoie Malko Linge à Moscou démêler l'affaire."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2012"
+      },
+      "chrono": 192
+    },
+    {
+      "list_id": "b_zpetyvfw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Chemin de Damas : 1"
+      },
+      "synopsis": {
+        "en": "Spring 2012, Beirut. With the tacit backing of American and Israeli services, Malko Linge must organize a coup against the Assad clan in Syria by winning over a Syrian general.",
+        "fr": "Printemps 2012, Beyrouth. Avec l'appui implicite des services américains et israéliens, Malko Linge doit monter un coup d'État contre le clan Assad en Syrie en ralliant un général syrien."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2012"
+      },
+      "chrono": 193
+    },
+    {
+      "list_id": "b_rg6w1e2m",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Chemin de Damas : 2"
+      },
+      "synopsis": {
+        "en": "Sequel to Le Chemin de Damas. Malko Linge relaunches the operation against the Assad regime with a second plan involving another Syrian general, with the CIA and Israeli services watching closely.",
+        "fr": "Suite du Chemin de Damas. Malko Linge relance l'opération contre le régime Assad avec un second plan, impliquant un autre général syrien, alors que la CIA et les services israéliens en suivent le déroulement."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2012"
+      },
+      "chrono": 194
+    },
+    {
+      "list_id": "b_ck6ysa3b",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Panique à Bamako"
+      },
+      "synopsis": {
+        "en": "Mali, 2012. Islamist groups holding the north of the country are fifteen hours by track from Bamako, and the Malian army has melted away. The CIA sends Malko Linge to find out what they intend.",
+        "fr": "Mali, 2012. Les groupes islamistes qui tiennent le nord du pays sont à quinze heures de piste de Bamako et l'armée malienne s'est évaporée. La CIA envoie Malko Linge percer leurs intentions."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2012"
+      },
+      "chrono": 195
+    },
+    {
+      "list_id": "b_xvlfblrw",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Le Beau Danube rouge"
+      },
+      "synopsis": {
+        "en": "Vienna, 2013. A CIA officer dies in murky circumstances at the home of an Iranian gallery owner. The CIA's Vienna chief asks Malko Linge to investigate, then to abduct an Iranian nuclear engineer who is being treated in the city.",
+        "fr": "Vienne, 2013. Un agent de la CIA meurt dans des circonstances troubles chez une galeriste iranienne. Le chef de la CIA à Vienne demande à Malko Linge d'enquêter, puis d'enlever un ingénieur iranien du programme nucléaire soigné dans la ville."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2013"
+      },
+      "chrono": 196
+    },
+    {
+      "list_id": "b_91tc4jjz",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Les Fantômes de Lockerbie"
+      },
+      "synopsis": {
+        "en": "The Lockerbie bombing: Libyans were blamed, but the Americans suspect Iran. The CIA sends Malko Linge to contact Choukri El Jallah, who fled Libya after Qaddafi's fall, to obtain proof.",
+        "fr": "Attentat de Lockerbie : les Libyens ont été accusés, mais les Américains soupçonnent l'Iran. La CIA envoie Malko Linge contacter Choukri El Jallah, qui a fui la Libye après la chute de Kadhafi, pour obtenir des preuves."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2013"
+      },
+      "chrono": 197
+    },
+    {
+      "list_id": "b_cxe4uwuj",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Sauve-qui-peut à Kaboul : 1"
+      },
+      "synopsis": {
+        "en": "On President Obama's orders, the CIA secretly reopens contact with moderate Taliban, who demand Hamid Karzai's removal. Malko Linge is sent to Kabul on this explosive matter.",
+        "fr": "Sur ordre du président Obama, la CIA renoue en secret avec les Taliban modérés, qui exigent le départ d'Hamid Karzai. Malko Linge est envoyé à Kaboul sur cette affaire explosive."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2013"
+      },
+      "chrono": 198
+    },
+    {
+      "list_id": "b_k627gy9k",
+      "original_language": "fr",
+      "titles": {
+        "fr": "Sauve-qui-peut à Kaboul : 2"
+      },
+      "synopsis": {
+        "en": "Sequel to Sauve-qui-peut à Kaboul. Hamid Karzai's intelligence services are on edge after an attempt on the president. Malko Linge operates in Kabul under heavy pressure.",
+        "fr": "Suite de Sauve-qui-peut à Kaboul. Les services secrets de Hamid Karzai sont sur les dents après une tentative d'attentat contre le président. Malko Linge évolue à Kaboul sous haute pression."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2013"
+      },
+      "chrono": 199
+    },
+    {
+      "list_id": "b_a5ckb3qh",
+      "original_language": "fr",
+      "titles": {
+        "fr": "La Vengeance du Kremlin"
+      },
+      "synopsis": {
+        "en": "London, March 2013. Oligarch Boris Berezovsky is found dead at home in circumstances resembling a murder. The CIA's London station chief asks Malko Linge to carry out a counter-investigation.",
+        "fr": "Londres, mars 2013. L'oligarque Boris Berezovski est retrouvé mort chez lui, dans des conditions ressemblant à un meurtre. Le chef de la CIA à Londres demande à Malko Linge de mener une contre-enquête."
+      },
+      "authors": [
+        "Gérard de Villiers"
+      ],
+      "releases": {
+        "fr": "2013"
+      },
+      "chrono": 200
+    }
+  ]
+}
