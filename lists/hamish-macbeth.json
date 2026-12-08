@@ -1,0 +1,648 @@
+{
+  "name": "Hamish Macbeth",
+  "list_id": "s_cirqvmrf",
+  "books": [
+    {
+      "list_id": "b_ffpc3p5r",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Gossip",
+        "fr": "Qui prend la mouche"
+      },
+      "synopsis": {
+        "en": "A fishing school brings a group of guests to Lochdubh, where constable Hamish Macbeth keeps the peace. Among them is Lady Jane Winters, a gossip columnist who offends everyone, until her body is found in the river.",
+        "fr": "Le policier Hamish Macbeth veille sur Lochdubh quand un stage de pêche y réunit des élèves venus de loin. Lady Jane Winters, chroniqueuse mondaine mauvaise langue, y froisse tout le monde avant d'être retrouvée morte dans la rivière."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1985",
+        "fr": "2019"
+      },
+      "chrono": 1
+    },
+    {
+      "list_id": "b_vl19sqlw",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Cad",
+        "fr": "Qui va à la chasse"
+      },
+      "synopsis": {
+        "en": "Priscilla Halburton-Smythe returns to Lochdubh with her London playwright fiancé, and everyone is pleased except Hamish. After the engagement party someone is found dead from a shotgun blast, and the police call it an accident.",
+        "fr": "Priscilla Halburton-Smythe revient à Lochdubh avec son fiancé londonien, un auteur dramatique, et toute la région se réjouit, sauf Hamish. Lors de la fête de fiançailles, un invité est retrouvé abattu d'un coup de fusil, et la police conclut à l'accident."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1987",
+        "fr": "2019"
+      },
+      "chrono": 2
+    },
+    {
+      "list_id": "b_8seamu0k",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of an Outsider",
+        "fr": "Qui s'y frotte s'y pique"
+      },
+      "synopsis": {
+        "en": "Hamish is sent to cover for Sergeant MacGregor for three months in Cnothan, a bleak crofting town that distrusts outsiders and is far from Lochdubh. There an Englishman the whole town dislikes, William Mainwaring, is murdered in a gruesome way.",
+        "fr": "Hamish doit remplacer pendant trois mois le sergent MacGregor à Cnothan, un bourg de crofters hostile aux étrangers, loin de Lochdubh. Un Anglais que toute la ville déteste, William Mainwaring, y est assassiné de façon sinistre."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1988",
+        "fr": "2019"
+      },
+      "chrono": 3
+    },
+    {
+      "list_id": "b_4apwuxg9",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Perfect Wife",
+        "fr": "Qui a une taille de guêpe"
+      },
+      "synopsis": {
+        "en": "English couple Paul and Trixie Thomas move into a run-down villa in Lochdubh to take in paying guests. Trixie, a tireless crusader and model wife, irritates the village men and unsettles local marriages before she is found poisoned.",
+        "fr": "Paul et Trixie Thomas, un couple d'Anglais, s'installent dans une villa délabrée de Lochdubh pour y accueillir des pensionnaires. Trixie, épouse parfaite et militante infatigable, agace les hommes du village et bouscule les ménages avant d'être retrouvée morte, empoisonnée."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1989",
+        "fr": "2019"
+      },
+      "chrono": 4
+    },
+    {
+      "list_id": "b_xe3ktcu8",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Hussy",
+        "fr": "Qui franchit la ligne jaune"
+      },
+      "synopsis": {
+        "en": "Maggie Baird wants to marry again and invites four former lovers to her Lochdubh home, promising to wed one of them. When she dies after her car catches fire, the Strathbane detectives see an accident, but Hamish is not convinced.",
+        "fr": "Maggie Baird veut se remarier et invite quatre anciens amants chez elle, à Lochdubh, en annonçant qu'elle en épousera un. Peu après, elle meurt dans l'incendie de sa voiture, et Hamish ne croit pas à l'accident que concluent les enquêteurs de Strathbane."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1990",
+        "fr": "2020"
+      },
+      "chrono": 5
+    },
+    {
+      "list_id": "b_40ur7wj4",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Snob",
+        "fr": "Qui sème le vent"
+      },
+      "synopsis": {
+        "en": "Jane Wetherby invites Hamish to her health farm on the island of Eileencraig, worried by two nasty accidents. Among the guests is Morag Todd, a snob who criticizes everyone, and she is found at the foot of a cliff.",
+        "fr": "Invité par Jane Wetherby dans son centre de remise en forme sur l'île d'Eileencraig, Hamish l'y trouve inquiète après deux accidents suspects. Parmi les hôtes se trouve Morag Todd, une snob qui critique tout le monde, retrouvée au pied d'une falaise."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1992"
+      },
+      "chrono": 6,
+      "notes": "Année VF non indiquée par Wikipédia"
+    },
+    {
+      "list_id": "b_06ha8lz4",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Prankster",
+        "fr": "Rira bien qui rira le dernier"
+      },
+      "synopsis": {
+        "en": "In the dead of winter, wealthy practical joker Arthur Trent summons his relatives to remote Arrat House for a supposed deathbed farewell. Hamish is called out, assuming it is another prank, but Trent is really dead.",
+        "fr": "Au cœur de l'hiver, le richissime Arthur Trent, farceur invétéré, convoque sa famille à Arrat House pour de prétendus adieux. Appelé sur place, Hamish croit d'abord à une nouvelle blague, mais le maître des lieux est bel et bien mort."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1992",
+        "fr": "2020"
+      },
+      "chrono": 7
+    },
+    {
+      "list_id": "b_buqa7de1",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Glutton",
+        "fr": "Les Flèches de Cupidon"
+      },
+      "synopsis": {
+        "en": "A small group from a singles club books a week at Priscilla's Tommel Castle Hotel. Peta Gore, an overbearing, wealthy widow and glutton, unsettles guests and staff before her body turns up in a quarry.",
+        "fr": "Au Tommel Castle Hotel, que dirige Priscilla, un petit groupe d'un club de rencontres séjourne pour une semaine. Peta Gore, une riche veuve corpulente et envahissante, y fait régner le malaise avant d'être retrouvée morte dans une carrière."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "2020"
+      },
+      "chrono": 8
+    },
+    {
+      "list_id": "b_1k021aby",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Travelling Man",
+        "fr": "Petits Crimes entre voisins"
+      },
+      "synopsis": {
+        "en": "Hamish is promoted to sergeant against his wishes and gets a new constable, Willie Lamont. A drifter named Sean parks his rusty van with his girlfriend in the middle of Lochdubh, charms several local women, then is found beaten to death.",
+        "fr": "Promu sergent malgré lui, Hamish se voit adjoindre le jeune constable Willie Lamont. Un vagabond nommé Sean gare sa camionnette rouillée avec sa compagne au milieu de Lochdubh, séduit plusieurs femmes, puis est retrouvé battu à mort."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "2021"
+      },
+      "chrono": 9
+    },
+    {
+      "list_id": "b_q71z6bzl",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Charming Man",
+        "fr": "Bourreau des cœurs"
+      },
+      "synopsis": {
+        "en": "A charming young newcomer arrives in Lochdubh and the village women start putting on make-up and joining exercise classes. When housewife Betty Baxter is found dead at the foot of a cliff, Hamish doubts it was an accident.",
+        "fr": "Un jeune étranger charmeur arrive à Lochdubh et les femmes du village se mettent à se maquiller et à fréquenter les cours de gym. Quand une épouse, Betty Baxter, est retrouvée morte au pied d'une falaise, Hamish ne croit pas à l'accident."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "2021"
+      },
+      "chrono": 10
+    },
+    {
+      "list_id": "b_89dz7c71",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Nag",
+        "fr": "La Paix des ménages"
+      },
+      "synopsis": {
+        "en": "Having lost both his promotion and his engagement, Hamish takes his dog Towser on holiday to an inn in the village of Skag. Among the guests is Bob Harris, who ill-treats his wife and who ends up dead in the river.",
+        "fr": "Privé de promotion et de fiançailles, Hamish part en vacances avec son chien Towser dans une auberge du village de Skag. Parmi les pensionnaires, Bob Harris, un homme brutal envers sa femme, est retrouvé mort dans la rivière."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "2021"
+      },
+      "chrono": 11,
+      "notes": "Première traduction : Romance fatale (Palma, 1998)"
+    },
+    {
+      "list_id": "b_0wlpyfed",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Macho Man",
+        "fr": "Bras de fer"
+      },
+      "synopsis": {
+        "en": "Randy Duggan turns up in Lochdubh claiming to be an American pro wrestler, and his brawling soon makes him unpopular. When he is found murdered, Hamish becomes a suspect himself and must find the real killer to clear his name.",
+        "fr": "Randy Duggan débarque à Lochdubh en se disant catcheur professionnel américain, et ses bagarres le rendent vite insupportable au village. Quand on le retrouve assassiné, Hamish, soupçonné à son tour, doit découvrir le coupable pour se disculper."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "2021"
+      },
+      "chrono": 12
+    },
+    {
+      "list_id": "b_524f848u",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Dentist",
+        "fr": "Dent pour dent"
+      },
+      "synopsis": {
+        "en": "A savage toothache sends Hamish to dentist Frederick Gilchrist's surgery in Braikie. The receptionist is gone and the dentist is found dead in his own chair, leaving a long list of patients and angry husbands with a motive.",
+        "fr": "Une rage de dents terrible conduit Hamish chez le dentiste Frederick Gilchrist, à Braikie. Le cabinet est désert, la réceptionniste absente, et le praticien gît mort dans son fauteuil, ce qui laisse beaucoup de patients et de maris soupçonnables."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "2022"
+      },
+      "chrono": 13
+    },
+    {
+      "list_id": "b_colb77pq",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Scriptwriter",
+        "fr": "Sous le feu des projecteurs"
+      },
+      "synopsis": {
+        "en": "A television crew is filming adaptations of elderly author Patricia Martyn-Broyd's novels in Drim, after she signed away all her rights. When the scriptwriter and the leading actress die in quick succession, the suspected author turns to Hamish.",
+        "fr": "Une équipe de télévision tourne à Drim l'adaptation des romans de la vieille Patricia Martyn-Broyd, qui a cédé tous ses droits. Le scénariste et l'actrice principale sont tués coup sur coup, et la romancière, soupçonnée, se tourne vers Hamish."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2022"
+      },
+      "chrono": 14
+    },
+    {
+      "list_id": "b_la7vovv3",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of an Addict",
+        "fr": "Eaux troubles"
+      },
+      "synopsis": {
+        "en": "Recovering drug addict Tommy Jarret rents a chalet near Lochdubh to write his autobiography. He seems to be doing well, then dies of an apparent overdose, and Hamish, who had found him cheerful, doubts it was accidental.",
+        "fr": "Tommy Jarret, ancien toxicomane, loue un chalet près de Lochdubh pour écrire son autobiographie. Il semble aller mieux, mais il meurt d'une apparente overdose, et Hamish, qui l'avait trouvé heureux, doute qu'il s'agisse d'un accident."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2022"
+      },
+      "chrono": 15
+    },
+    {
+      "list_id": "b_yl1wzqbq",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Dustman",
+        "fr": "Ménage de printemps"
+      },
+      "synopsis": {
+        "en": "In Lochdubh, dustman Fergus Macleod, recently promoted to environment officer at double his pay, is found dead in a recycling bin with a head wound. Hamish discovers that he had been blackmailing several villagers.",
+        "fr": "À Lochdubh, l'éboueur Fergus Macleod, promu responsable de l'environnement avec un salaire doublé, est retrouvé mort, la tête fracassée, dans un conteneur de recyclage. Hamish découvre qu'il faisait chanter plusieurs habitants."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2022"
+      },
+      "chrono": 16
+    },
+    {
+      "list_id": "b_7r0boir0",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Celebrity",
+        "fr": "La Rançon de la gloire"
+      },
+      "synopsis": {
+        "en": "Hamish turns down promotion while the local TV station hires Crystal French, a combative reporter who humiliates villagers on air and digs up old scandals. She is found dead in her car, which looks like suicide.",
+        "fr": "Hamish refuse une promotion pendant que la télé locale engage Crystal French, journaliste agressive qui humilie les villageois à l'antenne en exhumant leurs vieux scandales. Elle est retrouvée morte dans sa voiture, ce qui ressemble à un suicide."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2023"
+      },
+      "chrono": 17
+    },
+    {
+      "list_id": "b_jfmu8zhf",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Village",
+        "fr": "Une retraite en or"
+      },
+      "synopsis": {
+        "en": "In Stoyre, a fishing village near Lochdubh, the home of Major Jennings, regarded as godless, is bombed. At the same time the villagers suddenly become intensely religious and the church fills, which intrigues Hamish.",
+        "fr": "À Stoyre, village de pêcheurs proche de Lochdubh, la maison du major Jennings, réputé impie, est détruite par une bombe. Au même moment, les habitants se jettent dans la religion et l'église se remplit, ce qui intrigue Hamish."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2023"
+      },
+      "chrono": 18
+    },
+    {
+      "list_id": "b_gpc9mr0w",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Poison Pen",
+        "fr": "Lettres fatales"
+      },
+      "synopsis": {
+        "en": "A wave of anonymous poison pen letters hits Lochdubh and Braikie, and at first the villagers do not take them seriously. Then postmistress Amy Beattie is found hanged with a letter beside her, and Hamish suspects murder.",
+        "fr": "Une vague de lettres anonymes injurieuses déferle sur Lochdubh et Braikie, que les habitants prennent d'abord à la légère. Puis la postière Amy Beattie est retrouvée pendue, une lettre à ses pieds, et Hamish soupçonne un meurtre."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2023"
+      },
+      "chrono": 19
+    },
+    {
+      "list_id": "b_lqxm8gs6",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Bore",
+        "fr": "Écrire ou mourir"
+      },
+      "synopsis": {
+        "en": "Visiting writer John Heppel proposes a writers' circle in Lochdubh, and the locals jump at it. He is a pompous bore who belittles his pupils' efforts, and he is later found dead in his cottage with plenty of people to suspect.",
+        "fr": "Le romancier John Heppel, de passage à Lochdubh, lance un atelier d'écriture qui enthousiasme les habitants. Prétentieux, il se moque des textes de ses élèves, puis on le retrouve mort chez lui, et les suspects ne manquent pas."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2023"
+      },
+      "chrono": 20
+    },
+    {
+      "list_id": "b_0s939z03",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Dreamer",
+        "fr": "Les Règles de l'art"
+      },
+      "synopsis": {
+        "en": "Artist Effie Garrard spends a harsh winter alone in a remote Highland cottage, and Hamish finds her alive in the spring. She is later found dead in the hills, poisoned, which looks like suicide but not to him.",
+        "fr": "Effie Garrard, une artiste, a passé l'hiver seule dans un cottage isolé des Highlands, et Hamish la retrouve vivante au printemps. Elle est ensuite découverte morte dans les collines, empoisonnée, ce qui ressemble à un suicide mais pas pour lui."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2024"
+      },
+      "chrono": 21
+    },
+    {
+      "list_id": "b_k5k9osn3",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Maid",
+        "fr": "Coup de balai"
+      },
+      "synopsis": {
+        "en": "Hamish wins the services of Mavis Gillespie, a malicious gossip of a cleaner, in the church raffle. Soon afterwards she is found dead, and many villagers had reason to be glad to be rid of her.",
+        "fr": "Hamish gagne à la tombola de l'église les services de Mavis Gillespie, femme de ménage médisante qui pratique à l'occasion le chantage. Peu après, elle est retrouvée morte, et beaucoup de villageois n'ont pas caché qu'ils auraient voulu la voir disparaître."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2024"
+      },
+      "chrono": 22
+    },
+    {
+      "list_id": "b_ofxd5ppf",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Gentle Lady",
+        "fr": "Mariage blanc et Idées noires"
+      },
+      "synopsis": {
+        "en": "All of Lochdubh adores Mrs. Gentle, but Hamish suspects she is a fraud, and she is trying to close his police station. When she dies in suspicious circumstances the village is shocked and Inspector Blair eyes her family.",
+        "fr": "Tout Lochdubh adore Mrs. Gentle, mais Hamish la soupçonne d'être une imposture et de vouloir fermer son poste de police. Quand elle meurt dans des circonstances troubles, le village est consterné et l'inspecteur Blair soupçonne sa famille."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2024"
+      },
+      "chrono": 23
+    },
+    {
+      "list_id": "b_v8r6e6p3",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Witch",
+        "fr": "Charme fatal"
+      },
+      "synopsis": {
+        "en": "Back from holiday, Hamish senses trouble in Lochdubh. Newcomer Catriona Beldame, thought a witch because she sells herbal potions, is found stabbed to death, and her house burns down while he waits outside.",
+        "fr": "Au retour de vacances, Hamish sent que quelque chose cloche à Lochdubh. Catriona Beldame, une nouvelle venue qu'on prend pour une sorcière parce qu'elle vend des potions à base de plantes, est retrouvée poignardée, et sa maison part en flammes."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2024"
+      },
+      "chrono": 24
+    },
+    {
+      "list_id": "b_isnr3g7z",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Valentine",
+        "fr": "Une Saint-Valentin explosive"
+      },
+      "synopsis": {
+        "en": "Now a sergeant, Hamish works with his new constable Josie McSween. On Valentine's Day, Annie Fleming, a local beauty queen, is killed when a package addressed to her explodes.",
+        "fr": "Hamish, devenu sergent, travaille avec sa nouvelle collègue Josie McSween. Le jour de la Saint-Valentin, Annie Fleming, reine de beauté locale, est tuée par l'explosion d'un colis piégé qui lui était adressé."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2025"
+      },
+      "chrono": 25
+    },
+    {
+      "list_id": "b_7ig3pm18",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Chimney Sweep",
+        "fr": "Pas de fumée sans feu"
+      },
+      "synopsis": {
+        "en": "The Davenports, who have moved into an old Georgian mansion near Drim, hire chimney sweep Pete Ray. Blood drips into the fireplace and Hamish finds a body wedged in the chimney, while the village is sure the sweep is guilty.",
+        "fr": "Les Davenport, installés dans un vieux manoir georgien près de Drim, font ramoner leur cheminée par Pete Ray. Du sang coule dans l'âtre et Hamish découvre un cadavre coincé dans le conduit, alors que tout le village accuse le ramoneur."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2025"
+      },
+      "chrono": 26
+    },
+    {
+      "list_id": "b_9jdjc54n",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Kingfisher",
+        "fr": "Meurtres en cascade"
+      },
+      "synopsis": {
+        "en": "In Braikie, newcomer Mary Leinster turns a wood into a tourist attraction, the Fairy Glen. Soon a boy nearly drowns in its pool, a kingfisher is found hanged, and the wealthy neighbour Mrs. Colchester falls to her death.",
+        "fr": "À Braikie, Mary Leinster transforme un bois en attraction touristique, la Fairy Glen. Peu après, un enfant manque de se noyer dans le bassin, un martin-pêcheur est retrouvé pendu, puis la voisine Mrs. Colchester fait une chute mortelle."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2025"
+      },
+      "chrono": 27
+    },
+    {
+      "list_id": "b_3j6gvwlg",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of Yesterday",
+        "fr": "Coup de crayon"
+      },
+      "synopsis": {
+        "en": "Morag Merrilea tells Hamish she drank too much the night before and cannot remember a thing, and he brushes it off. Soon afterwards she is found dead, and Hamish wishes he had listened.",
+        "fr": "Morag Merrilea confie à Hamish qu'elle a trop bu la veille et ne se souvient de rien, ce qu'il prend à la légère. Peu après, elle est retrouvée morte, et Hamish regrette de ne pas l'avoir écoutée."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2025"
+      },
+      "chrono": 28
+    },
+    {
+      "list_id": "b_wahm9730",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Policeman",
+        "fr": "Panique en cuisine"
+      },
+      "synopsis": {
+        "en": "Highland police stations face closure, and Detective Chief Inspector Blair sees a chance to get rid of Hamish. He sends young Cyril Sessions to Lochdubh to spy on him, but Cyril is soon found dead.",
+        "fr": "Les postes de police des Highlands sont menacés de fermeture, et l'inspecteur Blair y voit l'occasion de se débarrasser de Hamish. Il envoie à Lochdubh le jeune Cyril Sessions pour l'épier, mais celui-ci est bientôt retrouvé mort."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2026"
+      },
+      "chrono": 29
+    },
+    {
+      "list_id": "b_lza3yrle",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Liar",
+        "fr": "Secrets et mensonges"
+      },
+      "synopsis": {
+        "en": "Liz, who lives in the village of Cromish, phones the police claiming she has been attacked. Hamish rushes over, only to hear from her doctor that she is a chronic liar. Her second call is genuine, and she is found dead in her vegetable patch.",
+        "fr": "Liz, une habitante du village de Cromish, appelle la police en affirmant avoir été agressée. Hamish accourt, mais son médecin lui apprend qu'elle est une menteuse chronique. Quand elle rappelle, c'est vrai, et on la retrouve morte dans son potager."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2026"
+      },
+      "chrono": 30,
+      "notes": "VO 2015 selon Wikipédia en français (2013 selon la page anglaise)"
+    },
+    {
+      "list_id": "b_0l81tkbc",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Nurse",
+        "fr": "Cœur d'artichaut"
+      },
+      "synopsis": {
+        "en": "Hamish falls for Gloria Dainty, the striking private nurse of a rich, irascible wheelchair-bound old man, and asks her to dinner. She stands him up, and her body is found at the bottom of a cliff.",
+        "fr": "Hamish s'éprend de Gloria Dainty, belle infirmière privée d'un riche vieillard acariâtre en fauteuil roulant, et l'invite à dîner. Elle ne vient pas à ce rendez-vous, et on retrouve son corps au pied d'une falaise."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2026"
+      },
+      "chrono": 31
+    },
+    {
+      "list_id": "b_xtt4e3sh",
+      "original_language": "en",
+      "titles": {
+        "en": "Death of a Ghost",
+        "fr": "Château hanté"
+      },
+      "synopsis": {
+        "en": "Strange noises and lights are reported at a ruined castle near Drim, whose new owner believes it is haunted. Hamish suspects teenagers, spends a night there with his constable and finds a body.",
+        "fr": "Près de Drim, des bruits et des lumières étranges effraient les habitants d'un château en ruine, dont le nouveau propriétaire croit à un fantôme. Hamish soupçonne des adolescents, passe la nuit sur place avec son constable et y découvre un cadavre."
+      },
+      "authors": [
+        "M. C. Beaton"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2026"
+      },
+      "chrono": 32
+    }
+  ]
+}
