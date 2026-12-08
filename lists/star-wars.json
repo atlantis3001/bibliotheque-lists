@@ -1,0 +1,4448 @@
+{
+  "name": "Star Wars",
+  "list_id": "s_g3l5nn9t",
+  "books": [
+    {
+      "list_id": "b_di2hstlt",
+      "original_language": "en",
+      "titles": {
+        "en": "Dawn of the Jedi: Into the Void",
+        "fr": "L'Aube des Jedi"
+      },
+      "synopsis": {
+        "en": "On Tython, over 25,000 years before the films, Je'daii Ranger Lanoree Brock is sent to stop a fanatical group whose project could doom an entire star system. Its leader turns out to be the brother she long believed dead.",
+        "fr": "Sur Tython, il y a plus de 25 000 ans, la Rôdeuse Je'daii Lanoree Brock est chargée d'arrêter un groupe fanatique dont le projet menace tout le système stellaire. Son chef n'est autre que le frère qu'elle croyait mort depuis longtemps."
+      },
+      "authors": [
+        "Tim Lebbon"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2015"
+      },
+      "chrono": 1,
+      "notes": "Légendes · 25793 av. BY"
+    },
+    {
+      "list_id": "b_g0smygwp",
+      "original_language": "en",
+      "titles": {
+        "en": "Revan",
+        "fr": "Revan"
+      },
+      "synopsis": {
+        "en": "A few years after the Jedi Civil War, Revan, tormented by nightmares and visions, leaves Republic space to find their source. Back home, Bastila and Meetra Surik grow worried about his absence.",
+        "fr": "Quelques années après la guerre civile des Jedi, Revan, hanté par des cauchemars et des visions, quitte l'espace de la République pour en découvrir l'origine. Bastila et Meetra Surik s'inquiètent de son absence."
+      },
+      "authors": [
+        "Drew Karpyshyn"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2012"
+      },
+      "chrono": 2,
+      "notes": "Légendes · 3956 à 3951 av. BY · The Old Republic, tome 3"
+    },
+    {
+      "list_id": "b_5mc41ok0",
+      "original_language": "en",
+      "titles": {
+        "en": "Deceived",
+        "fr": "Complots"
+      },
+      "synopsis": {
+        "en": "After the assault on the Jedi Temple on Coruscant, Jedi Aryn Leneer sets out to learn what happened to her master, who fell to the Sith Lord Darth Malgus. She is ready to break every rule to find the truth.",
+        "fr": "Après l'attaque du Temple Jedi sur Coruscant, la Jedi Aryn Leneer part enquêter sur la mort de son maître, tué par le Seigneur Sith Darth Malgus. Elle est prête à enfreindre toutes les règles pour connaître la vérité."
+      },
+      "authors": [
+        "Paul S. Kemp"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2011"
+      },
+      "chrono": 3,
+      "notes": "Légendes · 3653 av. BY · The Old Republic, tome 2"
+    },
+    {
+      "list_id": "b_1rmj56mg",
+      "original_language": "en",
+      "titles": {
+        "en": "Red Harvest",
+        "fr": "Moisson rouge"
+      },
+      "synopsis": {
+        "en": "Hestizo Trace, a Jedi gifted with plants, lives quietly in the Agricultural Corps until an emissary of the Sith Lord Darth Scabrous comes for her. A black orchid she nurtured is wanted by the Sith, in a horror novel set in the Old Republic.",
+        "fr": "Hestizo Trace, une Jedi douée pour les plantes, mène une vie tranquille dans le Corps agricole. Un émissaire du Seigneur Sith Darth Scabrous vient la chercher, car une orchidée noire qu'elle a cultivée intéresse les Sith. Un roman d'horreur dans l'Ancienne République."
+      },
+      "authors": [
+        "Joe Schreiber"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2016"
+      },
+      "chrono": 4,
+      "notes": "Légendes · 3645 av. BY"
+    },
+    {
+      "list_id": "b_h82i51o8",
+      "original_language": "en",
+      "titles": {
+        "en": "Fatal Alliance",
+        "fr": "Alliance fatale"
+      },
+      "synopsis": {
+        "en": "Hutt matriarch Tassaa Bareesh holds an auction that draws agents of both the Republic and the Sith Empire. Each side wants a weapon able to wipe out whole worlds, and these rivals may have to cooperate.",
+        "fr": "Sur ordre de la matriarche hutt Tassaa Bareesh, une vente aux enchères attire des agents de la République et de l'Empire sith. Chacun convoite une arme capable de ravager des mondes entiers, et ces rivaux devront peut-être s'allier."
+      },
+      "authors": [
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2011"
+      },
+      "chrono": 5,
+      "notes": "Légendes · 3643 av. BY · The Old Republic, tome 1"
+    },
+    {
+      "list_id": "b_26npmu5k",
+      "original_language": "en",
+      "titles": {
+        "en": "Annihilation",
+        "fr": "Annihilation"
+      },
+      "synopsis": {
+        "en": "Darth Karrid takes command of the Ascendant Spear, a colossal Sith Empire battle cruiser threatening the Republic. Theron Shan, a Jedi Master's son with no Force powers, must infiltrate it to stop her.",
+        "fr": "Darth Karrid prend le commandement de l'Ascendant Spear, un gigantesque croiseur de l'Empire sith qui menace la République. Theron Shan, fils d'un maître Jedi mais dépourvu de la Force, doit l'infiltrer pour l'arrêter."
+      },
+      "authors": [
+        "Drew Karpyshyn"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2014"
+      },
+      "chrono": 6,
+      "notes": "Légendes · 3640 av. BY · The Old Republic, tome 4"
+    },
+    {
+      "list_id": "b_5nmr36gb",
+      "original_language": "en",
+      "titles": {
+        "en": "Knight Errant",
+        "fr": "Chevalier errant"
+      },
+      "synopsis": {
+        "en": "A thousand years before Luke Skywalker, young Jedi Knight Kerra Holt is cut off deep inside Sith space, far from her fellow Jedi. She must stay alive and do her duty amid a chaos in which she senses a sinister pattern.",
+        "fr": "Il y a mille ans, la jeune chevalière Jedi Kerra Holt se retrouve isolée au cœur de l'espace sith, loin de ses compagnons. Elle doit survivre et accomplir son devoir de Jedi au milieu d'un chaos où elle sent un étrange schéma."
+      },
+      "authors": [
+        "John Jackson Miller"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2020"
+      },
+      "chrono": 7,
+      "notes": "Légendes · 1032 av. BY"
+    },
+    {
+      "list_id": "b_034j462v",
+      "original_language": "en",
+      "titles": {
+        "en": "Path of Destruction",
+        "fr": "La Voie de la destruction"
+      },
+      "synopsis": {
+        "en": "Dessel has worked the cortosis mines of Apatros since his teens. Forced to flee after a deadly brawl, he ends up in the Republic army and then discovers the Sith: the beginning of the road that makes him Darth Bane.",
+        "fr": "Dessel travaille dès l'adolescence dans les mines de cortosis d'Apatros. Poussé à fuir après une dispute violente, il va s'engager dans l'armée de la République avant de découvrir les Sith. Le début du destin de Darth Bane."
+      },
+      "authors": [
+        "Drew Karpyshyn"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2008"
+      },
+      "chrono": 8,
+      "notes": "Légendes · 1020 av. BY · Dark Bane, tome 1"
+    },
+    {
+      "list_id": "b_x7qqhx99",
+      "original_language": "en",
+      "titles": {
+        "en": "Rule of Two",
+        "fr": "La Règle des deux"
+      },
+      "synopsis": {
+        "en": "After the battle of Ruusan, Darth Bane and his apprentice Zannah live by the Rule of Two. While Bane seeks lost Sith knowledge, Jedi Johun Othone, former Padawan of General Hoth, hunts a Sith Lord he is sure survived.",
+        "fr": "Après la bataille de Ruusan, Darth Bane et son apprentie Zannah appliquent la Règle des deux. Tandis que Bane cherche des savoirs sith oubliés, l'ancien Padawan Johun Othone traque un Seigneur Sith qu'il croit encore en vie."
+      },
+      "authors": [
+        "Drew Karpyshyn"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2009"
+      },
+      "chrono": 9,
+      "notes": "Légendes · 1000 à 990 av. BY · Dark Bane, tome 2"
+    },
+    {
+      "list_id": "b_h2cqzprg",
+      "original_language": "en",
+      "titles": {
+        "en": "Dynasty of Evil",
+        "fr": "La Dynastie du mal"
+      },
+      "synopsis": {
+        "en": "Darth Bane and his apprentice Zannah continue their quest for Sith artifacts. On Doan, Dark Jedi Set Harth hunts for ancient relics of his own, while a mysterious bounty hunter with troubling visions joins the game.",
+        "fr": "Darth Bane et son apprentie Zannah poursuivent leur quête d'artefacts sith. Sur Doan, le Jedi déchu Set Harth cherche lui aussi des reliques anciennes, tandis qu'une mystérieuse chasseuse de primes aux visions troubles entre dans la partie."
+      },
+      "authors": [
+        "Drew Karpyshyn"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2011"
+      },
+      "chrono": 10,
+      "notes": "Légendes · 980 av. BY · Dark Bane, tome 3"
+    },
+    {
+      "list_id": "b_fn2oyv21",
+      "original_language": "en",
+      "titles": {
+        "en": "Convergence",
+        "fr": "Convergence"
+      },
+      "synopsis": {
+        "en": "The neighbouring worlds of Eiram and E'ronoh have sunk into war. The Jedi and the Republic step in to broker peace while the Path of the Open Hand gains influence and everyone suspects everyone else.",
+        "fr": "Les mondes voisins d'Eiram et d'E'ronoh s'enlisent dans une guerre. Jedi et République interviennent pour négocier la paix, tandis que la secte de la Voie de la Main ouverte gagne en influence et que chacun soupçonne chacun."
+      },
+      "authors": [
+        "Zoraida Córdova"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 11,
+      "notes": "Canon · 382 av. BY · La Haute République – Convergence, tome 1"
+    },
+    {
+      "list_id": "b_h9az2dw8",
+      "original_language": "en",
+      "titles": {
+        "en": "Path of Deceit",
+        "fr": "La Voie de la duperie"
+      },
+      "synopsis": {
+        "en": "On Dalna, Jedi Kevmo Zink investigates a stolen artifact and crosses paths with Marda Ro, a young member of the Path of the Open Hand. Their friendship leaves her facing a hard choice.",
+        "fr": "Sur Dalna, le Jedi Kevmo Zink enquête sur le vol d'un artefact. Il croise Marda Ro, jeune membre de la Voie de la Main ouverte, avec qui il se lie d'amitié, ce qui place la jeune femme devant un dilemme."
+      },
+      "authors": [
+        "Tessa Gratton",
+        "Justina Ireland"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 12,
+      "notes": "Canon · 382 av. BY · La Haute République – La Voie de la duperie, tome 1"
+    },
+    {
+      "list_id": "b_jj1n17mg",
+      "original_language": "en",
+      "titles": {
+        "en": "The Battle of Jedha",
+        "fr": "La Bataille de Jedha"
+      },
+      "synopsis": {
+        "en": "Jedi Master Creighton Sun and Knight Aida Forte travel to Jedha to help end the war between Eiram and E'ronoh. Representatives of both worlds gather there to sign a peace treaty. An audio drama, also published as a script.",
+        "fr": "Le Maître Jedi Creighton Sun et la chevalière Aida Forte se rendent sur Jedha pour mettre fin à la guerre entre Eiram et E'ronoh. Les représentants des deux mondes doivent y signer un traité de paix. Drame audio, publié aussi sous forme de script."
+      },
+      "authors": [
+        "George Mann"
+      ],
+      "releases": {
+        "en": "2023",
+        "fr": "2024"
+      },
+      "chrono": 13,
+      "notes": "Canon · 382 av. BY · La Haute République"
+    },
+    {
+      "list_id": "b_6y6mrg79",
+      "original_language": "en",
+      "titles": {
+        "en": "Cataclysm",
+        "fr": "Cataclysme"
+      },
+      "synopsis": {
+        "en": "Peace between Eiram and E'ronoh is shattered after the disastrous talks on Jedha. The royal heirs work with the Jedi to find out who is fuelling the conflict, as suspicion falls on the Path of the Open Hand.",
+        "fr": "La paix entre Eiram et E'ronoh est ruinée après le désastre des négociations de Jedha. Les héritiers royaux travaillent avec les Jedi pour découvrir qui attise le conflit, tandis que la Voie de la Main ouverte devient suspecte."
+      },
+      "authors": [
+        "Lydia Kang"
+      ],
+      "releases": {
+        "en": "2023",
+        "fr": "2023"
+      },
+      "chrono": 14,
+      "notes": "Canon · 382 av. BY · La Haute République – Convergence, tome 2"
+    },
+    {
+      "list_id": "b_el2m6vw1",
+      "original_language": "en",
+      "titles": {
+        "en": "Path of Vengeance",
+        "fr": "La Voie de la vengeance"
+      },
+      "synopsis": {
+        "en": "Marda Ro craves revenge on the Jedi for the fate of Kevmo Zink, while her cousin Yana, disillusioned with the Path of the Open Hand, drifts away from it. The two cousins slowly find themselves on opposite sides as war rages.",
+        "fr": "Marda Ro veut venger Kevmo Zink et s'en prend aux Jedi, tandis que sa cousine Yana, déçue par la Voie de la Main ouverte, s'en éloigne. Les deux cousines se retrouvent peu à peu face à face, alors que la guerre fait rage."
+      },
+      "authors": [
+        "Cavan Scott"
+      ],
+      "releases": {
+        "en": "2023",
+        "fr": "2024"
+      },
+      "chrono": 15,
+      "notes": "Canon · 382 av. BY · La Haute République – La Voie de la duperie, tome 2"
+    },
+    {
+      "list_id": "b_0bcte4z0",
+      "original_language": "en",
+      "titles": {
+        "en": "Light of the Jedi",
+        "fr": "La Lumière des Jedi"
+      },
+      "synopsis": {
+        "en": "Chancellor Lina Soh is about to inaugurate the Starlight Beacon station on the galactic frontier when a catastrophe tears through hyperspace. Jedi and Republic forces work together to rescue its victims.",
+        "fr": "La chancelière Lina Soh achève la station Starlight Beacon aux confins de la galaxie quand une catastrophe survient dans l'hyperespace. Jedi et République luttent ensemble pour sauver les victimes de ce désastre."
+      },
+      "authors": [
+        "Charles Soule"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2021"
+      },
+      "chrono": 16,
+      "notes": "Canon · 232 av. BY · La Haute République – La Lumière des Jedi, tome 1"
+    },
+    {
+      "list_id": "b_kxewmlj0",
+      "original_language": "en",
+      "titles": {
+        "en": "Into the Dark",
+        "fr": "En pleines ténèbres"
+      },
+      "synopsis": {
+        "en": "Young Padawan Reath Silas is sent from Coruscant to the frontier, much against his will. With Jedi Orla Jareni and their travelling companions he stops at a seemingly abandoned station that may hide more than it shows.",
+        "fr": "Le jeune Padawan Reath Silas est envoyé de Coruscant vers la frontière, ce qui ne l'enchante guère. Avec la Jedi Orla Jareni et son groupe, il fait escale sur une station apparemment abandonnée, qui cache peut-être autre chose."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2021"
+      },
+      "chrono": 17,
+      "notes": "Canon · 232 av. BY · La Haute République – En pleines ténèbres, tome 1"
+    },
+    {
+      "list_id": "b_j2nh1dil",
+      "original_language": "en",
+      "titles": {
+        "en": "The Rising Storm",
+        "fr": "L'orage gronde"
+      },
+      "synopsis": {
+        "en": "The Republic Fair on Valo is meant to showcase the Republic's peaceful expansion. Jedi, including Stellan Gios, gather there while the Nihil and their leader Marchion Ro have plans of their own for the event.",
+        "fr": "La Foire de la République sur Valo doit célébrer l'expansion pacifique de la République. Les Jedi y côtoient les Nihil et leur chef Marchion Ro, qui prépare l'événement à sa façon."
+      },
+      "authors": [
+        "Cavan Scott"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2022"
+      },
+      "chrono": 18,
+      "notes": "Canon · 231 av. BY · La Haute République – La Lumière des Jedi, tome 2"
+    },
+    {
+      "list_id": "b_12smmcue",
+      "original_language": "en",
+      "titles": {
+        "en": "Out of the Shadows",
+        "fr": "Hors de l'ombre"
+      },
+      "synopsis": {
+        "en": "In the aftermath of the attack on the Republic Fair, Jedi Vernestra Rwoh finds herself at the centre of events. Her hyperspace visions and a meeting with a new ally set her on an unexpected trail.",
+        "fr": "Dans la foulée de l'attaque contre la Foire de la République, la Jedi Vernestra Rwoh se retrouve au centre de l'attention. Ses visions de l'hyperespace et sa rencontre avec de nouveaux alliés la mènent sur une piste inattendue."
+      },
+      "authors": [
+        "Justina Ireland"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2022"
+      },
+      "chrono": 19,
+      "notes": "Canon · 231 av. BY · La Haute République – En pleines ténèbres, tome 2"
+    },
+    {
+      "list_id": "b_o4zwlnpo",
+      "original_language": "en",
+      "titles": {
+        "en": "The Fallen Star",
+        "fr": "La Chute de l'étoile"
+      },
+      "synopsis": {
+        "en": "Marchion Ro, the true mastermind of the Nihil, prepares his boldest strike yet against Starlight Beacon, the Republic's outpost on the Outer Rim. The station's Jedi, including Avar Kriss and Stellan Gios, cannot foresee what is coming.",
+        "fr": "Marchion Ro prépare son attaque la plus audacieuse contre Starlight Beacon, le bastion de la République dans l'Outer Rim. Les Jedi de la station, dont Avar Kriss, Elzar Mann et Stellan Gios, ignorent ce qui les attend."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2022"
+      },
+      "chrono": 20,
+      "notes": "Canon · 230 av. BY · La Haute République – La Lumière des Jedi, tome 3"
+    },
+    {
+      "list_id": "b_pl4ypwom",
+      "original_language": "en",
+      "titles": {
+        "en": "Midnight Horizon",
+        "fr": "Horizon funèbre"
+      },
+      "synopsis": {
+        "en": "While Starlight Beacon is under threat, Padawans Reath Silas and Ram Jomaram go undercover to uncover a plot against Corellia. What they find is only one piece of a much larger Nihil plan.",
+        "fr": "Pendant que Starlight Beacon est menacée, les Padawans Reath Silas et Ram Jomaram partent en infiltration à la recherche d'un complot qui vise Corellia. Ce qu'ils y découvrent n'est qu'une partie d'un plan plus vaste des Nihil."
+      },
+      "authors": [
+        "Daniel José Older"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2022"
+      },
+      "chrono": 21,
+      "notes": "Canon · 230 av. BY · La Haute République – En pleines ténèbres, tome 3"
+    },
+    {
+      "list_id": "b_7rtglgql",
+      "original_language": "en",
+      "titles": {
+        "en": "The Eye of Darkness",
+        "fr": "L'Œil des ténèbres"
+      },
+      "synopsis": {
+        "en": "A year after the loss of Starlight Beacon, Marchion Ro schemes from his walled kingdom and the Nihil have cut entire worlds off. Elzar Mann and Bell Zettifar try to reach the systems isolated by the Occlusion Zone.",
+        "fr": "Un an après la perte de Starlight Beacon, Marchion Ro règne depuis son royaume fortifié et les Nihil ont isolé des mondes entiers. Elzar Mann et Bell Zettifar tentent d'atteindre les systèmes coupés du reste de la galaxie."
+      },
+      "authors": [
+        "George Mann"
+      ],
+      "releases": {
+        "en": "2023",
+        "fr": "2024"
+      },
+      "chrono": 22,
+      "notes": "Canon · 229 av. BY · La Haute République – L'Œil des ténèbres, tome 1"
+    },
+    {
+      "list_id": "b_r2ykmqpk",
+      "original_language": "en",
+      "titles": {
+        "en": "Defy the Storm",
+        "fr": "Braver la tempête"
+      },
+      "synopsis": {
+        "en": "A year after Starlight Beacon's destruction, the galaxy is in turmoil. Several groups try to cross the Stormwall for different reasons, among them Vernestra Rwoh, who is searching for her missing Padawan.",
+        "fr": "Un an après la destruction de Starlight Beacon, la galaxie est en pleine tourmente. Plusieurs groupes cherchent à franchir le Mur de la tempête, dont Vernestra Rwoh, à la recherche de sa Padawan disparue."
+      },
+      "authors": [
+        "Tessa Gratton",
+        "Justina Ireland"
+      ],
+      "releases": {
+        "en": "2024",
+        "fr": "2024"
+      },
+      "chrono": 23,
+      "notes": "Canon · 229 av. BY · La Haute République – Braver la tempête, tome 1"
+    },
+    {
+      "list_id": "b_ak6i7q4t",
+      "original_language": "en",
+      "titles": {
+        "en": "Temptation of the Force",
+        "fr": "La Tentation de la Force"
+      },
+      "synopsis": {
+        "en": "Avar Kriss has escaped the Occlusion Zone and is reunited with Elzar Mann. The Jedi press on against the Nihil and a mysterious blight ravaging worlds, while the Republic looks for a way through the Stormwall.",
+        "fr": "Avar Kriss s'est échappée de la Zone d'occlusion et retrouve Elzar Mann. Ensemble, les Jedi poursuivent la lutte contre les Nihil et le mystérieux fléau qui ravage des mondes, tandis que la République cherche à percer le Mur de la tempête."
+      },
+      "authors": [
+        "Tessa Gratton"
+      ],
+      "releases": {
+        "en": "2024",
+        "fr": "2025"
+      },
+      "chrono": 24,
+      "notes": "Canon · 229 av. BY · La Haute République – L'Œil des ténèbres, tome 2"
+    },
+    {
+      "list_id": "b_aj0kxpwn",
+      "original_language": "en",
+      "titles": {
+        "en": "Tears of the Nameless",
+        "fr": "Les Larmes des Sans-noms"
+      },
+      "synopsis": {
+        "en": "Reath Silas and Cohmac Vitus investigate creatures called the Nameless that attack Jedi. The tone turns to horror, and the Jedi must understand what they face, with advice from the fallen Jedi Azlin Rell.",
+        "fr": "Reath Silas et Cohmac Vitus enquêtent sur des créatures appelées les Sans-noms, qui attaquent les Jedi. Le roman prend un ton d'horreur : les Jedi doivent comprendre ce qu'ils affrontent, avec l'aide du Jedi déchu Azlin Rell."
+      },
+      "authors": [
+        "George Mann"
+      ],
+      "releases": {
+        "en": "2024",
+        "fr": "2025"
+      },
+      "chrono": 25,
+      "notes": "Canon · 229 av. BY · La Haute République – Braver la tempête, tome 2"
+    },
+    {
+      "list_id": "b_n3rn6u80",
+      "original_language": "en",
+      "titles": {
+        "en": "Into the Light",
+        "fr": "En pleine lumière"
+      },
+      "synopsis": {
+        "en": "An unlikely team including Reath Silas, Avon Starros and the crew of the Vessel travels to the last world afflicted by the Blight. A mad scientist has a plan there, and Azlin Rell faces his greatest test.",
+        "fr": "Une équipe inhabituelle, avec Reath Silas, Avon Starros et l'équipage du Vessel, se rend sur le dernier monde touché par le Fléau. Un savant fou y a un plan, et Azlin Rell doit affronter sa plus grande épreuve."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2026"
+      },
+      "chrono": 26,
+      "notes": "Canon · 229 av. BY · La Haute République – Braver la tempête, tome 3"
+    },
+    {
+      "list_id": "b_zwcmrfa2",
+      "original_language": "en",
+      "titles": {
+        "en": "Trials of the Jedi",
+        "fr": "Les Épreuves des Jedi"
+      },
+      "synopsis": {
+        "en": "The Blight is killing entire worlds, and only Marchion Ro seems able to stop it. The Jedi prepare to confront him while Chancellor Lina Soh faces a terrible choice over his demands.",
+        "fr": "Le Fléau tue des mondes entiers et seul Marchion Ro semble pouvoir l'arrêter. Les Jedi se préparent à l'affronter, tandis que la chancelière Lina Soh doit répondre à ses exigences."
+      },
+      "authors": [
+        "Charles Soule"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2026"
+      },
+      "chrono": 27,
+      "notes": "Canon · 229 av. BY · La Haute République – L'Œil des ténèbres, tome 3"
+    },
+    {
+      "list_id": "b_33jfiznz",
+      "original_language": "en",
+      "titles": {
+        "en": "Tempest Breaker",
+        "fr": "Brise-tempête"
+      },
+      "synopsis": {
+        "en": "Lourna Dee, a former Tempest Runner wanted by both the Nihil and the Republic, cannot outrun the Blight. She teams up with Avar Kriss and Keeve Trennis to find the Nihil's chief scientist. An audio drama, also published as a script.",
+        "fr": "Lourna Dee, ancienne Tempest Runner recherchée par les Nihil et la République, ne peut échapper au Fléau. Elle s'allie à Avar Kriss et Keeve Trennis pour retrouver le savant des Nihil. Drame audio, publié aussi sous forme de script."
+      },
+      "authors": [
+        "Cavan Scott"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2026"
+      },
+      "chrono": 28,
+      "notes": "Canon · 229 av. BY · La Haute République"
+    },
+    {
+      "list_id": "b_96i27izx",
+      "original_language": "en",
+      "titles": {
+        "en": "Wayseeker",
+        "fr": "The Acolyte : Cheminante"
+      },
+      "synopsis": {
+        "en": "Decades before the series The Acolyte, Jedi Master Vernestra Rwoh meets Indara, and the two become trusted comrades. A handheld nullifier able to shut down lightsabers is at the heart of the plot.",
+        "fr": "Quelques décennies avant la série The Acolyte, la Maître Jedi Vernestra Rwoh croise le chemin d'Indara, et les deux Jedi deviennent des compagnes de confiance. Un nullifieur portatif capable de neutraliser les sabres laser est au cœur de l'intrigue."
+      },
+      "authors": [
+        "Justina Ireland"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2025"
+      },
+      "chrono": 29,
+      "notes": "Canon · 152 av. BY"
+    },
+    {
+      "list_id": "b_hgm12jz6",
+      "original_language": "en",
+      "titles": {
+        "en": "Darth Plagueis",
+        "fr": "Dark Plagueis"
+      },
+      "synopsis": {
+        "en": "Hego Damask, a powerful Muun who is secretly the Sith Lord Darth Plagueis, and his apprentice Palpatine dream of immortality and galactic domination. The novel follows their quiet rise on Coruscant and Naboo.",
+        "fr": "Hego Damask, un Muun puissant qui est en secret le Seigneur Sith Darth Plagueis, et son apprenti Palpatine rêvent d'immortalité et de conquête de la galaxie. Le roman suit leur ascension discrète à Coruscant et sur Naboo."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2012"
+      },
+      "chrono": 30,
+      "notes": "Légendes · 67 à 22 av. BY"
+    },
+    {
+      "list_id": "b_htp251yi",
+      "original_language": "en",
+      "titles": {
+        "en": "Padawan",
+        "fr": "Padawan"
+      },
+      "synopsis": {
+        "en": "Young Obi-Wan Kenobi, Padawan to Qui-Gon Jinn, ends up on his first mission away from his master, on a remote world. He wants to prove himself and work out why its people seem at odds with their environment.",
+        "fr": "Le jeune Obi-Wan Kenobi, Padawan de Qui-Gon Jinn, part en mission sans son maître vers une planète isolée. Il veut faire ses preuves et comprendre pourquoi les habitants semblent en conflit avec leur environnement."
+      },
+      "authors": [
+        "Kiersten White"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2024"
+      },
+      "chrono": 31,
+      "notes": "Canon · 41 av. BY"
+    },
+    {
+      "list_id": "b_pdkijzom",
+      "original_language": "en",
+      "titles": {
+        "en": "Master & Apprentice",
+        "fr": "Maître et Apprenti"
+      },
+      "synopsis": {
+        "en": "Qui-Gon Jinn is offered a seat on the Jedi Council while his bond with his Padawan Obi-Wan is strained. They are sent to Pijal, where Rael Averross, a former student of Dooku, asks for help with a treaty.",
+        "fr": "Qui-Gon Jinn reçoit une proposition de siège au Conseil Jedi, tandis que sa relation avec son Padawan Obi-Wan est tendue. Ils sont envoyés sur Pijal, où l'ancien élève de Dooku Rael Averross réclame leur aide pour un traité."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2019"
+      },
+      "chrono": 32,
+      "notes": "Canon · 40 av. BY"
+    },
+    {
+      "list_id": "b_sofx41p7",
+      "original_language": "en",
+      "titles": {
+        "en": "Cloak of Deception",
+        "fr": "Vent de trahison"
+      },
+      "synopsis": {
+        "en": "A year before The Phantom Menace, Nute Gunray's Trade Federation secretly allies with Darth Sidious. As Chancellor Valorum faces a growing crisis, Jedi Qui-Gon Jinn and Obi-Wan Kenobi are drawn into a plot.",
+        "fr": "Un an avant la Menace fantôme, la Fédération du Commerce de Nute Gunray s'allie en secret à Darth Sidious. Tandis que le chancelier Valorum fait face à une crise, les Jedi Qui-Gon Jinn et Obi-Wan Kenobi sont mêlés à un complot."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2002"
+      },
+      "chrono": 33,
+      "notes": "Légendes · 33 av. BY"
+    },
+    {
+      "list_id": "b_hctvbdgo",
+      "original_language": "en",
+      "titles": {
+        "en": "Darth Maul: Shadow Hunter",
+        "fr": "Dark Maul : L'Ombre du chasseur"
+      },
+      "synopsis": {
+        "en": "Darth Sidious sends his apprentice Darth Maul to hunt a Neimoidian who has betrayed the Naboo blockade plans. The fugitive's secret has passed to information broker Lorn Pavan and his droid I-Five, who become Maul's targets.",
+        "fr": "Darth Sidious envoie son apprenti Darth Maul traquer un Neimoidien qui a trahi le blocus de Naboo. Le fugitif a confié son secret à un courtier en informations, Lorn Pavan, et à son droïde I-Five."
+      },
+      "authors": [
+        "Michael Reaves"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2001"
+      },
+      "chrono": 34,
+      "notes": "Légendes · 33 av. BY"
+    },
+    {
+      "list_id": "b_p93qtx83",
+      "original_language": "en",
+      "titles": {
+        "en": "Maul: Lockdown",
+        "fr": "Maul : Prisonnier"
+      },
+      "synopsis": {
+        "en": "A year before The Phantom Menace, Darth Sidious sends Darth Maul to infiltrate the space prison Cog Hive Seven. Posing as an inmate, he must find the arms dealer Iram Radique and acquire a weapon.",
+        "fr": "Un an avant la Menace fantôme, Darth Maul reçoit de Darth Sidious une mission : infiltrer la prison spatiale Cog Hive Seven. Il y entre sous couverture pour retrouver l'armurier Iram Radique et acheter une arme."
+      },
+      "authors": [
+        "Joe Schreiber"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2015"
+      },
+      "chrono": 35,
+      "notes": "Légendes · 33 av. BY"
+    },
+    {
+      "list_id": "b_89pksj3y",
+      "original_language": "en",
+      "titles": {
+        "en": "The Living Force",
+        "fr": "La Force vivante"
+      },
+      "synopsis": {
+        "en": "About a year before The Phantom Menace, Qui-Gon Jinn and Obi-Wan Kenobi are closing a Jedi outpost when they run into pirates. Hearing that ordinary people have lost faith in the Jedi, Qui-Gon grows concerned, which brings in the whole Jedi Council.",
+        "fr": "Quelques années avant la Menace fantôme, Qui-Gon Jinn et Obi-Wan Kenobi voyagent pour fermer un avant-poste Jedi, et croisent des pirates. Les gens semblent avoir perdu foi en l'Ordre, ce qui inquiète Qui-Gon et mobilise le Conseil Jedi."
+      },
+      "authors": [
+        "John Jackson Miller"
+      ],
+      "releases": {
+        "en": "2024",
+        "fr": "2025"
+      },
+      "chrono": 36,
+      "notes": "Canon · 33 av. BY"
+    },
+    {
+      "list_id": "b_drwlk8u4",
+      "original_language": "en",
+      "titles": {
+        "en": "The Phantom Menace",
+        "fr": "Épisode I : La Menace fantôme"
+      },
+      "synopsis": {
+        "en": "Novelization of Episode I: the Trade Federation blockades Naboo, and Jedi Qui-Gon Jinn and Obi-Wan Kenobi are sent to negotiate. Queen Amidala fights for her people, and a boy named Anakin enters the story.",
+        "fr": "Novélisation de l'Épisode I : la Fédération du Commerce bloque Naboo, et les Jedi Qui-Gon Jinn et Obi-Wan Kenobi sont envoyés pour négocier. La reine Amidala se bat pour son peuple, et un jeune garçon nommé Anakin entre dans l'histoire."
+      },
+      "authors": [
+        "Terry Brooks"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "1999"
+      },
+      "chrono": 37,
+      "notes": "Légendes · 32 av. BY"
+    },
+    {
+      "list_id": "b_1nuuvt7v",
+      "original_language": "en",
+      "titles": {
+        "en": "Queen's Peril",
+        "fr": "Le Péril de la reine"
+      },
+      "synopsis": {
+        "en": "Padmé Amidala has just been elected Queen of Naboo. Alongside her handmaidens, including Sabé, she learns to rule as political tensions build toward the crisis of The Phantom Menace.",
+        "fr": "Padmé Amidala vient d'être élue reine de Naboo. Elle s'entoure de ses servantes, dont Sabé, et apprend à diriger sous la menace des tensions politiques qui conduiront à la crise de la Menace fantôme."
+      },
+      "authors": [
+        "E. K. Johnston"
+      ],
+      "releases": {
+        "en": "2020",
+        "fr": "2022"
+      },
+      "chrono": 38,
+      "notes": "Canon · 32 av. BY"
+    },
+    {
+      "list_id": "b_qles38p2",
+      "original_language": "en",
+      "titles": {
+        "en": "Mace Windu: The Glass Abyss",
+        "fr": "Mace Windu : L'Abîme de cristal"
+      },
+      "synopsis": {
+        "en": "Shortly after The Phantom Menace, Mace Windu receives a message from the late Qui-Gon Jinn asking him to help the Outer Rim world of Metagos. The mission pushes him to the limits of the Jedi code.",
+        "fr": "Peu après la Menace fantôme, Mace Windu reçoit un message posthume de Qui-Gon Jinn lui demandant d'aider une planète de l'Outer Rim, Metagos. Cette mission le pousse aux limites du code Jedi."
+      },
+      "authors": [
+        "Steven Barnes"
+      ],
+      "releases": {
+        "en": "2024",
+        "fr": "2026"
+      },
+      "chrono": 39,
+      "notes": "Canon · 32 av. BY"
+    },
+    {
+      "list_id": "b_ygeimr0w",
+      "original_language": "en",
+      "titles": {
+        "en": "Rogue Planet",
+        "fr": "Planète rebelle"
+      },
+      "synopsis": {
+        "en": "Obi-Wan Kenobi and his apprentice Anakin Skywalker are sent to the mysterious Zonama Sekot, source of the galaxy's fastest ships. Another Jedi has gone missing there, and Commander Tarkin is interested too.",
+        "fr": "Obi-Wan Kenobi et son apprenti Anakin Skywalker sont envoyés sur la mystérieuse Zonama Sekot, d'où viennent les vaisseaux les plus rapides de la galaxie. Un autre Jedi y a disparu, et l'amiral Tarkin rôde."
+      },
+      "authors": [
+        "Greg Bear"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2000"
+      },
+      "chrono": 40,
+      "notes": "Légendes · 29 av. BY"
+    },
+    {
+      "list_id": "b_7q2qoi2g",
+      "original_language": "en",
+      "titles": {
+        "en": "Queen's Shadow",
+        "fr": "L'Ombre de la reine"
+      },
+      "synopsis": {
+        "en": "Four years after The Phantom Menace, Padmé steps down as Queen of Naboo to become a Senator of the Republic. She discovers the Senate's politics, still supported by her loyal handmaidens.",
+        "fr": "Quatre ans après la Menace fantôme, Padmé quitte son trône de reine de Naboo pour devenir sénatrice de la République. Elle découvre la politique du Sénat, toujours accompagnée de ses fidèles servantes."
+      },
+      "authors": [
+        "E. K. Johnston"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2020"
+      },
+      "chrono": 41,
+      "notes": "Canon · 28 av. BY"
+    },
+    {
+      "list_id": "b_5ba95fd7",
+      "original_language": "en",
+      "titles": {
+        "en": "Outbound Flight",
+        "fr": "Vol vers l'infini"
+      },
+      "synopsis": {
+        "en": "Jedi Master Jorus C'baoth wins Senate backing for a vast expedition meant to leave the galaxy and explore the unknown. Palpatine looks on this project with suspicion, and the Chiss Thrawn lies in its path.",
+        "fr": "Le Maître Jedi Jorus C'baoth obtient du Sénat le soutien d'une expédition qui doit quitter la galaxie pour explorer l'inconnu. Mais Palpatine voit d'un mauvais œil ce projet, et le Chiss Thrawn se trouve sur son chemin."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2007"
+      },
+      "chrono": 42,
+      "notes": "Légendes · 27 av. BY"
+    },
+    {
+      "list_id": "b_ytmdj8oo",
+      "original_language": "en",
+      "titles": {
+        "en": "The Approaching Storm",
+        "fr": "Tempête intergalactique"
+      },
+      "synopsis": {
+        "en": "A year before Geonosis, the planet Ansion threatens to join the Separatist movement amid a dispute between city dwellers and nomads. Obi-Wan Kenobi, Anakin Skywalker and other Jedi are sent to negotiate and keep the crisis from spreading.",
+        "fr": "Un an avant la bataille de Géonosis, la planète Ansion menace de rejoindre le mouvement séparatiste après un conflit entre citadins et nomades. Obi-Wan Kenobi, Anakin Skywalker et d'autres Jedi sont envoyés pour négocier et éviter que la crise ne s'étende."
+      },
+      "authors": [
+        "Alan Dean Foster"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2007"
+      },
+      "chrono": 43,
+      "notes": "Légendes · 23 av. BY"
+    },
+    {
+      "list_id": "b_1fn68wi0",
+      "original_language": "en",
+      "titles": {
+        "en": "Attack of the Clones",
+        "fr": "Épisode II : L'Attaque des clones"
+      },
+      "synopsis": {
+        "en": "Novelization of Episode II: ten years after Naboo, Obi-Wan and Anakin must protect Senator Padmé Amidala from assassination before their paths diverge. Obi-Wan investigates a mysterious clone army.",
+        "fr": "Novélisation de l'Épisode II : dix ans après Naboo, Obi-Wan et Anakin protègent la sénatrice Padmé Amidala d'un attentat, puis leurs routes se séparent. Obi-Wan enquête sur une mystérieuse armée de clones."
+      },
+      "authors": [
+        "R. A. Salvatore"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2002"
+      },
+      "chrono": 44,
+      "notes": "Légendes · 22 av. BY"
+    },
+    {
+      "list_id": "b_mm832b2s",
+      "original_language": "en",
+      "titles": {
+        "en": "Shatterpoint",
+        "fr": "Point de rupture"
+      },
+      "synopsis": {
+        "en": "Mace Windu travels to Haruun Kal, his homeworld, to find his former Padawan Depa Billaba, who was sent to train local guerrillas against the Separatists. Contact has been lost and the situation there is murky.",
+        "fr": "Mace Windu se rend sur Haruun Kal, sa planète natale, à la recherche de son ancienne Padawan Depa Billaba, chargée d'y former des guérilleros contre les séparatistes. Le contact a été perdu, et la situation sur place est trouble."
+      },
+      "authors": [
+        "Matthew Stover"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2004"
+      },
+      "chrono": 45,
+      "notes": "Légendes · 22 av. BY · La Guerre des clones, tome 1"
+    },
+    {
+      "list_id": "b_6ben1n3d",
+      "original_language": "en",
+      "titles": {
+        "en": "Hard Contact",
+        "fr": "Contact zéro"
+      },
+      "synopsis": {
+        "en": "During the Battle of Geonosis, a team of elite clone commandos distinguishes itself. They are then sent deep into Separatist territory to sabotage a research facility.",
+        "fr": "Pendant la bataille de Géonosis, quatre clones commandos de l'escouade Delta s'illustrent. Ils sont ensuite envoyés détruire un centre de recherche séparatiste, en pleine zone ennemie."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2006"
+      },
+      "chrono": 46,
+      "notes": "Légendes · 22 av. BY · Republic Commando, tome 1"
+    },
+    {
+      "list_id": "b_hu3ab2kf",
+      "original_language": "en",
+      "titles": {
+        "en": "The Clone Wars",
+        "fr": "The Clone Wars"
+      },
+      "synopsis": {
+        "en": "Novelization of the animated film: Anakin Skywalker, his new Padawan Ahsoka Tano and Obi-Wan Kenobi must find Jabba's kidnapped son Rotta. The Republic needs the Hutt hyperspace routes, and Dooku is scheming.",
+        "fr": "Novélisation du film d'animation : Anakin Skywalker, son nouveau Padawan Ahsoka Tano et Obi-Wan Kenobi doivent retrouver Rotta, le fils de Jabba, enlevé. La République a besoin des routes hutts, et Dooku manœuvre."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2008"
+      },
+      "chrono": 47,
+      "notes": "Légendes · 22 av. BY · The Clone Wars, tome 1"
+    },
+    {
+      "list_id": "b_zjc4itae",
+      "original_language": "en",
+      "titles": {
+        "en": "Wild Space",
+        "fr": "En territoire inconnu"
+      },
+      "synopsis": {
+        "en": "In the midst of the Clone Wars, Obi-Wan Kenobi accompanies Senator Bail Organa into uncharted space to retrieve a holocron. It is a far-flung mission, with pirates and perils along the way.",
+        "fr": "En pleine guerre des clones, Obi-Wan Kenobi accompagne le sénateur Bail Organa vers l'espace inconnu pour retrouver un holocron. Une mission lointaine, avec des pirates et un chemin semé d'embûches."
+      },
+      "authors": [
+        "Karen Miller"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2009"
+      },
+      "chrono": 48,
+      "notes": "Légendes · 22 av. BY · The Clone Wars, tome 2"
+    },
+    {
+      "list_id": "b_r8gncmlp",
+      "original_language": "en",
+      "titles": {
+        "en": "No Prisoners",
+        "fr": "Pas de prisonniers"
+      },
+      "synopsis": {
+        "en": "During the Clone Wars, Captain Rex and Ahsoka Tano set out with a handful of clone troopers to extract Hallena Devis, a Republic agent who went missing during a Separatist invasion. Ahsoka encounters a very different view of what being a Jedi means.",
+        "fr": "Pendant les guerres des clones, Rex et Ahsoka Tano partent avec quelques soldats clones secourir Hallena Devis, agente républicaine infiltrée disparue lors d'une invasion séparatiste. Ahsoka y découvre une tout autre conception de la voie des Jedi."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2009"
+      },
+      "chrono": 49,
+      "notes": "Légendes · 22 av. BY · The Clone Wars, tome 3"
+    },
+    {
+      "list_id": "b_iujp6c2t",
+      "original_language": "en",
+      "titles": {
+        "en": "Gambit: Stealth",
+        "fr": "Gambit : Infiltré"
+      },
+      "synopsis": {
+        "en": "Obi-Wan Kenobi and Anakin Skywalker go on a secret mission to Lanteeb, a pastoral world holding a devastating weapon. Destroying it would doom another world, while leaving it to the Separatists could threaten many.",
+        "fr": "Obi-Wan Kenobi et Anakin Skywalker sont envoyés en mission secrète sur Lanteeb, un monde pastoral qui abrite une arme redoutable. La détruire condamnerait un autre monde, la laisser aux séparatistes en menacerait beaucoup."
+      },
+      "authors": [
+        "Karen Miller"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2010"
+      },
+      "chrono": 50,
+      "notes": "Légendes · 22 av. BY · The Clone Wars, tome 4"
+    },
+    {
+      "list_id": "b_gvb2wah9",
+      "original_language": "en",
+      "titles": {
+        "en": "Gambit: Siege",
+        "fr": "Gambit : Siège"
+      },
+      "synopsis": {
+        "en": "Obi-Wan and Anakin are on the run on separatist-held Lanteeb, hunted by General Lok Durd and his droid army. They know a captive scientist has given Durd the key to a terrifying bioweapon.",
+        "fr": "Obi-Wan et Anakin sont en fuite sur Lanteeb, passée aux mains des séparatistes, poursuivis par le général Lok Durd et son armée de droïdes. Ils savent qu'un scientifique captif lui a livré une arme biologique."
+      },
+      "authors": [
+        "Karen Miller"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2010"
+      },
+      "chrono": 51,
+      "notes": "Légendes · 22 av. BY · The Clone Wars, tome 5"
+    },
+    {
+      "list_id": "b_lp1gg9dh",
+      "original_language": "en",
+      "titles": {
+        "en": "Dooku: Jedi Lost",
+        "fr": "Dooku : Jedi égaré"
+      },
+      "synopsis": {
+        "en": "Count Dooku sends his assassin Asajj Ventress on a personal mission to his homeworld, Serenno. She sets out to learn why her master left the Jedi Order, as the story traces his past between old duties and the pull of ancient relics.",
+        "fr": "Le comte Dooku, ancien Jedi devenu chef des Séparatistes, envoie son assassine Asajj Ventress enquêter sur sa planète natale, Serenno. Elle cherche à comprendre pourquoi son maître a quitté l'Ordre Jedi, entre les devoirs de son passé et le pouvoir des reliques."
+      },
+      "authors": [
+        "Cavan Scott"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2026"
+      },
+      "chrono": 52,
+      "notes": "Canon · 22 av. BY"
+    },
+    {
+      "list_id": "b_zrk81svs",
+      "original_language": "en",
+      "titles": {
+        "en": "Queen's Hope",
+        "fr": "L'Espoir de la reine"
+      },
+      "synopsis": {
+        "en": "In the hours after the Clone Wars begin, and before her wedding to Anakin Skywalker, Padmé Amidala fights her political battles in the Senate under Chancellor Palpatine's watchful eye. Her former handmaiden Sabé plays a key part beside her.",
+        "fr": "Quelques heures après le début des guerres des clones, et avant son mariage avec Anakin Skywalker, Padmé Amidala doit mener son combat politique au Sénat, sous l'ombre du chancelier Palpatine. Sabé, son ancienne servante, tient un rôle clé à ses côtés."
+      },
+      "authors": [
+        "E. K. Johnston"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 53,
+      "notes": "Canon · 22 av. BY"
+    },
+    {
+      "list_id": "b_1p4rfy8p",
+      "original_language": "en",
+      "titles": {
+        "en": "Brotherhood",
+        "fr": "Comme des frères"
+      },
+      "synopsis": {
+        "en": "Early in the Clone Wars, an explosion devastates Cato Neimoidia, jewel of the Trade Federation, and the Republic takes the blame. Obi-Wan Kenobi and Anakin Skywalker are sent to investigate, and must learn to trust each other while facing their own biases.",
+        "fr": "Peu après la bataille de Géonosis, une explosion dévaste Cato Neimoidia, joyau de la Fédération du commerce, et la République en est accusée. Obi-Wan Kenobi et Anakin Skywalker sont envoyés enquêter, et doivent apprendre à se faire confiance malgré leurs préjugés."
+      },
+      "authors": [
+        "Mike Chen"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 54,
+      "notes": "Canon · 22 av. BY"
+    },
+    {
+      "list_id": "b_10z0o065",
+      "original_language": "en",
+      "titles": {
+        "en": "The Cestus Deception",
+        "fr": "Tempête sur Cestus"
+      },
+      "synopsis": {
+        "en": "The Clone Wars rage on, and the Separatists are after a special type of battle droid built on Ord Cestus. Obi-Wan Kenobi is sent there with Jedi Knight Kit Fisto to halt the droids' production by whatever means necessary.",
+        "fr": "La Guerre des clones fait rage et Dooku semble vouloir acheter des droïdes de combat spéciaux à Ord Cestus. Obi-Wan Kenobi y est envoyé avec le Jedi Kit Fisto pour stopper cette production, dans un monde dominé par une puissante entreprise."
+      },
+      "authors": [
+        "Steven Barnes"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2005"
+      },
+      "chrono": 55,
+      "notes": "Légendes · 21 av. BY · La Guerre des clones, tome 2"
+    },
+    {
+      "list_id": "b_bigulbk7",
+      "original_language": "en",
+      "titles": {
+        "en": "Triple Zero",
+        "fr": "Triple Zéro"
+      },
+      "synopsis": {
+        "en": "A year after Geonosis, Separatist attacks surge and the trail leads to a network of cells hidden on Coruscant. Omega Squad, clone commandos trained by Kal Skirata, must find the mole feeding the enemy from inside Republic command.",
+        "fr": "Un an après Géonosis, les attaques séparatistes se multiplient et la piste mène à un réseau de cellules dormantes installé à Coruscant. L'escouade Omega, commandos clones entraînés par Kal Skirata, doit trouver la taupe qui renseigne l'ennemi au cœur de l'état-major."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2007"
+      },
+      "chrono": 56,
+      "notes": "Légendes · 21 av. BY · Republic Commando, tome 2"
+    },
+    {
+      "list_id": "b_0n3ew1pv",
+      "original_language": "en",
+      "titles": {
+        "en": "Catalyst: A Rogue One Novel",
+        "fr": "Catalyseur"
+      },
+      "synopsis": {
+        "en": "During the Clone Wars, Orson Krennic runs a secret program to build an ultimate weapon for the Republic. He counts on his old friend, the brilliant scientist Galen Erso, whose research on kyber crystal energy could change everything.",
+        "fr": "Pendant la Guerre des clones, Orson Krennic dirige un programme secret d'arme absolue pour la République. Il compte sur son ami, le brillant scientifique Galen Erso, dont les recherches sur l'énergie des cristaux kyber pourraient tout changer."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2017"
+      },
+      "chrono": 57,
+      "notes": "Canon · 21 av. BY"
+    },
+    {
+      "list_id": "b_8b2wu8oo",
+      "original_language": "en",
+      "titles": {
+        "en": "Battle Surgeons",
+        "fr": "Medstar I : Chirurgiens de l'espace"
+      },
+      "synopsis": {
+        "en": "On Drongar, a world fought over for the precious bota plant, a Republic mobile surgical unit treats Clone Wars casualties. Surgeon Jos Vondar and Padawan Barriss Offee face a flood of wounded as well as intrigue around the bota trade.",
+        "fr": "Sur Drongar, planète où se dispute la précieuse bota, une unité chirurgicale mobile de la République soigne les blessés de la Guerre des clones. Le chirurgien Jos Vondar et la Padawan Barriss Offee y affrontent un afflux de victimes et un trafic autour de la bota."
+      },
+      "authors": [
+        "Michael Reaves",
+        "Steve Perry"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2005"
+      },
+      "chrono": 58,
+      "notes": "Légendes · 20 av. BY · La Guerre des clones, tome 3"
+    },
+    {
+      "list_id": "b_ew4bemit",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi Healer",
+        "fr": "Medstar II : Guérisseuse Jedi"
+      },
+      "synopsis": {
+        "en": "On Drongar, the Republic's field hospital struggles under a rising tide of casualties. Dr. Jos Vondar, Padawan Barriss Offee and young surgeon Uli Divini watch their resources dwindle while a spy and a Hutt scheme in the background.",
+        "fr": "Sur Drongar, l'hôpital de campagne de la République tient sous un flot de blessés. Le docteur Jos Vondar, la Padawan Barriss Offee et un jeune chirurgien, Uli Divini, voient leurs ressources s'épuiser alors qu'un espion et un Hutt manœuvrent dans l'ombre."
+      },
+      "authors": [
+        "Michael Reaves",
+        "Steve Perry"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2005"
+      },
+      "chrono": 59,
+      "notes": "Légendes · 20 av. BY · La Guerre des clones, tome 4"
+    },
+    {
+      "list_id": "b_vo34b3q7",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi Trial",
+        "fr": "L'Épreuve du Jedi"
+      },
+      "synopsis": {
+        "en": "Jedi Master Nejaa Halcyon must win back the Council's trust by retaking a vital communications hub on Praesitlyn from the Separatists. He picks Anakin Skywalker as his second-in-command, against the Council's wishes.",
+        "fr": "Le Maître Jedi Nejaa Halcyon, qui doit regagner la confiance du Conseil, reçoit pour épreuve de reprendre aux Séparatistes un centre de communications vital sur Praesitlyn. Il choisit Anakin Skywalker comme second, contre l'avis du Conseil."
+      },
+      "authors": [
+        "David Sherman",
+        "Dan Cragg"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2006"
+      },
+      "chrono": 60,
+      "notes": "Légendes · 20 av. BY · La Guerre des clones, tome 5"
+    },
+    {
+      "list_id": "b_gnih4r4u",
+      "original_language": "en",
+      "titles": {
+        "en": "Yoda: Dark Rendezvous",
+        "fr": "Yoda : Sombre Rencontre"
+      },
+      "synopsis": {
+        "en": "The Clone Wars have pushed the Republic to the brink when Count Dooku offers peace, but to Yoda alone. The Jedi Master agrees to meet on Vjun, a world steeped in the dark side, though he suspects a trap.",
+        "fr": "La Guerre des clones met la République au bord de l'effondrement quand le comte Dooku propose la paix, mais à Yoda seul. Le Maître Jedi accepte ce rendez-vous sur Vjun, planète empreinte du côté obscur, tout en soupçonnant un piège."
+      },
+      "authors": [
+        "Sean Stewart"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2006"
+      },
+      "chrono": 61,
+      "notes": "Légendes · 20 av. BY · La Guerre des clones, tome 6"
+    },
+    {
+      "list_id": "b_pqr4p0fq",
+      "original_language": "en",
+      "titles": {
+        "en": "True Colors",
+        "fr": "True Colors"
+      },
+      "synopsis": {
+        "en": "Clone commandos from Omega and Delta squads, backed by Kal Skirata, cross several worlds chasing a threat to the Republic. Torn between loyalty to their Jedi generals and their bond with the Mandalorians, they face a question of allegiance.",
+        "fr": "Les commandos clones des escouades Omega et Delta, épaulés par Kal Skirata, sillonnent plusieurs mondes sur la piste d'une menace qui pèse sur la République. Entre loyauté envers leurs généraux Jedi et attachement aux Mandaloriens, ils doivent choisir leur camp."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2008"
+      },
+      "chrono": 62,
+      "notes": "Légendes · 20 av. BY · Republic Commando, tome 3"
+    },
+    {
+      "list_id": "b_iesm1rz7",
+      "original_language": "en",
+      "titles": {
+        "en": "Dark Disciple",
+        "fr": "Sombre Apprenti"
+      },
+      "synopsis": {
+        "en": "The Jedi Council wants Count Dooku dead and gives the mission to Quinlan Vos. To succeed he must team up with Asajj Ventress, Dooku's former assassin turned bounty hunter, in a tense and distrustful partnership.",
+        "fr": "Le Conseil Jedi veut la mort du comte Dooku et confie la mission à Quinlan Vos. Pour y parvenir, il doit s'allier à Asajj Ventress, ancienne tueuse de Dooku devenue chasseuse de primes, une collaboration pleine de méfiance et de tensions."
+      },
+      "authors": [
+        "Christie Golden"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2017"
+      },
+      "chrono": 63,
+      "notes": "Canon · 20 av. BY"
+    },
+    {
+      "list_id": "b_2lpq0u47",
+      "original_language": "en",
+      "titles": {
+        "en": "Chaos Rising",
+        "fr": "Chaos croissant"
+      },
+      "synopsis": {
+        "en": "In the Chiss Ascendancy, an unknown enemy strikes the capital Csilla. The young Thrawn receives his first command and probes deep into the Chaos, a vast stretch of space, where his mission proves less simple than it seems.",
+        "fr": "Dans l'Ascendance chiss, une attaque venue d'un ennemi inconnu frappe la capitale Csilla. Le jeune Thrawn reçoit son premier commandement et s'enfonce dans le Chaos, vaste région de l'espace, où sa mission se révèle moins simple qu'il n'y paraît."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2020",
+        "fr": "2021"
+      },
+      "chrono": 64,
+      "notes": "Canon · 20 av. BY · Thrawn - L'Ascendance, tome 1"
+    },
+    {
+      "list_id": "b_1crp2sh7",
+      "original_language": "en",
+      "titles": {
+        "en": "Greater Good",
+        "fr": "Bien commun"
+      },
+      "synopsis": {
+        "en": "A few months after his first victory, Thrawn remains in the spotlight of the Chiss Ascendancy. But the real threat is unresolved: a loose network of plotters, inside and outside House Mitth, is working to bring him down.",
+        "fr": "Quelques mois après ses premiers succès, Thrawn reste sous les projecteurs de l'Ascendance chiss. Mais la vraie menace n'est pas résolue : un réseau de comploteurs, de l'intérieur comme de l'extérieur de la maison Mitth, cherche à l'abattre."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2022"
+      },
+      "chrono": 65,
+      "notes": "Canon · 20 av. BY · Thrawn - L'Ascendance, tome 2"
+    },
+    {
+      "list_id": "b_r8rjxw6n",
+      "original_language": "en",
+      "titles": {
+        "en": "Revenge of the Sith",
+        "fr": "Épisode III : La Revanche des Sith"
+      },
+      "synopsis": {
+        "en": "In the last weeks of the Clone Wars, the Republic is faltering. Obi-Wan Kenobi, Anakin Skywalker and Chancellor Palpatine are at the heart of a crisis that will decide the fate of the Jedi Order. An adaptation of the film, enriched with the characters' thoughts.",
+        "fr": "Dans les dernières semaines de la Guerre des clones, la République vacille. Obi-Wan Kenobi, Anakin Skywalker et le chancelier Palpatine se retrouvent au cœur d'une crise où se joue le destin de l'Ordre Jedi. Adaptation du film, enrichie des pensées des personnages."
+      },
+      "authors": [
+        "Matthew Stover"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2005"
+      },
+      "chrono": 66,
+      "notes": "Légendes · 19 av. BY"
+    },
+    {
+      "list_id": "b_0xewillf",
+      "original_language": "en",
+      "titles": {
+        "en": "Labyrinth of Evil",
+        "fr": "Le Labyrinthe du mal"
+      },
+      "synopsis": {
+        "en": "In the last month of the Clone Wars, Obi-Wan Kenobi and Anakin Skywalker chase Count Dooku and the Sith threat across the galaxy without catching up. Meanwhile General Grievous prepares a bold strike against Coruscant.",
+        "fr": "Dans le dernier mois de la Guerre des clones, Obi-Wan Kenobi et Anakin Skywalker traquent Dooku et la menace Sith à travers la galaxie, sans réussir à les rattraper. Pendant ce temps, le général Grievous prépare un coup d'éclat contre Coruscant."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2007"
+      },
+      "chrono": 67,
+      "notes": "Légendes · 19 av. BY"
+    },
+    {
+      "list_id": "b_vorht7n0",
+      "original_language": "en",
+      "titles": {
+        "en": "Dark Lord: The Rise of Darth Vader",
+        "fr": "Dark Lord : L'Ascension de Dark Vador"
+      },
+      "synopsis": {
+        "en": "The last hours of the Clone Wars, just before Order 66, then the first days of the Empire. Darth Vader, the Emperor's enforcer, hunts surviving Jedi while adjusting to his armor and his new existence.",
+        "fr": "Les dernières heures de la Guerre des clones, juste avant l'Ordre 66, puis les premiers temps de l'Empire. Dark Vador, bras armé de l'Empereur, traque les Jedi survivants tout en s'habituant à son armure et à sa nouvelle condition."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2007"
+      },
+      "chrono": 68,
+      "notes": "Légendes · 19 av. BY"
+    },
+    {
+      "list_id": "b_3miv0twu",
+      "original_language": "en",
+      "titles": {
+        "en": "Order 66",
+        "fr": "Ordre 66"
+      },
+      "synopsis": {
+        "en": "Just as Kal Skirata's plans for his adopted clone sons seem to come together, Palpatine issues Order 66. The commandos of Omega and Delta squads must decide whether to obey or stay loyal to the Jedi they served.",
+        "fr": "Alors que les plans de Kal Skirata pour l'avenir de ses fils adoptifs clones semblent aboutir, Palpatine lance l'Ordre 66. Les commandos des escouades Omega et Delta doivent décider s'ils obéissent ou restent fidèles aux Jedi qu'ils ont servis."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2010"
+      },
+      "chrono": 69,
+      "notes": "Légendes · 19 av. BY · Republic Commando, tome 4"
+    },
+    {
+      "list_id": "b_ig2s5t69",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi Twilight",
+        "fr": "Crépuscule Jedi"
+      },
+      "synopsis": {
+        "en": "Three months after the Republic's fall, surviving Jedi Knight Jax Pavan hides in the depths of Coruscant, now Imperial Center. He lives as a private investigator with droid I-5YQ and reporter Den Dhur, evading those who hunt Jedi.",
+        "fr": "Trois mois après la chute de la République, Jax Pavan, Chevalier Jedi survivant, se cache dans les bas-fonds de Coruscant, devenue Centre impérial. Il y vit comme détective privé avec le droïde I-5YQ et le journaliste Den Dhur, tout en fuyant les chasseurs de Jedi."
+      },
+      "authors": [
+        "Michael Reaves"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2012"
+      },
+      "chrono": 70,
+      "notes": "Légendes · 19 av. BY · Les Nuits de Coruscant, tome 1"
+    },
+    {
+      "list_id": "b_9kwzkgim",
+      "original_language": "en",
+      "titles": {
+        "en": "Street of Shadows",
+        "fr": "Rue des ombres"
+      },
+      "synopsis": {
+        "en": "Jax Pavan, a surviving Jedi hiding on Coruscant, makes a living as a private investigator. A woman named Deejah hires him to find who killed her lover, an artist murdered hours after unveiling a light sculpture resembling lightsaber effects.",
+        "fr": "Jax Pavan, Jedi survivant caché sur Coruscant, vit d'enquêtes privées. Une femme, Deejah, l'engage pour retrouver le meurtrier de son amant, un artiste tué peu après avoir dévoilé une sculpture de lumière évoquant des sabres laser."
+      },
+      "authors": [
+        "Michael Reaves"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2012"
+      },
+      "chrono": 71,
+      "notes": "Légendes · 19 av. BY · Les Nuits de Coruscant, tome 2"
+    },
+    {
+      "list_id": "b_6qnjtalq",
+      "original_language": "en",
+      "titles": {
+        "en": "Kenobi",
+        "fr": "Kenobi"
+      },
+      "synopsis": {
+        "en": "Obi-Wan Kenobi, now going by Ben, has gone into exile on Tatooine to watch over young Luke. He tries to stay unnoticed, but his life crosses that of storekeeper Annileen Calwell and the settlers of a harsh, lawless frontier world.",
+        "fr": "Obi-Wan Kenobi, devenu Ben, s'est exilé sur Tatooine pour veiller sur le jeune Luke. Il s'efforce d'y passer inaperçu, mais sa vie croise celle d'une commerçante, Annileen Calwell, et des colons d'un monde rude où la loi est faible."
+      },
+      "authors": [
+        "John Jackson Miller"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2015"
+      },
+      "chrono": 72,
+      "notes": "Légendes · 19 av. BY"
+    },
+    {
+      "list_id": "b_nx5syvkx",
+      "original_language": "en",
+      "titles": {
+        "en": "Lesser Evil",
+        "fr": "Moindre Mal"
+      },
+      "synopsis": {
+        "en": "In the Chiss Ascendancy, leadership is splintering and the nation drifts toward civil war. Thrawn and the Expansionary Defense Fleet discover that the enemy is targeting the bonds between the Nine Ruling Families and the Forty Great Houses.",
+        "fr": "Dans l'Ascendance chiss, les dirigeants se divisent et le pays glisse vers la guerre civile. Thrawn et la Flotte de défense expansionniste découvrent que l'ennemi cible les liens entre les Neuf familles dirigeantes et les Quarante grandes maisons."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2023"
+      },
+      "chrono": 73,
+      "notes": "Canon · 19 av. BY · Thrawn - L'Ascendance, tome 3"
+    },
+    {
+      "list_id": "b_8dugtoly",
+      "original_language": "en",
+      "titles": {
+        "en": "The Mask of Fear",
+        "fr": "Le Masque de la peur"
+      },
+      "synopsis": {
+        "en": "During the Empire's first year, Mon Mothma, Bail Organa and Saw Gerrera watch Palpatine's tyranny take hold. Each looks for a way to resist in a political story that plants the earliest seeds of the future Rebellion.",
+        "fr": "Lors de la première année de l'Empire, Mon Mothma, Bail Organa et Saw Gerrera voient s'installer la tyrannie de Palpatine. Chacun, à sa façon, cherche comment résister, dans un récit politique qui pose les premières graines de la future rébellion."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2025"
+      },
+      "chrono": 74,
+      "notes": "Canon · 19 av. BY · Le Règne de l'Empire, tome 1"
+    },
+    {
+      "list_id": "b_ipgvjbzl",
+      "original_language": "en",
+      "titles": {
+        "en": "Master of Evil",
+        "fr": "Maître du mal"
+      },
+      "synopsis": {
+        "en": "Newly forged Darth Vader searches for the secrets of life and death while the Emperor watches closely. Colonel Halland Goth of the Royal Guard is assigned to accompany him and report on him during an investigation in the Diso system.",
+        "fr": "Dark Vador, tout juste forgé, cherche les secrets de la vie et de la mort tandis que l'Empereur l'observe. Le colonel Halland Goth, de la Garde royale, est chargé de l'accompagner et de faire un rapport sur lui, lors d'une enquête dans le système Diso."
+      },
+      "authors": [
+        "Adam Christopher"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2026"
+      },
+      "chrono": 75,
+      "notes": "Canon · 19 av. BY"
+    },
+    {
+      "list_id": "b_a1a9er03",
+      "original_language": "en",
+      "titles": {
+        "en": "Patterns of Force",
+        "fr": "Modèles de Force"
+      },
+      "synopsis": {
+        "en": "Jax Pavan, a surviving Jedi hiding on Coruscant, helps the police investigate the murder of a Toydarian spice dealer. The case ties back to his late father, while the Empire's Inquisitors close in.",
+        "fr": "Jax Pavan, Jedi survivant caché sur Coruscant, aide la police à enquêter sur le meurtre d'un trafiquant d'épice toydarien. L'affaire le relie à son père disparu, tandis que les Inquisiteurs de l'Empire se rapprochent."
+      },
+      "authors": [
+        "Michael Reaves"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2012"
+      },
+      "chrono": 76,
+      "notes": "Légendes · 18 av. BY · Les Nuits de Coruscant, tome 3"
+    },
+    {
+      "list_id": "b_6mc858at",
+      "original_language": "en",
+      "titles": {
+        "en": "501st",
+        "fr": "La 501e"
+      },
+      "synopsis": {
+        "en": "After the Republic's fall, former clone commandos serve the Empire in Darth Vader's 501st Legion, hunting fugitive Jedi and clone deserters. Darman, separated from his son, is drawn in, while other old comrades have joined Kal Skirata.",
+        "fr": "Après la chute de la République, les anciens clones commandos servent l'Empire au sein de la 501e légion de Dark Vador, qui traque Jedi en fuite et clones déserteurs. Darman, séparé de son fils, est pris dans cette machine, tandis que d'autres ont rejoint Kal Skirata."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2011"
+      },
+      "chrono": 77,
+      "notes": "Légendes · 18 av. BY · Commando impérial, tome 1"
+    },
+    {
+      "list_id": "b_h8kks2a7",
+      "original_language": "en",
+      "titles": {
+        "en": "The Last Jedi",
+        "fr": "Le Dernier Jedi"
+      },
+      "synopsis": {
+        "en": "Jax Pavan, the last free Jedi Knight on Coruscant, fights the dark side with his droid I-5 while dodging Darth Vader. When the local resistance leader is captured, he is pulled back into action for what may be a final mission.",
+        "fr": "Jax Pavan, ultime Chevalier Jedi libre de Coruscant, lutte contre le côté obscur avec son droïde I-5 tout en échappant à Dark Vador. Quand le chef de la résistance locale est capturé, il est ramené à l'action pour une dernière aventure."
+      },
+      "authors": [
+        "Michael Reaves",
+        "Maya Kaathryn Bohnhoff"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2014"
+      },
+      "chrono": 78,
+      "notes": "Légendes · 18 av. BY · Les Nuits de Coruscant, tome 4"
+    },
+    {
+      "list_id": "b_qktnomph",
+      "original_language": "en",
+      "titles": {
+        "en": "Ahsoka",
+        "fr": "Ahsoka"
+      },
+      "synopsis": {
+        "en": "After Order 66, former Padawan Ahsoka Tano hides on the farming moon of Raada under a false identity. When the Empire arrives and oppresses the farmers, she must choose between staying low and protecting her new friends.",
+        "fr": "Après l'Ordre 66, l'ancienne Padawan Ahsoka Tano vit cachée sur la lune agricole de Raada sous une fausse identité. Quand l'Empire s'installe et opprime les fermiers, elle doit choisir entre rester discrète et protéger ses nouveaux amis."
+      },
+      "authors": [
+        "E. K. Johnston"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2020"
+      },
+      "chrono": 79,
+      "notes": "Canon · 18 av. BY"
+    },
+    {
+      "list_id": "b_7hz39jse",
+      "original_language": "en",
+      "titles": {
+        "en": "Sanctuary",
+        "fr": "Sanctuaire"
+      },
+      "synopsis": {
+        "en": "In season two of The Bad Batch, Hunter, Wrecker, Tech and Omega help rebuild Pabu after a devastating wave. To fund the effort, the crew takes paid jobs arranged by Phee Goena.",
+        "fr": "Dans la saison 2 de Star Wars: The Bad Batch, Hunter, Wrecker, Tech et Omega aident à reconstruire Pabu après une vague dévastatrice. Pour financer cette reconstruction, l'équipe accepte des missions rémunérées auprès de Phee Goena."
+      },
+      "authors": [
+        "Lamar Giles"
+      ],
+      "releases": {
+        "en": "2025",
+        "fr": "2026"
+      },
+      "chrono": 80,
+      "notes": "Canon · 18 av. BY"
+    },
+    {
+      "list_id": "b_ak6up4v7",
+      "original_language": "en",
+      "titles": {
+        "en": "Tarkin",
+        "fr": "Tarkin"
+      },
+      "synopsis": {
+        "en": "Governor Wilhuff Tarkin moves through the circles of power in the young Empire. The novel also looks back on his harsh youth on Eriadu and the experiences that shaped his worldview, as a threat looms over Imperial ambitions.",
+        "fr": "Le gouverneur Wilhuff Tarkin évolue dans les cercles du pouvoir de l'Empire naissant. Le roman revient aussi sur sa jeunesse rude sur Eriadu et les épreuves qui ont forgé sa vision du monde, tandis qu'une menace pèse sur les ambitions impériales."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2016"
+      },
+      "chrono": 81,
+      "notes": "Canon · 14 av. BY"
+    },
+    {
+      "list_id": "b_q1d80yjo",
+      "original_language": "en",
+      "titles": {
+        "en": "Lords of the Sith",
+        "fr": "Les Seigneurs des Sith"
+      },
+      "synopsis": {
+        "en": "Darth Vader and Emperor Palpatine find themselves hunted by revolutionaries on Ryloth, the Twi'lek homeworld. The story explores the bond between master and apprentice, while Vader still has his loyalty to prove.",
+        "fr": "Dark Vador et l'empereur Palpatine se retrouvent traqués par des révolutionnaires sur Ryloth, la planète des Twi'leks. Le récit explore la relation entre le maître Sith et son apprenti, alors que Vador a encore à prouver sa loyauté."
+      },
+      "authors": [
+        "Paul S. Kemp"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2016"
+      },
+      "chrono": 82,
+      "notes": "Canon · 14 av. BY"
+    },
+    {
+      "list_id": "b_vnoc7xsl",
+      "original_language": "en",
+      "titles": {
+        "en": "Rebel Rising",
+        "fr": "Soulèvement rebelle"
+      },
+      "synopsis": {
+        "en": "When Jyn Erso is eight, the Empire takes her father. Taken in by rebel extremist Saw Gerrera, she grows up among his fighters, and the novel follows the thirteen years leading to the young woman we meet in Rogue One.",
+        "fr": "Quand Jyn Erso a huit ans, l'Empire lui prend son père. Recueillie par l'extrémiste rebelle Saw Gerrera, elle grandit parmi ses soldats, et le roman suit treize ans de sa vie, jusqu'à la jeune femme que l'on découvre dans Rogue One."
+      },
+      "authors": [
+        "Beth Revis"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2018"
+      },
+      "chrono": 83,
+      "notes": "Canon · 13 av. BY"
+    },
+    {
+      "list_id": "b_peaauvrx",
+      "original_language": "en",
+      "titles": {
+        "en": "Most Wanted",
+        "fr": "Morts ou vifs"
+      },
+      "synopsis": {
+        "en": "On Corellia, street kids Han and Qi'ra work for Lady Proxima and dream of something better. When a job for the gang goes wrong, they run, pursued by pirates, a droid crime syndicate and the Empire.",
+        "fr": "Sur Corellia, Han et Qi'ra, deux jeunes des rues qui travaillent pour Lady Proxima, rêvent d'une vie meilleure. Un job pour la bande tourne mal et les voilà en fuite, poursuivis par des pirates, un syndicat de droïdes et l'Empire."
+      },
+      "authors": [
+        "Rae Carson"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2019"
+      },
+      "chrono": 84,
+      "notes": "Canon · 13 av. BY"
+    },
+    {
+      "list_id": "b_fukrmyeu",
+      "original_language": "en",
+      "titles": {
+        "en": "Solo: A Star Wars Story",
+        "fr": "Solo: A Star Wars Story"
+      },
+      "synopsis": {
+        "en": "Novelization of the film: young Han Solo, from the slums of Corellia, joins Tobias Beckett's crew of pirates for a risky heist. He meets Chewbacca and crosses paths again with Qi'ra, in a galaxy run by organized crime.",
+        "fr": "Adaptation du film : le jeune Han Solo, issu des bas-fonds de Corellia, rejoint un équipage de pirates dirigé par Tobias Beckett pour un braquage risqué. Il y rencontre Chewbacca et retrouve Qi'ra, tandis que le crime organisé impose sa loi."
+      },
+      "authors": [
+        "Mur Lafferty"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2019"
+      },
+      "chrono": 85,
+      "notes": "Canon · 13 à 10 av. BY"
+    },
+    {
+      "list_id": "b_phsj8k6c",
+      "original_language": "en",
+      "titles": {
+        "en": "Thrawn",
+        "fr": "Thrawn"
+      },
+      "synopsis": {
+        "en": "After the Clone Wars, Thrawn, an exiled Chiss officer, is recruited by the Empire. Eli Vanto, a young cadet from Wild Space, becomes his translator and aide, while Arihnda Pryce climbs the political ladder on her homeworld, Lothal.",
+        "fr": "Après la Guerre des clones, Thrawn, officier chiss exilé, est recruté par l'Empire. Eli Vanto, jeune cadet des Régions inconnues, devient son interprète, tandis qu'Arihnda Pryce gravit les échelons politiques de sa planète natale, Lothal."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2018"
+      },
+      "chrono": 86,
+      "notes": "Canon · 12 av. BY · Thrawn, tome 1"
+    },
+    {
+      "list_id": "b_vvhke1tb",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi: Battle Scars",
+        "fr": "Jedi: Battle Scars"
+      },
+      "synopsis": {
+        "en": "Cal Kestis and the Mantis crew meet a stormtrooper deserter who wants a fresh start. In exchange for their help, she offers word of a tool useful against the Empire, but chasing it puts them on the path of the Inquisitor known as the Fifth Brother.",
+        "fr": "Cal Kestis et l'équipage du Mantis croisent une stormtrooper déserteuse qui veut refaire sa vie. En échange de leur aide, elle offre une information sur une arme contre l'Empire, mais leur quête les met sur la route du Cinquième Frère, Inquisiteur."
+      },
+      "authors": [
+        "Sam Maggs"
+      ],
+      "releases": {
+        "en": "2023",
+        "fr": "2024"
+      },
+      "chrono": 87,
+      "notes": "Canon · 12 av. BY"
+    },
+    {
+      "list_id": "b_t6q15vnz",
+      "original_language": "en",
+      "titles": {
+        "en": "A New Dawn",
+        "fr": "Une nouvelle aube"
+      },
+      "synopsis": {
+        "en": "On the Outer Rim mining world of Gorse, Kanan Jarrus, a former Padawan hiding his past, meets Hera Syndulla, a spy for the nascent rebellion. Each has reasons to be there, and they uncover an Imperial scheme tied to the planet's mining.",
+        "fr": "Sur Gorse, monde minier de l'Outer Rim, Kanan Jarrus, ancien Padawan qui cache son passé, croise Hera Syndulla, espionne de la rébellion naissante. Chacun a ses raisons d'être là, et ils découvrent un plan impérial lié à l'exploitation de la planète."
+      },
+      "authors": [
+        "John Jackson Miller"
+      ],
+      "releases": {
+        "en": "2014",
+        "fr": "2017"
+      },
+      "chrono": 88,
+      "notes": "Canon · 11 av. BY"
+    },
+    {
+      "list_id": "b_kh7wscpy",
+      "original_language": "en",
+      "titles": {
+        "en": "Lost Stars",
+        "fr": "Étoiles perdues"
+      },
+      "synopsis": {
+        "en": "On Jelucan, villager Ciena Ree and aristocrat's son Thane Kyrell share a love of flying and dream of entering the Imperial Academy. Their bond will span the years of the galactic civil war, as events draw them onto different paths.",
+        "fr": "Sur Jelucan, Ciena Ree, jeune villageoise, et Thane Kyrell, fils d'aristocrate, partagent la passion du vol et le rêve d'entrer à l'Académie impériale. Leur amitié et leur amour vont traverser les années de la guerre civile galactique, à travers les deux camps."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2015"
+      },
+      "chrono": 89,
+      "notes": "Canon · 11 av. BY à 5 ap. BY"
+    },
+    {
+      "list_id": "b_uk7hd4df",
+      "original_language": "en",
+      "titles": {
+        "en": "The Paradise Snare",
+        "fr": "Le Coup du paradis"
+      },
+      "synopsis": {
+        "en": "Young Han Solo, a Corellian orphan exploited by the cruel Garris Shrike, manages to escape. His flight leads him to Ylesia, where pilgrims are exploited by the Hutts, and where he meets Bria Tharen.",
+        "fr": "Han Solo, jeune orphelin de Corellia exploité par le cruel Garris Shrike, parvient à s'échapper. Sa fuite le mène sur Ylesia, où des pèlerins sont exploités par les Hutts, et où il rencontre Bria Tharen."
+      },
+      "authors": [
+        "Ann C. Crispin"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "2000"
+      },
+      "chrono": 90,
+      "notes": "Légendes · 10 av. BY · La Trilogie Yan Solo, tome 1"
+    },
+    {
+      "list_id": "b_2ar43a6b",
+      "original_language": "en",
+      "titles": {
+        "en": "The Hutt Gambit",
+        "fr": "Le Gambit du Hutt"
+      },
+      "synopsis": {
+        "en": "Han Solo leaves the Imperial Navy and, with Chewbacca at his side, offers his smuggling services to crime lords Jiliac and Jabba the Hutt. The two friends are caught between the Empire and their outlaw allies.",
+        "fr": "Han Solo quitte la marine impériale et, avec Chewbacca à ses côtés, propose ses services de contrebandier aux seigneurs du crime Jiliac et Jabba le Hutt. Les deux amis se retrouvent pris entre l'Empire et leurs alliés hors-la-loi."
+      },
+      "authors": [
+        "Ann C. Crispin"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "2000"
+      },
+      "chrono": 91,
+      "notes": "Légendes · 8 à 7 av. BY · La Trilogie Yan Solo, tome 2"
+    },
+    {
+      "list_id": "b_dgla2kbb",
+      "original_language": "en",
+      "titles": {
+        "en": "Rebel Dawn",
+        "fr": "L'Aube de la rébellion"
+      },
+      "synopsis": {
+        "en": "Han Solo and Chewbacca, rising smugglers, are caught by the past when Bria Tharen, a former flame now leading an insurgent group, offers a fortune for a job on Ylesia. The story leads toward his meeting with Luke and Obi-Wan.",
+        "fr": "Han Solo et Chewbacca, contrebandiers en pleine ascension, sont rattrapés par le passé quand Bria Tharen, ancienne flamme devenue chef d'un groupe insurgé, leur propose une fortune pour un coup sur Ylesia. Le récit mène vers la rencontre avec Luke et Obi-Wan."
+      },
+      "authors": [
+        "Ann C. Crispin"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2000"
+      },
+      "chrono": 92,
+      "notes": "Légendes · 7 à 1 av. BY · La Trilogie Yan Solo, tome 3"
+    },
+    {
+      "list_id": "b_o2zqylq2",
+      "original_language": "en",
+      "titles": {
+        "en": "The Force Unleashed",
+        "fr": "Le Pouvoir de la Force"
+      },
+      "synopsis": {
+        "en": "After the fall of the Republic, Darth Vader secretly trains a young apprentice, Starkiller, to hunt down the last Jedi across the galaxy. His missions take him from world to world, without the Emperor knowing he exists.",
+        "fr": "Après la chute de la République, Dark Vador forme en secret un jeune apprenti, Starkiller, chargé de traquer les derniers Jedi à travers la galaxie. Ses missions le conduisent d'un monde à l'autre, sans que l'Empereur soit au courant de son existence."
+      },
+      "authors": [
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2009"
+      },
+      "chrono": 93,
+      "notes": "Légendes · 3 av. BY"
+    },
+    {
+      "list_id": "b_vw1577i0",
+      "original_language": "en",
+      "titles": {
+        "en": "Leia: Princess of Alderaan",
+        "fr": "Leia : Princesse d'Alderaan"
+      },
+      "synopsis": {
+        "en": "At sixteen, Princess Leia of Alderaan must complete trials to become heir to the throne. She also sets out on her first relief mission, and her first steps alongside allies like Mon Mothma open her eyes to the reality of the Empire.",
+        "fr": "À seize ans, la princesse Leia d'Alderaan doit subir des épreuves pour devenir héritière du trône. Elle part aussi pour sa première mission humanitaire, et ses premiers pas aux côtés d'alliés comme Mon Mothma l'ouvrent à la réalité de l'Empire."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2021"
+      },
+      "chrono": 94,
+      "notes": "Canon · 3 av. BY"
+    },
+    {
+      "list_id": "b_pi6q7f1x",
+      "original_language": "en",
+      "titles": {
+        "en": "Alliances",
+        "fr": "Alliances"
+      },
+      "synopsis": {
+        "en": "Grand Admiral Thrawn and Darth Vader must join forces against a threat to the Empire. A second thread, set during the Clone Wars, shows Thrawn and Anakin Skywalker cooperating when Padme Amidala goes missing.",
+        "fr": "Le grand amiral Thrawn et Dark Vador doivent s'unir contre une menace pour l'Empire. Un second fil, pendant la Guerre des clones, raconte comment Thrawn et Anakin Skywalker coopèrent quand Padmé Amidala disparaît."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2019"
+      },
+      "chrono": 95,
+      "notes": "Canon · 2 av. BY · Thrawn, tome 2"
+    },
+    {
+      "list_id": "b_crciohjk",
+      "original_language": "en",
+      "titles": {
+        "en": "Han Solo at Stars' End",
+        "fr": "Yan Solo au bagne des étoiles"
+      },
+      "synopsis": {
+        "en": "Han Solo and Chewbacca search for a rogue shipbuilder who can fix the Millennium Falcon. The quest leads them to Stars' End, a desolate asteroid prison run by the Authority, and to enemies bent on destroying them.",
+        "fr": "Han Solo et Chewbacca cherchent un constructeur de vaisseaux hors-la-loi capable de remettre le Faucon Millenium en état. Leur quête les mène à Stars' End, astéroïde-prison de l'Autorité, face à des ennemis qui veulent leur perte."
+      },
+      "authors": [
+        "Brian C. Daley"
+      ],
+      "releases": {
+        "en": "1979",
+        "fr": "2005"
+      },
+      "chrono": 96,
+      "notes": "Légendes · 1 av. BY · Les Aventures de Yan Solo, tome 1"
+    },
+    {
+      "list_id": "b_z5socidz",
+      "original_language": "en",
+      "titles": {
+        "en": "Han Solo's Revenge",
+        "fr": "La Revanche de Yan Solo"
+      },
+      "synopsis": {
+        "en": "Han Solo and Chewbacca take a 10,000-credit job in the Corporate Sector, then discover it involves transporting slaves. They refuse, and find themselves caught up with the Authority while hunting whoever set them up.",
+        "fr": "Han Solo et Chewbacca acceptent un contrat de 10 000 crédits dans le Secteur corporatif, avant de comprendre qu'il s'agit de transporter des esclaves. Ils refusent et se retrouvent pris dans les affaires de l'Autorité, tout en voulant retrouver celui qui les a piégés."
+      },
+      "authors": [
+        "Brian C. Daley"
+      ],
+      "releases": {
+        "en": "1979",
+        "fr": "2005"
+      },
+      "chrono": 97,
+      "notes": "Légendes · 1 av. BY · Les Aventures de Yan Solo, tome 2"
+    },
+    {
+      "list_id": "b_7lqbuold",
+      "original_language": "en",
+      "titles": {
+        "en": "Han Solo and the Lost Legacy",
+        "fr": "Yan Solo et le Trésor de Xim"
+      },
+      "synopsis": {
+        "en": "Short on cash, Han Solo and Chewbacca go after the lost treasure of the warlord Xim the Despot, whose ship vanished on its way to his vaults. Their lead takes them to a remote world where they meet the crew's descendants.",
+        "fr": "À court d'argent, Han Solo et Chewbacca partent à la recherche du trésor perdu du despote Xim, dont le vaisseau a disparu sur la route de ses coffres. Leur piste les mène vers un monde reculé où ils rencontrent des descendants de l'équipage."
+      },
+      "authors": [
+        "Brian C. Daley"
+      ],
+      "releases": {
+        "en": "1980",
+        "fr": "2005"
+      },
+      "chrono": 98,
+      "notes": "Légendes · 1 av. BY · Les Aventures de Yan Solo, tome 3"
+    },
+    {
+      "list_id": "b_67g5ni70",
+      "original_language": "en",
+      "titles": {
+        "en": "Death Troopers",
+        "fr": "Death Troopers"
+      },
+      "synopsis": {
+        "en": "The Imperial prison barge Purge breaks down in a remote region of space. Prisoners, a guard and a doctor see their only hope in a derelict Star Destroyer nearby, where a team goes to scavenge parts.",
+        "fr": "La barge-prison impériale Purge tombe en panne dans une région reculée de l'espace. Les prisonniers, un garde et un médecin n'ont d'espoir que dans un destroyer stellaire à la dérive tout proche, dont une équipe part récupérer des pièces."
+      },
+      "authors": [
+        "Joe Schreiber"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2016"
+      },
+      "chrono": 99,
+      "notes": "Légendes · 1 av. BY"
+    },
+    {
+      "list_id": "b_ye5ni0kq",
+      "original_language": "en",
+      "titles": {
+        "en": "The Force Unleashed II",
+        "fr": "Le Pouvoir de la Force II"
+      },
+      "synopsis": {
+        "en": "The first story left the galaxy on the brink of civil war, and Vader and the Emperor already have another plan in motion. Starkiller resurfaces in an unexpected form and sets out to find Juno Eclipse, the pilot who matters to him.",
+        "fr": "Le premier volet a laissé la galaxie au bord de la guerre civile, et Vador et l'Empereur ont déjà un autre plan en marche. Starkiller reparaît, sous une forme inattendue, et part à la recherche de Juno Eclipse, la pilote qui compte pour lui."
+      },
+      "authors": [
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2011"
+      },
+      "chrono": 100,
+      "notes": "Légendes · 1 av. BY"
+    },
+    {
+      "list_id": "b_5x5i19qk",
+      "original_language": "en",
+      "titles": {
+        "en": "Rogue One",
+        "fr": "Rogue One: A Star Wars Story"
+      },
+      "synopsis": {
+        "en": "Novelization of the film: Jyn Erso, held by the Empire, is recruited by the Rebellion for a mission. With Cassian Andor, she sets out after the plans of a fearsome weapon the Empire is close to finishing.",
+        "fr": "Adaptation du film : Jyn Erso, détenue par l'Empire, est recrutée par la Rébellion pour une mission. Aux côtés de Cassian Andor, elle part sur la piste des plans d'une arme redoutable que l'Empire est en train de terminer."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2017"
+      },
+      "chrono": 101,
+      "notes": "Canon · 1 av. BY"
+    },
+    {
+      "list_id": "b_t460yrru",
+      "original_language": "en",
+      "titles": {
+        "en": "Treason",
+        "fr": "Trahison"
+      },
+      "synopsis": {
+        "en": "Thrawn faces a choice between duty to the Chiss Ascendancy and loyalty to the Empire. His TIE Defender program is sidelined in favor of Krennic's secret Death Star project, and his standing in the Imperial hierarchy is shaky.",
+        "fr": "Thrawn doit choisir entre son devoir envers l'Ascendance chiss et sa loyauté envers l'Empire. Son programme de chasseurs TIE Defender est mis de côté au profit du projet secret d'Étoile noire de Krennic, et sa place dans la hiérarchie vacille."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2020"
+      },
+      "chrono": 102,
+      "notes": "Canon · 1 av. BY · Thrawn, tome 3"
+    },
+    {
+      "list_id": "b_twb7lzby",
+      "original_language": "en",
+      "titles": {
+        "en": "Star Wars: From the Adventures of Luke Skywalker",
+        "fr": "Épisode IV : Un nouvel espoir"
+      },
+      "synopsis": {
+        "en": "Published before the film's release, this tells the adventures of Luke Skywalker, a young Tatooine farmer drawn into the Rebel Alliance's fight against the Empire. He meets Obi-Wan Kenobi, Han Solo and Princess Leia.",
+        "fr": "Roman publié avant la sortie du film, il raconte les aventures de Luke Skywalker, jeune fermier de Tatooine entraîné dans la lutte de l'Alliance rebelle contre l'Empire. Il rencontre Obi-Wan Kenobi, Han Solo et la princesse Leia."
+      },
+      "authors": [
+        "George Lucas",
+        "Alan Dean Foster"
+      ],
+      "releases": {
+        "en": "1976",
+        "fr": "1977"
+      },
+      "chrono": 103,
+      "notes": "Légendes · 0 BY"
+    },
+    {
+      "list_id": "b_1rk5s5zx",
+      "original_language": "en",
+      "titles": {
+        "en": "Death Star",
+        "fr": "L'Étoile noire"
+      },
+      "synopsis": {
+        "en": "An ensemble novel following the Death Star's construction over its last three years, up to the Battle of Yavin. Workers, officers, pilots and guards, including Tarkin and Vader, see their fates cross around the station.",
+        "fr": "Roman choral qui suit la construction de l'Étoile noire sur trois ans, jusqu'à la bataille de Yavin. Ouvriers, officiers, pilotes et gardes, dont Tarkin et Vador, croisent leurs destins autour de la station."
+      },
+      "authors": [
+        "Michael Reaves",
+        "Steve Perry"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2008"
+      },
+      "chrono": 104,
+      "notes": "Légendes · 0 BY"
+    },
+    {
+      "list_id": "b_3bx1t6ci",
+      "original_language": "en",
+      "titles": {
+        "en": "Allegiance",
+        "fr": "Allégeance"
+      },
+      "synopsis": {
+        "en": "Just after the Battle of Yavin, a group of stormtroopers led by Daric LaRone is confronted with an atrocity committed by Imperial security. Their paths cross those of Han, Leia and their friends in a story told on three converging threads.",
+        "fr": "Juste après la bataille de Yavin, un groupe de stormtroopers, mené par Daric LaRone, est confronté à une atrocité commise par les services de sécurité impériaux. Leurs routes croisent celles de Han, Leia et de leurs amis, dans un récit en trois fils."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2007"
+      },
+      "chrono": 105,
+      "notes": "Légendes · 0 BY"
+    },
+    {
+      "list_id": "b_3ll0phxw",
+      "original_language": "en",
+      "titles": {
+        "en": "Choices of One",
+        "fr": "Choix décisifs"
+      },
+      "synopsis": {
+        "en": "Eight months after Yavin, the Rebellion needs a new base. Governor Ferrouz of the Candoras Sector offers sanctuary in return for protection from alien warlord Nuso Esva, and Luke, Leia, Han and Chewbacca are sent to assess the deal.",
+        "fr": "Huit mois après Yavin, l'Alliance cherche une nouvelle base. Le gouverneur Ferrouz, du secteur de Candoras, offre un refuge contre une protection face au seigneur de guerre Nuso Esva, et Luke, Leia, Han et Chewbacca vont évaluer l'accord."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2012"
+      },
+      "chrono": 106,
+      "notes": "Légendes · 0 BY"
+    },
+    {
+      "list_id": "b_ck160n0i",
+      "original_language": "en",
+      "titles": {
+        "en": "Scoundrels",
+        "fr": "Vauriens"
+      },
+      "synopsis": {
+        "en": "Between A New Hope and The Empire Strikes Back, Han Solo, still in debt to Jabba, takes a job emptying the vault of a Black Sun lieutenant. With Chewbacca, Lando Calrissian and a crew of hand-picked thieves, he plans a heist everyone calls impossible.",
+        "fr": "Entre Un nouvel espoir et L'Empire contre-attaque, Han Solo, toujours endetté auprès de Jabba, accepte de vider le coffre-fort d'un lieutenant de Black Sun. Avec Chewbacca, Lando Calrissian et une équipe de voleurs triés sur le volet, il monte un braquage réputé impossible."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2014"
+      },
+      "chrono": 107,
+      "notes": "Légendes · 0 BY"
+    },
+    {
+      "list_id": "b_7rz02tn8",
+      "original_language": "en",
+      "titles": {
+        "en": "Heir to the Jedi",
+        "fr": "L'Héritier des Jedi"
+      },
+      "synopsis": {
+        "en": "Soon after the Death Star's destruction, Luke Skywalker, still new to the Force, is sent by the Rebel Alliance with R2-D2 and agent Nakari Kyl to pull a Givin cryptographer out of Imperial custody. The mission takes him much farther than planned.",
+        "fr": "Peu après la destruction de l'Étoile Noire, Luke Skywalker, encore novice dans la Force, est envoyé par l'Alliance rebelle avec R2-D2 et l'agente Nakari Kyl pour arracher une cryptographe givin aux mains de l'Empire. La mission le mènera bien plus loin que prévu."
+      },
+      "authors": [
+        "Kevin Hearne"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2017"
+      },
+      "chrono": 108,
+      "notes": "Canon · 0 BY"
+    },
+    {
+      "list_id": "b_w8zd9i2i",
+      "original_language": "en",
+      "titles": {
+        "en": "Inferno Squad",
+        "fr": "L'Escouade Inferno"
+      },
+      "synopsis": {
+        "en": "Weeks after Yavin, Admiral Garrick Versio forms Inferno Squad, an elite Imperial unit led by his daughter Iden, a TIE pilot. Its first mission is to infiltrate Saw Gerrera's partisans and destroy them from within.",
+        "fr": "Quelques semaines après Yavin, l'amiral Garrick Versio crée l'Escouade Inferno, une unité d'élite impériale menée par sa fille Iden, pilote de TIE. Sa première mission : s'infiltrer parmi les partisans de Saw Gerrera pour les détruire de l'intérieur."
+      },
+      "authors": [
+        "Christie Golden"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2019"
+      },
+      "chrono": 109,
+      "notes": "Canon · 0 BY · Battlefront, tome 2"
+    },
+    {
+      "list_id": "b_m2il2iy5",
+      "original_language": "en",
+      "titles": {
+        "en": "The Empire Strikes Back",
+        "fr": "Épisode V : L'Empire contre-attaque"
+      },
+      "synopsis": {
+        "en": "After the Rebels' defeat at Hoth, the heroes scatter: Luke Skywalker heads to Dagobah to continue his Jedi training while Han, Leia and their friends flee the Empire and Darth Vader. Novelization of the 1980 film.",
+        "fr": "Après leur défaite sur Hoth, les héros de l'Alliance rebelle se dispersent : Luke Skywalker part pour Dagobah achever sa formation de Jedi, tandis que Han, Leia et leurs amis fuient l'Empire et Dark Vador. Novélisation du film de 1980."
+      },
+      "authors": [
+        "Donald F. Glut"
+      ],
+      "releases": {
+        "en": "1980",
+        "fr": "1980"
+      },
+      "chrono": 110,
+      "notes": "Légendes · 3 ap. BY"
+    },
+    {
+      "list_id": "b_qn9p3404",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadows of the Empire",
+        "fr": "Les Ombres de l'Empire"
+      },
+      "synopsis": {
+        "en": "Between The Empire Strikes Back and Return of the Jedi, Leia, Chewbacca and Lando set out to find Han, frozen in carbonite and delivered to Jabba. Meanwhile Prince Xizor, head of Black Sun, vies with Darth Vader and targets Luke.",
+        "fr": "Entre L'Empire contre-attaque et Le Retour du Jedi, Leia, Chewbacca et Lando se lancent à la recherche de Han, livré à Jabba sous forme de bloc de carbonite. Dans l'ombre, le prince Xizor, chef de Black Sun, rivalise avec Dark Vador et menace Luke."
+      },
+      "authors": [
+        "Steve Perry"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1997"
+      },
+      "chrono": 111,
+      "notes": "Légendes · 3 ap. BY"
+    },
+    {
+      "list_id": "b_k3vlowrw",
+      "original_language": "en",
+      "titles": {
+        "en": "Twilight Company",
+        "fr": "Twilight Company"
+      },
+      "synopsis": {
+        "en": "Three years after Yavin, Twilight Company, a Rebel Alliance infantry unit, fights an inglorious war against the Empire. Soldier Namir Hazram, who fights more for his comrades than for the cause, crosses paths with a disgraced Imperial governor.",
+        "fr": "Trois ans après Yavin, la Twilight Company, unité d'infanterie de l'Alliance rebelle, mène une guerre sans gloire contre l'Empire. Namir Hazram, soldat qui se bat plus pour ses camarades que pour la cause, croise la route d'une gouverneure impériale tombée en disgrâce."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2018"
+      },
+      "chrono": 112,
+      "notes": "Canon · 3 ap. BY · Battlefront, tome 1"
+    },
+    {
+      "list_id": "b_lyd64sj4",
+      "original_language": "en",
+      "titles": {
+        "en": "Return of the Jedi",
+        "fr": "Épisode VI : Le Retour du Jedi"
+      },
+      "synopsis": {
+        "en": "Han Solo, frozen in carbonite, is in the hands of the gangster Jabba the Hutt. Luke, Leia and their allies devise a daring plan to free him before taking on the Empire, Darth Vader and the Emperor. Novelization of the 1983 film.",
+        "fr": "Han Solo, prisonnier dans la carbonite, a été livré au gangster Jabba le Hutt. Luke, Leia et leurs alliés montent un plan audacieux pour le délivrer avant d'affronter l'Empire, Dark Vador et l'Empereur. Novélisation du film de 1983."
+      },
+      "authors": [
+        "James Kahn"
+      ],
+      "releases": {
+        "en": "1983",
+        "fr": "1983"
+      },
+      "chrono": 113,
+      "notes": "Légendes · 4 ap. BY"
+    },
+    {
+      "list_id": "b_hsrslrab",
+      "original_language": "en",
+      "titles": {
+        "en": "The Mandalorian Armor",
+        "fr": "L'Armure mandalorienne"
+      },
+      "synopsis": {
+        "en": "Having blasted his way out of the Sarlacc pit, Boba Fett is badly hurt and his Mandalorian armor damaged. In the bounty hunter underworld, his old enemies realize he is vulnerable, and the coming war may be one he cannot survive.",
+        "fr": "Rescapé de la fosse du Sarlacc, Boba Fett est gravement blessé et son armure mandalorienne, endommagée. Dans le milieu des chasseurs de primes, ses ennemis de toujours comprennent qu'il est vulnérable, et la guerre qui s'annonce risque de lui être fatale."
+      },
+      "authors": [
+        "K. W. Jeter"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2000"
+      },
+      "chrono": 114,
+      "notes": "Légendes · 4 ap. BY · La Guerre des chasseurs de primes, tome 1"
+    },
+    {
+      "list_id": "b_h3uk7yjg",
+      "original_language": "en",
+      "titles": {
+        "en": "Slave Ship",
+        "fr": "Le Vaisseau Esclave"
+      },
+      "synopsis": {
+        "en": "To feed rumors of his death, Boba Fett abandons his ship and sets out to claim a huge bounty. Each step brings him closer to a trap far bigger than his hunt, in a galaxy full of enemies who want those rumors to come true.",
+        "fr": "Pour alimenter la rumeur de sa mort, Boba Fett abandonne son vaisseau et part réclamer une prime colossale. Chacun de ses pas le rapproche d'un piège bien plus vaste que sa seule traque, dans une galaxie pleine d'ennemis qui le veulent mort."
+      },
+      "authors": [
+        "K. W. Jeter"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2000"
+      },
+      "chrono": 115,
+      "notes": "Légendes · 4 ap. BY · La Guerre des chasseurs de primes, tome 2"
+    },
+    {
+      "list_id": "b_580w5a0t",
+      "original_language": "en",
+      "titles": {
+        "en": "Hard Merchandise",
+        "fr": "Une encombrante cargaison"
+      },
+      "synopsis": {
+        "en": "Boba Fett uncovers information that makes him a target for powerful enemies, and must protect a mysterious amnesiac young woman. He faces Bossk and Kuat of Kuat in this final volume, which alternates between past and present.",
+        "fr": "Boba Fett met la main sur des informations qui font de lui la cible d'ennemis puissants, et doit protéger une mystérieuse jeune femme amnésique. Il affronte Bossk et Kuat de Kuat dans ce dernier volet, qui alterne passé et présent."
+      },
+      "authors": [
+        "K. W. Jeter"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2000"
+      },
+      "chrono": 116,
+      "notes": "Légendes · 4 ap. BY · La Guerre des chasseurs de primes, tome 3"
+    },
+    {
+      "list_id": "b_t7ylvlgj",
+      "original_language": "en",
+      "titles": {
+        "en": "Aftermath",
+        "fr": "Riposte"
+      },
+      "synopsis": {
+        "en": "Just after Endor, on Akiva, Wedge Antilles is captured by Admiral Rae Sloane as Imperial leaders gather for a secret summit. Rebel pilot Norra Wexley, who came to find her son, pulls together a mismatched team to act.",
+        "fr": "Juste après Endor, sur Akiva, Wedge Antilles est capturé par l'amirale Rae Sloane tandis que les chefs impériaux y préparent un sommet secret. Norra Wexley, pilote rebelle venue retrouver son fils, rassemble une équipe hétéroclite pour agir."
+      },
+      "authors": [
+        "Chuck Wendig"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2016"
+      },
+      "chrono": 117,
+      "notes": "Canon · 4 ap. BY · Riposte, tome 1"
+    },
+    {
+      "list_id": "b_rr6c3gh6",
+      "original_language": "en",
+      "titles": {
+        "en": "Life Debt",
+        "fr": "Dette de vie"
+      },
+      "synopsis": {
+        "en": "Han Solo and Chewbacca set out to free Kashyyyk, the Wookiee homeworld, from Imperial rule. Meanwhile Norra Wexley and her crew hunt fleeing Imperial officers for the New Republic.",
+        "fr": "Han Solo et Chewbacca veulent libérer Kashyyyk, le monde natal des Wookiees, du joug de l'Empire. De leur côté, Norra Wexley et son équipe traquent pour la Nouvelle République les officiers impériaux en fuite."
+      },
+      "authors": [
+        "Chuck Wendig"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2018"
+      },
+      "chrono": 118,
+      "notes": "Canon · 4 ap. BY · Riposte, tome 2"
+    },
+    {
+      "list_id": "b_l1dp91vx",
+      "original_language": "en",
+      "titles": {
+        "en": "Alphabet Squadron",
+        "fr": "L'Escadron Alphabet"
+      },
+      "synopsis": {
+        "en": "After the Empire's fall, General Hera Syndulla assembles five mismatched pilots, including Yrica Quell, a former Imperial pilot turned defector, to hunt Shadow Wing, an Imperial TIE squadron. They operate from the aging Lodestar.",
+        "fr": "Après la chute de l'Empire, la générale Hera Syndulla réunit cinq pilotes disparates, dont Yrica Quell, ancienne pilote impériale ayant déserté, pour traquer Shadow Wing, une escadre de TIE impériaux. Ils opèrent depuis le vieux Lodestar."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2020"
+      },
+      "chrono": 119,
+      "notes": "Canon · 4 ap. BY · L'Escadron Alphabet, tome 1"
+    },
+    {
+      "list_id": "b_h6y6c3p0",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow Fall",
+        "fr": "Où l'ombre s'abat"
+      },
+      "synopsis": {
+        "en": "With the New Republic victorious, Alphabet Squadron is still hunting Shadow Wing, and the search is wearing them down. Yrica Quell teams up with intelligence agent Caern Adan and General Hera Syndulla on a risky trap for Shadow Wing, now led by Soran Keize.",
+        "fr": "Après la victoire de la Nouvelle République, l'Escadron Alphabet traque toujours l'Escadre de l'Ombre, ce qui l'épuise. Yrica Quell s'allie à Caern Adan, du renseignement, et à la générale Hera Syndulla pour tendre un piège risqué à l'ennemi, désormais mené par Soran Keize."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2020",
+        "fr": "2021"
+      },
+      "chrono": 120,
+      "notes": "Canon · 4 ap. BY · L'Escadron Alphabet, tome 2"
+    },
+    {
+      "list_id": "b_ek17apuj",
+      "original_language": "en",
+      "titles": {
+        "en": "The Princess and the Scoundrel",
+        "fr": "La Princesse et le Vaurien"
+      },
+      "synopsis": {
+        "en": "In the wake of Endor, Leia Organa and Han Solo marry and set off on a honeymoon aboard the luxury liner Halcyon, under public scrutiny. But the war against the Imperial remnants is far from over.",
+        "fr": "Au lendemain d'Endor, Leia Organa et Han Solo se marient avant de partir en lune de miel à bord du luxueux Halcyon, sous le regard du public. Mais la guerre contre les vestiges de l'Empire n'est pas finie."
+      },
+      "authors": [
+        "Beth Revis"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2025"
+      },
+      "chrono": 121,
+      "notes": "Canon · 4 ap. BY"
+    },
+    {
+      "list_id": "b_xwms392q",
+      "original_language": "en",
+      "titles": {
+        "en": "The Truce at Bakura",
+        "fr": "Trêve à Bakura"
+      },
+      "synopsis": {
+        "en": "Right after Endor, Bakura, an Imperial world, is attacked by the Ssi-ruuk, invaders from beyond the known galaxy. Luke, Leia and Han go to defend it alongside Imperial forces, in a truce full of mistrust.",
+        "fr": "Juste après Endor, Bakura, un monde impérial, est attaqué par les Ssi-ruuk, envahisseurs venus d'au-delà de la galaxie. Luke, Leia et Han partent défendre la planète aux côtés des Impériaux, dans une trêve pleine de méfiance."
+      },
+      "authors": [
+        "Kathy Tyers"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "1995"
+      },
+      "chrono": 122,
+      "notes": "Légendes · 5 ap. BY"
+    },
+    {
+      "list_id": "b_o6ze9pdb",
+      "original_language": "en",
+      "titles": {
+        "en": "Luke Skywalker and the Shadows of Mindor",
+        "fr": "Luke Skywalker et l'Ombre de Mindor"
+      },
+      "synopsis": {
+        "en": "Five years after Yavin, Luke Skywalker, now a New Republic general, is lured to Mindor and fights black-armored stormtroopers. He does not know the battle is part of a plan to destroy the New Republic's heroes.",
+        "fr": "Cinq ans après Yavin, Luke Skywalker, devenu général de la Nouvelle République, est attiré sur Mindor et affronte des stormtroopers noirs. Il ignore que ce combat fait partie d'un plan visant à détruire les héros de la Nouvelle République."
+      },
+      "authors": [
+        "Matthew Stover"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2017"
+      },
+      "chrono": 123,
+      "notes": "Légendes · 5 ap. BY"
+    },
+    {
+      "list_id": "b_zfd45y9k",
+      "original_language": "en",
+      "titles": {
+        "en": "Empire's End",
+        "fr": "Chute de l'Empire"
+      },
+      "synopsis": {
+        "en": "Five years after Endor, the New Republic chases the last Imperial leaders toward a decisive showdown around Jakku. Norra Wexley and her crew, along with Admiral Rae Sloane, find themselves at the heart of this final campaign.",
+        "fr": "Cinq ans après Endor, la Nouvelle République traque les derniers dirigeants de l'Empire vers un affrontement décisif autour de Jakku. Norra Wexley et son équipe, ainsi que l'amirale Rae Sloane, se retrouvent au cœur de cette dernière campagne."
+      },
+      "authors": [
+        "Chuck Wendig"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2019"
+      },
+      "chrono": 124,
+      "notes": "Canon · 5 ap. BY · Riposte, tome 3"
+    },
+    {
+      "list_id": "b_urvr0cy6",
+      "original_language": "en",
+      "titles": {
+        "en": "Victory's Price",
+        "fr": "Le Prix de la victoire"
+      },
+      "synopsis": {
+        "en": "The surviving Alphabet Squadron pilots look for answers and closure while old war wounds threaten to reopen. They face Soran Keize's reborn fleet in their last chance to defeat Shadow Wing.",
+        "fr": "Les pilotes survivants de l'Escadron Alphabet cherchent des réponses et un peu de paix, mais les blessures de la guerre se rouvrent. Ils affrontent la flotte reconstituée de Soran Keize lors de leur dernière chance de vaincre l'Escadre de l'Ombre."
+      },
+      "authors": [
+        "Alexander Freed"
+      ],
+      "releases": {
+        "en": "2021",
+        "fr": "2022"
+      },
+      "chrono": 125,
+      "notes": "Canon · 5 ap. BY · L'Escadron Alphabet, tome 3"
+    },
+    {
+      "list_id": "b_35zgb0zb",
+      "original_language": "en",
+      "titles": {
+        "en": "Rogue Squadron",
+        "fr": "L'Escadron Rogue"
+      },
+      "synopsis": {
+        "en": "Two years after Endor, Wedge Antilles rebuilds Rogue Squadron as a combined X-wing and commando unit. Former Corellian Security officer Corran Horn stands out among the recruits as the New Republic prepares to move on Coruscant.",
+        "fr": "Wedge Antilles reconstitue l'Escadron Rogue, mêlant pilotes de X-wing et commandos, deux ans après Endor. Parmi les recrues se distingue Corran Horn, ancien officier de la sécurité corellienne, alors que la Nouvelle République prépare l'assaut sur Coruscant."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 126,
+      "notes": "Légendes · 6 ap. BY · Les X-Wings, tome 1"
+    },
+    {
+      "list_id": "b_9g31ana7",
+      "original_language": "en",
+      "titles": {
+        "en": "Wedge's Gamble",
+        "fr": "Le Jeu de la mort"
+      },
+      "synopsis": {
+        "en": "Rogue Squadron has just taken the Imperial outpost at Borleias. To prepare the invasion of Coruscant, its pilots slip onto the planet in small groups and must bring down its shields, facing Ysanne Isard amid distrust of former Imperial Tycho.",
+        "fr": "Rogue Squadron vient de prendre l'avant-poste impérial de Borleias. Pour préparer l'invasion de Coruscant, ses pilotes s'y infiltrent en petits groupes et doivent faire tomber les boucliers de la planète, face à Ysanne Isard et dans un climat de méfiance envers Tycho."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 127,
+      "notes": "Légendes · 6 ap. BY · Les X-Wings, tome 2"
+    },
+    {
+      "list_id": "b_9hqkr6ol",
+      "original_language": "en",
+      "titles": {
+        "en": "The Courtship of Princess Leia",
+        "fr": "Le Mariage de la Princesse Leia"
+      },
+      "synopsis": {
+        "en": "After the Battle of Endor, Prince Isolder, heir to the Hapes Consortium, comes to ask for Princess Leia's hand, much to Han Solo's dismay. Meanwhile the warlord Zsinj still threatens the New Republic, and a mysterious planet, Dathomir, comes into play.",
+        "fr": "Après la bataille d'Endor, le prince Isolder, héritier du consortium de Hapès, vient demander la main de la princesse Leia, au grand dam de Han Solo. Pendant ce temps, le seigneur de guerre Zsinj menace toujours la Nouvelle République, et une planète mystérieuse, Dathomir, entre en jeu."
+      },
+      "authors": [
+        "Dave Wolverton"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "1995"
+      },
+      "chrono": 128,
+      "notes": "Légendes · 7 ap. BY"
+    },
+    {
+      "list_id": "b_2ii3gmtb",
+      "original_language": "en",
+      "titles": {
+        "en": "The Krytos Trap",
+        "fr": "Un piège nommé Krytos"
+      },
+      "synopsis": {
+        "en": "The New Republic holds Coruscant, but the situation is fragile: the Krytos virus is killing the native population and a counter-revolution is brewing. Ysanne Isard keeps sowing chaos while Corran Horn is held aboard the Super Star Destroyer Lusankya.",
+        "fr": "Coruscant est aux mains de la Nouvelle République, mais la situation reste fragile : le virus Krytos décime la population native et une contre-révolution gronde. Ysanne Isard continue de semer le chaos tandis que Corran Horn est captif à bord du Lusankya."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 129,
+      "notes": "Légendes · 7 ap. BY · Les X-Wings, tome 3"
+    },
+    {
+      "list_id": "b_up2u1kyk",
+      "original_language": "en",
+      "titles": {
+        "en": "The Bacta War",
+        "fr": "La Guerre du Bacta"
+      },
+      "synopsis": {
+        "en": "After her failed virus attack on Coruscant, Ysanne Isard seizes Thyferra's bacta production to destabilize the New Republic. Wedge Antilles and his pilots quit the military to wage their own war against her.",
+        "fr": "Après l'échec de son attaque virale sur Coruscant, Ysanne Isard s'empare de la production de bacta de Thyferra pour déstabiliser la Nouvelle République. Wedge Antilles et ses pilotes quittent l'armée pour mener leur propre guerre contre elle."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "1999"
+      },
+      "chrono": 130,
+      "notes": "Légendes · 7 ap. BY · Les X-Wings, tome 4"
+    },
+    {
+      "list_id": "b_8w6fl08h",
+      "original_language": "en",
+      "titles": {
+        "en": "Wraith Squadron",
+        "fr": "L'Escadron Spectre"
+      },
+      "synopsis": {
+        "en": "Wedge Antilles assembles a new squadron of unconventional pilots, including a former actor and a con artist. An Imperial attack throws them into action before training ends, and they pose as the crew of a warship to gather intelligence.",
+        "fr": "Wedge Antilles forme un nouvel escadron de pilotes atypiques, dont un ancien acteur et un escroc. Avant la fin de leur entraînement, une attaque impériale les jette dans l'action ; ils se font passer pour l'équipage d'un navire de guerre afin de glaner des renseignements."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2000"
+      },
+      "chrono": 131,
+      "notes": "Légendes · 7 ap. BY · Les X-Wings, tome 5"
+    },
+    {
+      "list_id": "b_sbjfh2y3",
+      "original_language": "en",
+      "titles": {
+        "en": "Iron Fist",
+        "fr": "Le Poing d'acier"
+      },
+      "synopsis": {
+        "en": "Now a cohesive unit, Wraith Squadron turns on warlord Zsinj and his Super Star Destroyer Iron Fist. Disguised as a mercenary outfit called the Hawkbats and flying TIE Interceptors, they infiltrate Zsinj's operation.",
+        "fr": "Désormais soudé, l'Escadron Spectre s'attaque au seigneur de guerre Zsinj et à son Super Destroyer Stellaire, le Poing d'acier. Déguisés en mercenaires, les Hawkbats, ils infiltrent l'organisation de Zsinj aux commandes de TIE Interceptors."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2000"
+      },
+      "chrono": 132,
+      "notes": "Légendes · 7 ap. BY · Les X-Wings, tome 6"
+    },
+    {
+      "list_id": "b_ee9eh0xz",
+      "original_language": "en",
+      "titles": {
+        "en": "Solo Command",
+        "fr": "Aux commandes : Yan Solo !"
+      },
+      "synopsis": {
+        "en": "Han Solo is given command of Wraith Squadron, joined by Rogue Squadron, in the hunt for warlord Zsinj and his Super Star Destroyer Iron Fist.",
+        "fr": "Han Solo reçoit le commandement des pilotes de l'Escadron Spectre, auxquels se joint l'Escadron Rogue, pour traquer le seigneur de guerre Zsinj et son Super Destroyer Stellaire, le Poing d'acier."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2001"
+      },
+      "chrono": 133,
+      "notes": "Légendes · 7 ap. BY · Les X-Wings, tome 7"
+    },
+    {
+      "list_id": "b_97h0vggb",
+      "original_language": "en",
+      "titles": {
+        "en": "Tatooine Ghost",
+        "fr": "Le Fantôme de Tatooine"
+      },
+      "synopsis": {
+        "en": "Han, Leia, Chewbacca and C-3PO travel to Tatooine to recover an Alderaanian painting at an auction. An Imperial Star Destroyer is in orbit, and a mysterious stranger seems to recognize Leia.",
+        "fr": "Han, Leia, Chewbacca et C-3PO se rendent sur Tatooine pour récupérer un tableau alderaanien lors d'une vente aux enchères. Un Destroyer Stellaire impérial orbite la planète et un mystérieux inconnu semble reconnaître Leia."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2003"
+      },
+      "chrono": 134,
+      "notes": "Légendes · 7 ap. BY"
+    },
+    {
+      "list_id": "b_ei1w5xce",
+      "original_language": "en",
+      "titles": {
+        "en": "Last Shot",
+        "fr": "Baroud d'honneur"
+      },
+      "synopsis": {
+        "en": "Han Solo, torn between family life with Leia and Ben and the call of adventure, reunites with Lando Calrissian and Chewbacca. Their path crosses that of Fyzen Gor, a criminal after a powerful device. The story alternates between several eras.",
+        "fr": "Han Solo, partagé entre sa vie de famille avec Leia et Ben et l'appel de l'aventure, retrouve Lando Calrissian et Chewbacca. Leur chemin croise celui de Fyzen Gor, criminel qui convoite un dispositif puissant. Le récit alterne plusieurs époques."
+      },
+      "authors": [
+        "Daniel José Older"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2018"
+      },
+      "chrono": 135,
+      "notes": "Canon · 7 ap. BY"
+    },
+    {
+      "list_id": "b_3k27osdq",
+      "original_language": "en",
+      "titles": {
+        "en": "Heir to the Empire",
+        "fr": "L'Héritier de l'Empire"
+      },
+      "synopsis": {
+        "en": "Five years after Endor, Grand Admiral Thrawn, last of the Emperor's warlords, takes command of the shattered Imperial fleet and turns it against the New Republic, seeking Palpatine's old storehouse on Wayland.",
+        "fr": "Cinq ans après Endor, le Grand Amiral Thrawn, dernier des seigneurs de guerre de l'Empereur, prend la tête de la flotte impériale en déroute pour la lancer contre la Nouvelle République, et cherche à mettre la main sur l'ancien entrepôt de Palpatine sur Wayland."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "1991",
+        "fr": "1992"
+      },
+      "chrono": 136,
+      "notes": "Légendes · 9 ap. BY · La Croisade noire du Jedi fou, tome 1"
+    },
+    {
+      "list_id": "b_zppsbgs4",
+      "original_language": "en",
+      "titles": {
+        "en": "Dark Force Rising",
+        "fr": "La Bataille des Jedi"
+      },
+      "synopsis": {
+        "en": "Thrawn works to gather more forces for his campaign against the New Republic. The automated Katana fleet, an Old Republic relic, and the smuggler Talon Karrde, who found it years ago, become the stakes of the struggle.",
+        "fr": "Thrawn cherche à renforcer ses forces contre la Nouvelle République. La flotte automatisée du Katana, vestige de l'ancienne République, et le contrebandier Talon Karrde, qui l'avait découverte, deviennent l'enjeu de la lutte."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "1992",
+        "fr": "1993"
+      },
+      "chrono": 137,
+      "notes": "Légendes · 9 ap. BY · La Croisade noire du Jedi fou, tome 2"
+    },
+    {
+      "list_id": "b_gaz8lmrk",
+      "original_language": "en",
+      "titles": {
+        "en": "The Last Command",
+        "fr": "L'Ultime Commandement"
+      },
+      "synopsis": {
+        "en": "A month later, Thrawn uses the clone-crewed Katana fleet to seize planets and immobilize Coruscant, which he surrounds with cloaked asteroids. The New Republic must strike back.",
+        "fr": "Un mois plus tard, Thrawn se sert de la flotte du Katana, équipée de clones, pour s'emparer de planètes et paralyser Coruscant, qu'il encercle d'astéroïdes camouflés. La Nouvelle République doit riposter."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "1993",
+        "fr": "1994"
+      },
+      "chrono": 138,
+      "notes": "Légendes · 9 ap. BY · La Croisade noire du Jedi fou, tome 3"
+    },
+    {
+      "list_id": "b_1sd2quwm",
+      "original_language": "en",
+      "titles": {
+        "en": "Isard's Revenge",
+        "fr": "La Vengeance d'Isard"
+      },
+      "synopsis": {
+        "en": "Ysanne Isard, long thought gone, offers Wedge Antilles an unexpected alliance: help rescue captured comrades from Admiral Krennel's prison camp. The offer comes at a price, and Rogue Squadron distrusts her.",
+        "fr": "Ysanne Isard, que l'on croyait disparue, propose à Wedge Antilles une alliance inattendue : l'aider à délivrer des compagnons retenus dans le camp de l'amiral Krennel. L'offre n'est pas gratuite, et l'Escadron Rogue se méfie."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2001"
+      },
+      "chrono": 139,
+      "notes": "Légendes · 9 ap. BY · Les X-Wings, tome 8"
+    },
+    {
+      "list_id": "b_m7qmnun5",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi Search",
+        "fr": "La Quête des Jedi"
+      },
+      "synopsis": {
+        "en": "About seven years after Endor, Luke Skywalker sets out to build an academy to train a new generation of Jedi, with Yavin 4 as its site. Meanwhile Han Solo and Chewbacca are captured on Kessel and forced into the spice mines.",
+        "fr": "Sept ans après Endor, Luke Skywalker lance une académie pour former une nouvelle génération de Jedi. Han Solo et Chewbacca, eux, sont capturés sur Kessel et forcés de travailler dans les mines d'épice."
+      },
+      "authors": [
+        "Kevin J. Anderson"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "1996"
+      },
+      "chrono": 140,
+      "notes": "Légendes · 11 ap. BY · L'Académie Jedi, tome 1"
+    },
+    {
+      "list_id": "b_ctqzw6jn",
+      "original_language": "en",
+      "titles": {
+        "en": "Dark Apprentice",
+        "fr": "Sombre Disciple"
+      },
+      "synopsis": {
+        "en": "The New Republic is divided over what to do with the Sun Crusher, the superweapon Han Solo took from the Empire. Meanwhile, renegade Imperial Admiral Daala uses her Star Destroyers for guerrilla raids on peaceful planets.",
+        "fr": "La Nouvelle République se divise sur le sort du Sun Crusher, superarme dérobée à l'Empire par Han Solo. Pendant ce temps, l'amirale impériale Daala lance avec ses Destroyers Stellaires des attaques de guérilla contre des planètes paisibles."
+      },
+      "authors": [
+        "Kevin J. Anderson"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "1996"
+      },
+      "chrono": 141,
+      "notes": "Légendes · 11 ap. BY · L'Académie Jedi, tome 2"
+    },
+    {
+      "list_id": "b_n03mkfe5",
+      "original_language": "en",
+      "titles": {
+        "en": "Champions of the Force",
+        "fr": "Les Champions de la Force"
+      },
+      "synopsis": {
+        "en": "Kyp Durron keeps striking at the Empire with the Sun Crusher. Luke Skywalker, for his part, must defend himself against the evil spirit of Exar Kun.",
+        "fr": "Kyp Durron, élève de l'académie Jedi, poursuit ses attaques contre l'Empire à bord du Sun Crusher. Luke Skywalker, de son côté, doit se défendre contre l'esprit maléfique d'Exar Kun."
+      },
+      "authors": [
+        "Kevin J. Anderson"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "1996"
+      },
+      "chrono": 142,
+      "notes": "Légendes · 11 ap. BY · L'Académie Jedi, tome 3"
+    },
+    {
+      "list_id": "b_1o9o4ofq",
+      "original_language": "en",
+      "titles": {
+        "en": "I, Jedi",
+        "fr": "Mirax a disparu"
+      },
+      "synopsis": {
+        "en": "Rogue Squadron pilot Corran Horn's wife, freighter captain Mirax Terrik, vanishes while investigating a pirate group. To find her, he joins Luke Skywalker's Jedi academy and must learn to use the Force.",
+        "fr": "Corran Horn, pilote de l'Escadron Rogue, voit sa femme Mirax Terrik disparaître en enquêtant sur un groupe de pirates. Pour la retrouver, il rejoint l'Académie Jedi de Luke Skywalker et doit apprendre à maîtriser la Force."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2003"
+      },
+      "chrono": 143,
+      "notes": "Légendes · 11 ap. BY · Moi, Jedi, tome 1"
+    },
+    {
+      "list_id": "b_o36x8yar",
+      "original_language": "en",
+      "titles": {
+        "en": "I, Jedi",
+        "fr": "L'Héritage de Corran Horn"
+      },
+      "synopsis": {
+        "en": "Corran Horn leaves Rogue Squadron for Luke Skywalker's Jedi academy, hoping to find his missing wife Mirax. There he learns his grandfather was a Jedi himself, a legacy he will have to come to terms with.",
+        "fr": "Corran Horn quitte l'Escadron Rogue pour l'Académie Jedi de Luke Skywalker, dans l'espoir de retrouver sa femme Mirax disparue. Il y découvre que son grand-père était lui-même Jedi, un héritage qu'il devra assumer."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "2003"
+      },
+      "chrono": 144,
+      "notes": "Légendes · 11 ap. BY · Moi, Jedi, tome 2"
+    },
+    {
+      "list_id": "b_bbdo7vb3",
+      "original_language": "en",
+      "titles": {
+        "en": "Children of the Jedi",
+        "fr": "Les Enfants du Jedi"
+      },
+      "synopsis": {
+        "en": "A few months after the Jedi Academy trilogy, Luke Skywalker investigates a huge drifting Dreadnaught warship that is rearming itself. There he meets Callista, a former Jedi, and the mystery of the lost Jedi.",
+        "fr": "Quelques mois après l'Académie Jedi, Luke Skywalker enquête sur un énorme vaisseau Dreadnaught à la dérive, qui se réarme de lui-même. Il y croise Callista, une ancienne Jedi, et le mystère des Jedi disparus."
+      },
+      "authors": [
+        "Barbara Hambly"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1996"
+      },
+      "chrono": 145,
+      "notes": "Légendes · 12 ap. BY"
+    },
+    {
+      "list_id": "b_47m9iams",
+      "original_language": "en",
+      "titles": {
+        "en": "Darksaber",
+        "fr": "Le Sabre noir"
+      },
+      "synopsis": {
+        "en": "The Hutts are secretly building a new Death Star, the Darksaber, to put in Durga the Hutt's hands. Elsewhere, Admiral Daala joins forces with Pellaeon to rally Imperial remnants, while Luke tries to help Callista regain her Jedi powers.",
+        "fr": "Les Hutts font construire en secret une réplique de l'Étoile de la Mort, le Sabre noir, destinée à Durga le Hutt. Ailleurs, l'amirale Daala s'allie à Pellaeon pour réunir les restes de l'Empire, tandis que Luke tente d'aider Callista à retrouver ses pouvoirs de Jedi."
+      },
+      "authors": [
+        "Kevin J. Anderson"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1997"
+      },
+      "chrono": 146,
+      "notes": "Légendes · 13 ap. BY"
+    },
+    {
+      "list_id": "b_n99x155m",
+      "original_language": "en",
+      "titles": {
+        "en": "Planet of Twilight",
+        "fr": "La Planète du crépuscule"
+      },
+      "synopsis": {
+        "en": "Leia travels to the backwater world of Nam Chorios to settle a dispute and head off civil war, but finds herself in danger. Luke follows, searching for Callista, on a planet haunted by a strange menace.",
+        "fr": "Leia se rend sur Nam Chorios, monde reculé, pour apaiser un différend et éviter une guerre civile, mais s'y retrouve en danger. Luke part sur ses traces, à la recherche de Callista, sur une planète hantée par une étrange menace."
+      },
+      "authors": [
+        "Barbara Hambly"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "1998"
+      },
+      "chrono": 147,
+      "notes": "Légendes · 13 ap. BY"
+    },
+    {
+      "list_id": "b_fjgbbj8v",
+      "original_language": "en",
+      "titles": {
+        "en": "Starfighters of Adumar",
+        "fr": "Les Chasseurs stellaires d’Adumar"
+      },
+      "synopsis": {
+        "en": "Thirteen years after Yavin, Wedge Antilles and his X-wing squadron go to Adumar on a diplomatic mission. The New Republic and the Empire both court the allegiance of this warrior world.",
+        "fr": "Treize ans après Yavin, Wedge Antilles et son escadron de X-wings se rendent sur Adumar pour une mission diplomatique. La Nouvelle République et l'Empire s'y disputent l'alliance de cette planète guerrière."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2003"
+      },
+      "chrono": 148,
+      "notes": "Légendes · 13 ap. BY · Les X-Wings, tome 9"
+    },
+    {
+      "list_id": "b_e03n3nd6",
+      "original_language": "en",
+      "titles": {
+        "en": "The Crystal Star",
+        "fr": "L'Étoile de cristal"
+      },
+      "synopsis": {
+        "en": "Ten years after Endor, a star is slowly turning into crystal and disrupting the Force. The young children of Han and Leia are kidnapped, and the Solo family launches a search.",
+        "fr": "Dix ans après Endor, une étoile se transforme lentement en cristal et perturbe la Force. Les jeunes enfants de Han et Leia sont enlevés, et la famille Solo se lance à leur recherche."
+      },
+      "authors": [
+        "Vonda McIntyre"
+      ],
+      "releases": {
+        "en": "1994",
+        "fr": "1996"
+      },
+      "chrono": 149,
+      "notes": "Légendes · 14 ap. BY"
+    },
+    {
+      "list_id": "b_si2i2y25",
+      "original_language": "en",
+      "titles": {
+        "en": "Before the Storm",
+        "fr": "La tempête approche"
+      },
+      "synopsis": {
+        "en": "After a period of peace, the Yevetha, former Imperial slaves flying captured Imperial ships, begin a campaign to conquer the Koornacht Cluster. Luke seeks the Fallanassi while Leia, worn down by the presidency, comes under heavy pressure.",
+        "fr": "Après une période de paix, les Yevethas, anciens esclaves de l'Empire aux commandes de vaisseaux impériaux capturés, lancent une campagne pour conquérir l'amas de Koornacht. Luke part à la recherche des Fallanassi, tandis que Leia, épuisée par la présidence, subit de fortes pressions."
+      },
+      "authors": [
+        "Michael P. Kube-McDowell"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 150,
+      "notes": "Légendes · 16 ap. BY · La Crise de la flotte noire, tome 1"
+    },
+    {
+      "list_id": "b_e7h9tgz6",
+      "original_language": "en",
+      "titles": {
+        "en": "Shield of Lies",
+        "fr": "Le Bouclier furtif"
+      },
+      "synopsis": {
+        "en": "The Yevethan threat grows. Han Solo flies a spy ship into the heart of Yevethan space, Leia seeks a diplomatic answer, Luke continues his quest among the Fallanassi, and Lando becomes a prisoner aboard a runaway ship of unknown origin.",
+        "fr": "La menace yevetha grandit. Han Solo pilote un vaisseau espion au cœur de l'espace yevetha, Leia cherche une solution diplomatique, Luke poursuit sa quête auprès des Fallanassi et Lando se retrouve prisonnier d'un vaisseau d'origine inconnue."
+      },
+      "authors": [
+        "Michael P. Kube-McDowell"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 151,
+      "notes": "Légendes · 17 ap. BY · La Crise de la flotte noire, tome 2"
+    },
+    {
+      "list_id": "b_7zk75fli",
+      "original_language": "en",
+      "titles": {
+        "en": "Tyrant's Test",
+        "fr": "Le Défi du tyran"
+      },
+      "synopsis": {
+        "en": "Han Solo has been captured by the Yevetha, and Chewbacca mounts a rescue in the Millennium Falcon while Leia presses the Senate to act. Luke takes a risky gamble against the Yevetha, and Lando and the droids explore a mysterious ship.",
+        "fr": "Han Solo est tombé aux mains des Yevethas ; Chewbacca tente de le sauver à bord du Faucon Millenium, tandis que Leia presse le Sénat d'agir. Luke tente un pari risqué contre les Yevethas, et Lando et les droïdes explorent un mystérieux vaisseau."
+      },
+      "authors": [
+        "Michael P. Kube-McDowell"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1999"
+      },
+      "chrono": 152,
+      "notes": "Légendes · 17 ap. BY · La Crise de la flotte noire, tome 3"
+    },
+    {
+      "list_id": "b_mwyoqwwx",
+      "original_language": "en",
+      "titles": {
+        "en": "The New Rebellion",
+        "fr": "La Nouvelle Rébellion"
+      },
+      "synopsis": {
+        "en": "Thirteen years after Endor, an assassination attempt targets Leia and a plot threatens the New Republic. Luke searches for a former Jedi student who may know more about the destructive scheme.",
+        "fr": "Treize ans après Endor, Leia est visée par une tentative d'assassinat et un complot menace la Nouvelle République. Luke cherche un ancien élève de l'Académie qui pourrait en savoir plus sur ce projet destructeur."
+      },
+      "authors": [
+        "Kristine Kathryn Rusch"
+      ],
+      "releases": {
+        "en": "1996",
+        "fr": "1998"
+      },
+      "chrono": 153,
+      "notes": "Légendes · 17 ap. BY"
+    },
+    {
+      "list_id": "b_ktl8xcd2",
+      "original_language": "en",
+      "titles": {
+        "en": "Ambush at Corellia",
+        "fr": "Traquenard sur Corellia"
+      },
+      "synopsis": {
+        "en": "Fourteen years after Endor, Han Solo returns to his homeworld Corellia for a trade conference with Leia, their children and Chewbacca. The planet swarms with New Republic Intelligence agents and the sector is on the brink of civil war.",
+        "fr": "Quatorze ans après Endor, Han Solo retourne sur Corellia, sa planète natale, pour une conférence commerciale, avec Leia, leurs enfants et Chewbacca. La planète grouille d'agents du renseignement de la Nouvelle République et le secteur est au bord de la guerre civile."
+      },
+      "authors": [
+        "Roger MacBride Allen"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1997"
+      },
+      "chrono": 154,
+      "notes": "Légendes · 18 ap. BY · La Trilogie corellienne, tome 1"
+    },
+    {
+      "list_id": "b_7j4ngjdw",
+      "original_language": "en",
+      "titles": {
+        "en": "Assault at Selonia",
+        "fr": "Assaut sur Selonia"
+      },
+      "synopsis": {
+        "en": "Han Solo is held on Corellia by his cousin Thracken Sal-Solo and plans an escape to Selonia with an alien ally to warn Leia, Luke and Lando. Meanwhile Centerpoint Station, an ancient artificial world, awakens.",
+        "fr": "Han Solo est prisonnier sur Corellia de son cousin Thracken Sal-Solo et prépare son évasion vers Selonia avec un allié extraterrestre pour avertir Leia, Luke et Lando. Pendant ce temps, Centerpoint Station, ancienne station artificielle, s'éveille."
+      },
+      "authors": [
+        "Roger MacBride Allen"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1997"
+      },
+      "chrono": 155,
+      "notes": "Légendes · 18 ap. BY · La Trilogie corellienne, tome 2"
+    },
+    {
+      "list_id": "b_80pjmr68",
+      "original_language": "en",
+      "titles": {
+        "en": "Showdown at Centerpoint",
+        "fr": "Bras de fer sur Centerpoint"
+      },
+      "synopsis": {
+        "en": "Han Solo discovers that Corellian rebels are turning planetary repulsors into weapons. Luke and Lando learn that Centerpoint Station is the Starbuster, able to destroy a star, while a large rebel fleet closes in.",
+        "fr": "Han Solo découvre que les rebelles corelliens transforment les répulseurs planétaires en armes. Luke et Lando apprennent que Centerpoint Station est le Starbuster, capable de détruire une étoile, alors qu'une grande flotte rebelle approche."
+      },
+      "authors": [
+        "Roger MacBride Allen"
+      ],
+      "releases": {
+        "en": "1995",
+        "fr": "1997"
+      },
+      "chrono": 156,
+      "notes": "Légendes · 18 ap. BY · La Trilogie corellienne, tome 3"
+    },
+    {
+      "list_id": "b_lbtxv9c9",
+      "original_language": "en",
+      "titles": {
+        "en": "Poe Dameron: Free Fall",
+        "fr": "Poe Dameron : Chute libre"
+      },
+      "synopsis": {
+        "en": "Teenage Poe Dameron runs away from his home on Yavin 4, a few years after his mother's death, in search of adventure. He joins the Spice Runners of Kijimi and meets Zorii Bliss.",
+        "fr": "Poe Dameron, adolescent, fuit sa maison sur Yavin 4, quelques années après la mort de sa mère, en quête d'aventure. Il rejoint les Spice Runners de Kijimi et y croise Zorii Bliss."
+      },
+      "authors": [
+        "Alex Segura"
+      ],
+      "releases": {
+        "en": "2020",
+        "fr": "2021"
+      },
+      "chrono": 157,
+      "notes": "Canon · 18 ap. BY"
+    },
+    {
+      "list_id": "b_4dzne55n",
+      "original_language": "en",
+      "titles": {
+        "en": "Specter of the Past",
+        "fr": "Le Spectre du passé"
+      },
+      "synopsis": {
+        "en": "A decade after Thrawn's death, the Empire is a shadow of its former self, but a corrupt Grand Moff has other plans. Leia, now president of the New Republic, tries to hold the alliance together.",
+        "fr": "Dix ans après la mort de Thrawn, l'Empire n'est plus que l'ombre de lui-même, mais un Grand Moff corrompu a d'autres projets. Leia, désormais présidente de la Nouvelle République, tente de maintenir l'unité de l'alliance."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "1997",
+        "fr": "1999"
+      },
+      "chrono": 158,
+      "notes": "Légendes · 19 ap. BY · La Main de Thrawn, tome 1"
+    },
+    {
+      "list_id": "b_yq06zun2",
+      "original_language": "en",
+      "titles": {
+        "en": "Vision of the Future",
+        "fr": "Vision du futur"
+      },
+      "synopsis": {
+        "en": "The New Republic is on the edge of civil war amid rumors that Admiral Thrawn has returned from the dead to rally Imperial loyalists. Luke, Han, Leia and their allies must infiltrate a secret Imperial stronghold.",
+        "fr": "La Nouvelle République est au bord de la guerre civile : la rumeur court que l'amiral Thrawn est revenu d'entre les morts et rallie les loyalistes impériaux. Luke, Han, Leia et leurs alliés doivent infiltrer un bastion impérial secret."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "1998",
+        "fr": "1999"
+      },
+      "chrono": 159,
+      "notes": "Légendes · 19 ap. BY · La Main de Thrawn, tome 2"
+    },
+    {
+      "list_id": "b_ha80ucit",
+      "original_language": "en",
+      "titles": {
+        "en": "Shadow of the Sith",
+        "fr": "L'Ombre des Sith"
+      },
+      "synopsis": {
+        "en": "Some thirty years after Endor, Luke Skywalker and Lando Calrissian chase rumors of a new Sith threat. Their trail leads them after a mysterious assassin hunting a young girl and her family to the edge of the galaxy.",
+        "fr": "Une trentaine d'années après Endor, Luke Skywalker et Lando Calrissian suivent la piste d'une nouvelle menace sith. Ils traquent un mystérieux assassin lancé à la poursuite d'une jeune fille et de sa famille, aux confins de la galaxie."
+      },
+      "authors": [
+        "Adam Christopher"
+      ],
+      "releases": {
+        "en": "2022",
+        "fr": "2023"
+      },
+      "chrono": 160,
+      "notes": "Canon · 21 ap. BY"
+    },
+    {
+      "list_id": "b_z2u3qi4h",
+      "original_language": "en",
+      "titles": {
+        "en": "Survivor's Quest",
+        "fr": "Une question de survie"
+      },
+      "synopsis": {
+        "en": "Newlyweds Luke Skywalker and Mara Jade answer a message coming from Chiss space. They join a mismatched expedition sent to recover the wreckage of Outbound Flight, a ship lost for decades.",
+        "fr": "Luke Skywalker et Mara Jade, jeunes mariés, répondent à un message venu de l'espace chiss. Ils accompagnent une expédition hétéroclite chargée de ramener l'épave d'Outbound Flight, un vaisseau disparu depuis des décennies."
+      },
+      "authors": [
+        "Timothy Zahn"
+      ],
+      "releases": {
+        "en": "2004",
+        "fr": "2004"
+      },
+      "chrono": 161,
+      "notes": "Légendes · 22 ap. BY"
+    },
+    {
+      "list_id": "b_kucixitd",
+      "original_language": "en",
+      "titles": {
+        "en": "Vector Prime",
+        "fr": "Vecteur Prime"
+      },
+      "synopsis": {
+        "en": "Twenty-one years after Endor, an extragalactic enemy, the Yuuzhan Vong, strikes at the Outer Rim. Han Solo, Chewbacca, Luke Skywalker and the Solo family are swept into the opening attacks of an unprecedented war.",
+        "fr": "Vingt et un ans après Endor, une menace venue d'au-delà de la galaxie, les Yuuzhan Vong, frappe les mondes de la Bordure extérieure. Han Solo, Chewbacca, Luke Skywalker et la famille Solo sont pris dans les premières attaques d'une guerre sans précédent."
+      },
+      "authors": [
+        "R. A. Salvatore"
+      ],
+      "releases": {
+        "en": "1999",
+        "fr": "2000"
+      },
+      "chrono": 162,
+      "notes": "Légendes · 25 ap. BY · Le Nouvel Ordre Jedi, tome 1"
+    },
+    {
+      "list_id": "b_pit774fy",
+      "original_language": "en",
+      "titles": {
+        "en": "Onslaught",
+        "fr": "La Marée des ténèbres I : Assaut"
+      },
+      "synopsis": {
+        "en": "A distrustful New Republic faces the Yuuzhan Vong invasion along the Outer Rim. Luke sends his Jedi out on reconnaissance and takes the most dangerous mission himself, accompanied by his nephew Jacen Solo.",
+        "fr": "La Nouvelle République, minée par la méfiance, doit faire face à l'invasion yuuzhan vong sur la Bordure extérieure. Luke envoie ses Jedi en reconnaissance et se réserve la mission la plus risquée, avec son neveu Jacen Solo."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2001"
+      },
+      "chrono": 163,
+      "notes": "Légendes · 25 ap. BY · Le Nouvel Ordre Jedi, tome 2"
+    },
+    {
+      "list_id": "b_kqaoiwt1",
+      "original_language": "en",
+      "titles": {
+        "en": "Ruin",
+        "fr": "La Marée des ténèbres II : Naufrage"
+      },
+      "synopsis": {
+        "en": "After the battle of Dantooine, the New Republic finally takes the Yuuzhan Vong seriously. Leia goes to negotiate with Admiral Pellaeon of the Imperial Remnant, while the Jedi, Corran Horn among them, look for ways to fight the enemy's living weapons.",
+        "fr": "Après la bataille de Dantooine, la Nouvelle République prend enfin la menace yuuzhan vong au sérieux. Leia part négocier avec l'amiral Pellaeon, chef des Restes impériaux, tandis que les Jedi, dont Corran Horn, cherchent comment combattre les armes vivantes de l'ennemi."
+      },
+      "authors": [
+        "Michael A. Stackpole"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2001"
+      },
+      "chrono": 164,
+      "notes": "Légendes · 25 ap. BY · Le Nouvel Ordre Jedi, tome 3"
+    },
+    {
+      "list_id": "b_i36g3jv6",
+      "original_language": "en",
+      "titles": {
+        "en": "Hero's Trial",
+        "fr": "Les Agents du chaos I : La Colère d'un héros"
+      },
+      "synopsis": {
+        "en": "Grieving his longtime partner, Han Solo shuts out Leia and Luke and goes it alone. His search uncovers a plot aimed at the New Republic's will to fight the Yuuzhan Vong, and at the Jedi in particular.",
+        "fr": "Han Solo, en deuil de son vieux compagnon, refuse l'aide de Leia et de Luke et se lance seul dans l'aventure. Il découvre un complot visant au coeur de la détermination de la Nouvelle République face aux Yuuzhan Vong, en particulier ses Jedi."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2001"
+      },
+      "chrono": 165,
+      "notes": "Légendes · 25 ap. BY · Le Nouvel Ordre Jedi, tome 4"
+    },
+    {
+      "list_id": "b_lzc7abv6",
+      "original_language": "en",
+      "titles": {
+        "en": "Jedi Eclipse",
+        "fr": "Les Agents du chaos II : L'Éclipse des Jedi"
+      },
+      "synopsis": {
+        "en": "A string of Yuuzhan Vong victories pushes the New Republic to breaking point. Luke Skywalker struggles to keep the Jedi together, Han Solo is drawn into a race against time, and one Jedi takes on a risky undercover mission.",
+        "fr": "Les victoires yuuzhan vong poussent la Nouvelle République au bord de la rupture. Luke Skywalker lutte pour maintenir l'unité des Jedi, tandis que Han Solo est entraîné dans une course contre la montre et que l'un des Jedi part en mission secrète."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2002"
+      },
+      "chrono": 166,
+      "notes": "Légendes · 25 ap. BY · Le Nouvel Ordre Jedi, tome 5"
+    },
+    {
+      "list_id": "b_alputsy3",
+      "original_language": "en",
+      "titles": {
+        "en": "Balance Point",
+        "fr": "Point d'équilibre"
+      },
+      "synopsis": {
+        "en": "On Duro, a fragile calm between refugees and locals threatens to turn violent. Jacen Solo must decide at what point the use of the Force becomes aggression.",
+        "fr": "Sur Duro, la paix fragile entre réfugiés et autochtones menace de dégénérer en violence. Jacen Solo, tiraillé entre ses convictions, doit décider à partir de quand l'usage de la Force devient de l'agression."
+      },
+      "authors": [
+        "Kathy Tyers"
+      ],
+      "releases": {
+        "en": "2000",
+        "fr": "2001"
+      },
+      "chrono": 167,
+      "notes": "Légendes · 26 ap. BY · Le Nouvel Ordre Jedi, tome 6"
+    },
+    {
+      "list_id": "b_uue5spwi",
+      "original_language": "en",
+      "titles": {
+        "en": "Conquest",
+        "fr": "L'Aurore de la victoire I : Conquête"
+      },
+      "synopsis": {
+        "en": "The Yuuzhan Vong war reaches Yavin 4, where the Jedi Academy's students are in danger while New Republic forces are spread thin. Anakin Solo and Tahiri are separated, and he sets out to rescue her behind enemy lines.",
+        "fr": "La guerre yuuzhan vong atteint Yavin 4, où les élèves de l'Académie Jedi sont en danger alors que les forces de la Nouvelle République sont dispersées. Anakin Solo et Tahiri se retrouvent séparés ; il part la secourir derrière les lignes ennemies."
+      },
+      "authors": [
+        "Gregory Keyes"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2002"
+      },
+      "chrono": 168,
+      "notes": "Légendes · 26 ap. BY · Le Nouvel Ordre Jedi, tome 7"
+    },
+    {
+      "list_id": "b_mmmidthd",
+      "original_language": "en",
+      "titles": {
+        "en": "Rebirth",
+        "fr": "L'Aurore de la victoire II : Renaissance"
+      },
+      "synopsis": {
+        "en": "With Yavin 4 lost, the young Jedi shelter aboard the Errant Venture. Anakin Solo looks after Tahiri and both end up hunted by the Peace Brigade, while Han and Leia work to bolster the resistance.",
+        "fr": "Après la chute de Yavin 4, les jeunes Jedi sont réfugiés à bord de l'Errant Venture. Anakin Solo veille sur Tahiri et tous deux se retrouvent recherchés par la Brigade de la paix, tandis que Han et Leia s'emploient à soutenir la résistance."
+      },
+      "authors": [
+        "Gregory Keyes"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2002"
+      },
+      "chrono": 169,
+      "notes": "Légendes · 26 ap. BY · Le Nouvel Ordre Jedi, tome 8"
+    },
+    {
+      "list_id": "b_vn3abhqx",
+      "original_language": "en",
+      "titles": {
+        "en": "Star by Star",
+        "fr": "Étoile après étoile"
+      },
+      "synopsis": {
+        "en": "To stop the voxyn, Yuuzhan Vong creatures bred to hunt Jedi, Anakin Solo proposes a strike. A team of young Jedi under his lead heads into enemy territory on Myrkr to destroy the breeding facility.",
+        "fr": "Pour enrayer la menace des voxyns, créatures yuuzhan vong dressées à traquer les Jedi, Anakin Solo propose une expédition. Une équipe de jeunes Jedi menée par lui part détruire l'installation d'élevage sur Myrkr, en territoire ennemi."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2001",
+        "fr": "2002"
+      },
+      "chrono": 170,
+      "notes": "Légendes · 27 ap. BY · Le Nouvel Ordre Jedi, tome 9"
+    },
+    {
+      "list_id": "b_c0xqpf2v",
+      "original_language": "en",
+      "titles": {
+        "en": "Dark Journey",
+        "fr": "Sombre Voyage"
+      },
+      "synopsis": {
+        "en": "After a disastrous mission behind enemy lines, Jaina Solo flees with the survivors aboard a stolen Yuuzhan Vong ship. She seeks haven in the Hapes Cluster, which is hostile to the Jedi, with the enemy in pursuit.",
+        "fr": "Après une mission désastreuse chez l'ennemi, Jaina Solo s'enfuit avec les survivants à bord d'un vaisseau yuuzhan vong volé. Elle cherche refuge dans l'amas de Hapes, hostile aux Jedi, tandis que l'ennemi la poursuit."
+      },
+      "authors": [
+        "Elaine Cunningham"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2003"
+      },
+      "chrono": 171,
+      "notes": "Légendes · 27 ap. BY · Le Nouvel Ordre Jedi, tome 10"
+    },
+    {
+      "list_id": "b_dk823fhh",
+      "original_language": "en",
+      "titles": {
+        "en": "Rebel Dream",
+        "fr": "Derrière les lignes ennemies I : Le Rêve rebelle"
+      },
+      "synopsis": {
+        "en": "Twenty-seven years after Yavin, a Yuuzhan Vong invasion fleet bears down on Borleias, determined to destroy the galaxy's remaining defenders. The New Republic and the Jedi, Wedge Antilles among them, must hold this forward base.",
+        "fr": "Vingt-sept ans après Yavin, une flotte d'invasion yuuzhan vong fonce sur Borleias, bien décidée à anéantir les derniers défenseurs de la galaxie. La Nouvelle République et les Jedi, dont Wedge Antilles, doivent tenir cette base avancée."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2003"
+      },
+      "chrono": 172,
+      "notes": "Légendes · 27 ap. BY · Le Nouvel Ordre Jedi, tome 11"
+    },
+    {
+      "list_id": "b_5apylpig",
+      "original_language": "en",
+      "titles": {
+        "en": "Rebel Stand",
+        "fr": "Derrière les lignes ennemies II : La Résistance rebelle"
+      },
+      "synopsis": {
+        "en": "Luke, Mara Skywalker and a team of infiltrators make their way through the ruins of Yuuzhan Vong-occupied Coruscant, while Han and Leia set up resistance cells on the worlds the enemy plans to invade next.",
+        "fr": "Luke, Mara Skywalker et une équipe d'infiltrés progressent dans les ruines de Coruscant sous occupation yuuzhan vong, tandis que Han et Leia organisent des cellules de résistance sur les mondes menacés."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2004"
+      },
+      "chrono": 173,
+      "notes": "Légendes · 27 ap. BY · Le Nouvel Ordre Jedi, tome 12"
+    },
+    {
+      "list_id": "b_96z1ytgf",
+      "original_language": "en",
+      "titles": {
+        "en": "Traitor",
+        "fr": "Le Traître"
+      },
+      "synopsis": {
+        "en": "Captured by the Yuuzhan Vong, Jacen Solo falls into the hands of Vergere, an enigmatic former Jedi. His certainties about the Force and the war are tested while other Jedi try to find him.",
+        "fr": "Jacen Solo, capturé par les Yuuzhan Vong, est entre les mains de l'énigmatique Vergere, ancienne Jedi. Ses certitudes sur la Force et sur la guerre sont mises à rude épreuve pendant que d'autres Jedi cherchent à le retrouver."
+      },
+      "authors": [
+        "Matthew Stover"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2004"
+      },
+      "chrono": 174,
+      "notes": "Légendes · 27 ap. BY · Le Nouvel Ordre Jedi, tome 13"
+    },
+    {
+      "list_id": "b_3kpftoln",
+      "original_language": "en",
+      "titles": {
+        "en": "Destiny's Way",
+        "fr": "La Voie du destin"
+      },
+      "synopsis": {
+        "en": "With Coruscant lost, the New Republic is divided and close to surrender. Jaina Solo prepares a daring strike on an enemy flagship, while Admiral Ackbar draws up an ambitious plan of attack.",
+        "fr": "Coruscant tombée, la Nouvelle République est divisée et au bord de la reddition. Jaina Solo prépare un coup audacieux contre un vaisseau amiral ennemi, tandis que l'amiral Ackbar élabore un plan d'attaque d'envergure."
+      },
+      "authors": [
+        "Walter Jon Williams"
+      ],
+      "releases": {
+        "en": "2002",
+        "fr": "2003"
+      },
+      "chrono": 175,
+      "notes": "Légendes · 28 ap. BY · Le Nouvel Ordre Jedi, tome 14"
+    },
+    {
+      "list_id": "b_pmlquon1",
+      "original_language": "en",
+      "titles": {
+        "en": "Remnant",
+        "fr": "L'Hérétique de la Force I : Les Vestiges de l'Empire"
+      },
+      "synopsis": {
+        "en": "Luke Skywalker assembles a team of Jedi to track down Zonama Sekot, a living world rumored to hold the key against the Yuuzhan Vong. Meanwhile Han, Leia and Jaina head to Galantos, cut off from the rest of the galaxy.",
+        "fr": "Luke Skywalker réunit une équipe de Jedi pour retrouver Zonama Sekot, un monde vivant que l'on dit capable de fournir les clés contre les Yuuzhan Vong. Pendant ce temps, Han, Leia et Jaina se rendent sur Galantos, coupée du reste de la galaxie."
+      },
+      "authors": [
+        "Shane Dix",
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2004"
+      },
+      "chrono": 176,
+      "notes": "Légendes · 28 ap. BY · Le Nouvel Ordre Jedi, tome 15"
+    },
+    {
+      "list_id": "b_voh0naao",
+      "original_language": "en",
+      "titles": {
+        "en": "Refugee",
+        "fr": "L'Hérétique de la Force II : Les Réfugiés"
+      },
+      "synopsis": {
+        "en": "The hunt for Zonama Sekot takes Luke Skywalker and his team to Csilla, the Chiss capital. Jacen Solo suspects the living world is hiding in the Unknown Regions, while Tahiri heads to Bakura.",
+        "fr": "La quête de Zonama Sekot conduit Luke Skywalker et son équipe sur Csilla, capitale des Chiss. Jacen Solo suspecte que le monde vivant se cache dans les Régions inconnues, tandis que Tahiri part pour Bakura."
+      },
+      "authors": [
+        "Shane Dix",
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2004"
+      },
+      "chrono": 177,
+      "notes": "Légendes · 28 ap. BY · Le Nouvel Ordre Jedi, tome 16"
+    },
+    {
+      "list_id": "b_7iq080qi",
+      "original_language": "en",
+      "titles": {
+        "en": "Reunion",
+        "fr": "L'Hérétique de la Force III : Réunion"
+      },
+      "synopsis": {
+        "en": "The Jedi finally reach Zonama Sekot, but its inhabitants are unwelcoming and the Jedi must prove themselves. Meanwhile Tahiri struggles with what the Yuuzhan Vong left inside her.",
+        "fr": "Les Jedi atteignent enfin Zonama Sekot, mais ses habitants se montrent peu accueillants. Ils doivent prouver leur valeur, tandis que Tahiri lutte contre ce que les Yuuzhan Vong ont laissé en elle."
+      },
+      "authors": [
+        "Shane Dix",
+        "Sean Williams"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2004"
+      },
+      "chrono": 178,
+      "notes": "Légendes · 28 ap. BY · Le Nouvel Ordre Jedi, tome 17"
+    },
+    {
+      "list_id": "b_4ziayfru",
+      "original_language": "en",
+      "titles": {
+        "en": "The Final Prophecy",
+        "fr": "L'Ultime Prophétie"
+      },
+      "synopsis": {
+        "en": "As Luke and Jacen negotiate Zonama Sekot's place in the war, the Yuuzhan Vong seize one of its living ships to uncover the world's secrets. Wedge Antilles and his fleet find themselves stranded in enemy territory.",
+        "fr": "Alors que Luke et Jacen négocient la place de Zonama Sekot dans la guerre, les Yuuzhan Vong s'emparent d'un de ses vaisseaux organiques pour en percer les secrets. Wedge Antilles et sa flotte se retrouvent coincés en territoire ennemi."
+      },
+      "authors": [
+        "Gregory Keyes"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2004"
+      },
+      "chrono": 179,
+      "notes": "Légendes · 28 ap. BY · Le Nouvel Ordre Jedi, tome 18"
+    },
+    {
+      "list_id": "b_y3u6inex",
+      "original_language": "en",
+      "titles": {
+        "en": "Bloodline",
+        "fr": "Liens du sang"
+      },
+      "synopsis": {
+        "en": "About twenty-five years after Endor, Senator Leia Organa is stuck in a Senate paralyzed by factions. She investigates a growing threat at the galaxy's fringes alongside Centrist Senator Ransolm Casterfo.",
+        "fr": "Vingt-cinq ans environ après Endor, Leia Organa, sénatrice, est bloquée dans un Sénat paralysé par les factions. Elle enquête sur une menace naissante aux confins de la galaxie, aux côtés du sénateur centriste Ransolm Casterfo."
+      },
+      "authors": [
+        "Claudia Gray"
+      ],
+      "releases": {
+        "en": "2016",
+        "fr": "2017"
+      },
+      "chrono": 180,
+      "notes": "Canon · 28 ap. BY"
+    },
+    {
+      "list_id": "b_auobnlfr",
+      "original_language": "en",
+      "titles": {
+        "en": "The Unifying Force",
+        "fr": "La Force unifiée"
+      },
+      "synopsis": {
+        "en": "As the war against the Yuuzhan Vong grinds on, Luke Skywalker and Jacen Solo search the past for the key that could end it. The exhausted galaxy is fighting for its survival.",
+        "fr": "Alors que la guerre contre les Yuuzhan Vong s'éternise, Luke Skywalker et Jacen Solo cherchent dans le passé la clé qui permettrait d'y mettre fin. La galaxie, épuisée, joue sa survie."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2003",
+        "fr": "2005"
+      },
+      "chrono": 181,
+      "notes": "Légendes · 29 ap. BY · Le Nouvel Ordre Jedi, tome 19"
+    },
+    {
+      "list_id": "b_6bobr1u6",
+      "original_language": "en",
+      "titles": {
+        "en": "Phasma",
+        "fr": "Phasma"
+      },
+      "synopsis": {
+        "en": "Resistance spy Vi Moradi is captured and interrogated aboard a First Order Star Destroyer. To buy time, she tells her captor what a former warrior told her about Phasma's origins on the ruined world of Parnassos.",
+        "fr": "Résistante capturée, Vi Moradi est interrogée sur un Destroyer du Premier Ordre. Pour gagner du temps, elle raconte à son geôlier ce qu'un ancien guerrier lui a appris des origines de Phasma, sur la planète dévastée de Parnassos."
+      },
+      "authors": [
+        "Delilah S. Dawson"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2018"
+      },
+      "chrono": 182,
+      "notes": "Canon · 33 ap. BY"
+    },
+    {
+      "list_id": "b_mwwk0csb",
+      "original_language": "en",
+      "titles": {
+        "en": "The Force Awakens",
+        "fr": "Épisode VII : Le Réveil de la Force"
+      },
+      "synopsis": {
+        "en": "Thirty years after the fall of the Empire, Luke Skywalker has vanished and the First Order threatens the galaxy. Rey, Finn, Poe Dameron and BB-8 are drawn into the search for a map leading to the last Jedi.",
+        "fr": "Trente ans après la chute de l'Empire, Luke Skywalker a disparu et le Premier Ordre menace la galaxie. Rey, Finn, Poe Dameron et BB-8 sont entraînés dans la quête de la carte menant au dernier Jedi."
+      },
+      "authors": [
+        "Alan Dean Foster"
+      ],
+      "releases": {
+        "en": "2015",
+        "fr": "2016"
+      },
+      "chrono": 183,
+      "notes": "Canon · 34 ap. BY"
+    },
+    {
+      "list_id": "b_0mh7lgn6",
+      "original_language": "en",
+      "titles": {
+        "en": "The Legends of Luke Skywalker",
+        "fr": "Luke Skywalker : Légendes"
+      },
+      "synopsis": {
+        "en": "On a freighter bound for Canto Bight, young crew members swap stories about Luke Skywalker. Each storyteller offers a different version of the legend, somewhere between truth and tall tale.",
+        "fr": "Pendant un voyage en cargo vers Canto Bight, de jeunes membres d'équipage échangent des récits sur Luke Skywalker. Chaque conteur en donne une version différente, entre légende et exagération."
+      },
+      "authors": [
+        "Ken Liu"
+      ],
+      "releases": {
+        "en": "2017",
+        "fr": "2018"
+      },
+      "chrono": 184,
+      "notes": "Canon · 34 ap. BY"
+    },
+    {
+      "list_id": "b_e8t0gnwq",
+      "original_language": "en",
+      "titles": {
+        "en": "The Last Jedi",
+        "fr": "Épisode VIII : Les Derniers Jedi"
+      },
+      "synopsis": {
+        "en": "After fleeing their base, Poe Dameron, Finn and Leia Organa try to stay ahead of the First Order. On Ahch-To, Rey tries to persuade Luke Skywalker to train her.",
+        "fr": "Après leur fuite de la base de la Résistance, Poe Dameron, Finn et Leia Organa tentent d'échapper au Premier Ordre. Sur Ahch-To, Rey cherche à convaincre Luke Skywalker de l'entraîner."
+      },
+      "authors": [
+        "Jason Fry"
+      ],
+      "releases": {
+        "en": "2018",
+        "fr": "2018"
+      },
+      "chrono": 185,
+      "notes": "Canon · 34 ap. BY"
+    },
+    {
+      "list_id": "b_l04d5poc",
+      "original_language": "en",
+      "titles": {
+        "en": "Force Collector",
+        "fr": "Le Collectionneur"
+      },
+      "synopsis": {
+        "en": "On Merokia, teenager Karr sees visions when he touches certain objects. With his friend Maize and his droid RZ-7, he sets out to look into this gift and into the Jedi's forgotten past, buried by Imperial propaganda.",
+        "fr": "Sur Merokia, Karr, un adolescent, ressent des visions en touchant certains objets. Avec son amie Maize et son droïde RZ-7, il part enquêter sur ce don et sur le passé oublié des Jedi, effacé par la propagande de l'Empire."
+      },
+      "authors": [
+        "Kevin Shinick"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2019"
+      },
+      "chrono": 186,
+      "notes": "Canon · 34 ap. BY"
+    },
+    {
+      "list_id": "b_4ag3hx3y",
+      "original_language": "en",
+      "titles": {
+        "en": "Resistance Reborn",
+        "fr": "Renaissance"
+      },
+      "synopsis": {
+        "en": "After Crait, the Resistance is reduced to a handful of survivors. Leia and her companions hide aboard the Millennium Falcon while Poe Dameron looks for allies, only to find them vanishing one after another.",
+        "fr": "Après Crait, la Résistance est réduite à quelques survivants. Leia et ses compagnons se cachent à bord du Faucon millénium pendant que Poe Dameron cherche des alliés, mais ceux-ci disparaissent les uns après les autres."
+      },
+      "authors": [
+        "Rebecca Roanhorse"
+      ],
+      "releases": {
+        "en": "2019",
+        "fr": "2020"
+      },
+      "chrono": 187,
+      "notes": "Canon · 34 ap. BY"
+    },
+    {
+      "list_id": "b_q7ielrmx",
+      "original_language": "en",
+      "titles": {
+        "en": "The Joiner King",
+        "fr": "Le Roi des affiliés"
+      },
+      "synopsis": {
+        "en": "Luke Skywalker is worried about several Jedi, including Jaina and Jacen Solo, who have vanished into the Unknown Regions. The Chiss complain about Jedi meddling in a border conflict, so Luke travels there to contain the damage.",
+        "fr": "Luke Skywalker s'inquiète de la disparition de plusieurs Jedi, dont Jaina et Jacen Solo, partis dans les Régions inconnues. Les Chiss se plaignent de leur ingérence dans un conflit frontalier, et Luke doit s'y rendre pour limiter les dégâts."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2006"
+      },
+      "chrono": 188,
+      "notes": "Légendes · 35 ap. BY · Nid obscur, tome 1"
+    },
+    {
+      "list_id": "b_7gn2j9l2",
+      "original_language": "en",
+      "titles": {
+        "en": "The Rise of Skywalker",
+        "fr": "Épisode IX : L'Ascension de Skywalker"
+      },
+      "synopsis": {
+        "en": "Thirty years after Endor, the Resistance makes its last stand against the First Order. Rey, Finn, Poe and Leia face a threat like no other in a quest that takes them to the edge of the galaxy.",
+        "fr": "Trente ans après Endor, la Résistance mène une dernière bataille contre le Premier Ordre. Rey, Finn, Poe et Leia affrontent une menace sans précédent dans une quête qui les mène aux confins de la galaxie."
+      },
+      "authors": [
+        "Rae Carson"
+      ],
+      "releases": {
+        "en": "2020",
+        "fr": "2020"
+      },
+      "chrono": 189,
+      "notes": "Canon · 35 ap. BY"
+    },
+    {
+      "list_id": "b_u967miap",
+      "original_language": "en",
+      "titles": {
+        "en": "The Unseen Queen",
+        "fr": "Le Secret des Killik"
+      },
+      "synopsis": {
+        "en": "The insectoid Killiks have found no peace: an unknown enemy is attacking their new nests, and they blame the Jedi. The Skywalkers and Solos return to the Unknown Regions to investigate.",
+        "fr": "Les Killiks, une espèce insectoïde, n'ont pas trouvé la paix : un ennemi inconnu attaque leurs nouveaux nids, et ils en accusent les Jedi. Les Skywalker et les Solo retournent dans les Régions inconnues pour enquêter."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2006"
+      },
+      "chrono": 190,
+      "notes": "Légendes · 36 ap. BY · Nid obscur, tome 2"
+    },
+    {
+      "list_id": "b_i3miwzu6",
+      "original_language": "en",
+      "titles": {
+        "en": "The Swarm War",
+        "fr": "La Guerre de l'essaim"
+      },
+      "synopsis": {
+        "en": "The border war between the Chiss and the Killiks threatens to engulf the galaxy. Luke Skywalker summons Jedi from near and far to face the evil spread by the elusive Dark Nest.",
+        "fr": "La guerre de frontière entre les Chiss et les Killiks menace d'embraser la galaxie. Luke Skywalker rassemble les Jedi, proches et lointains, pour affronter le mal que répand le mystérieux Nid obscur."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2005",
+        "fr": "2006"
+      },
+      "chrono": 191,
+      "notes": "Légendes · 36 ap. BY · Nid obscur, tome 3"
+    },
+    {
+      "list_id": "b_x38f4792",
+      "original_language": "en",
+      "titles": {
+        "en": "Betrayal",
+        "fr": "Trahison"
+      },
+      "synopsis": {
+        "en": "Forty years after Yavin, Jacen Solo is training his young cousin Ben Skywalker after a successful mission to Adumar. As Corellia pushes for independence, Luke sends Jacen and Ben to disable Centerpoint Station.",
+        "fr": "Quarante ans après la bataille de Yavin, Jacen Solo forme son jeune cousin Ben Skywalker après une mission réussie sur Adumar. Alors que Corellia réclame son indépendance, Luke envoie Jacen et Ben désactiver la station Centerpoint."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2008"
+      },
+      "chrono": 192,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 1"
+    },
+    {
+      "list_id": "b_amu2k07n",
+      "original_language": "en",
+      "titles": {
+        "en": "Bloodlines",
+        "fr": "Descendances"
+      },
+      "synopsis": {
+        "en": "The Corellian crisis deepens and the Galactic Alliance creates a new security force, the Galactic Alliance Guard, under Jacen Solo's command. With Ben Skywalker at his side, he begins rounding up Corellians on Coruscant.",
+        "fr": "La crise de Corellia s'aggrave et l'Alliance galactique crée une nouvelle force de sécurité, la Galactic Alliance Guard, placée sous les ordres de Jacen Solo. Accompagné de Ben Skywalker, il commence à traquer les Corelliens sur Coruscant."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2008"
+      },
+      "chrono": 193,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 2"
+    },
+    {
+      "list_id": "b_99xydvwd",
+      "original_language": "en",
+      "titles": {
+        "en": "Tempest",
+        "fr": "Tempête"
+      },
+      "synopsis": {
+        "en": "The Galactic Alliance blockade of Corellia begins. Jacen Solo takes command of Rogue Squadron as it joins the effort, while the Solo family is divided over the crisis.",
+        "fr": "Le blocus de Corellia par l'Alliance galactique commence. Jacen Solo prend le commandement de l'Escadron Rogue pour y participer, tandis que la famille Solo se divise face à la crise."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2006",
+        "fr": "2009"
+      },
+      "chrono": 194,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 3"
+    },
+    {
+      "list_id": "b_bqafdm7j",
+      "original_language": "en",
+      "titles": {
+        "en": "Exile",
+        "fr": "Exil"
+      },
+      "synopsis": {
+        "en": "As the war between Corellia and the Galactic Alliance drags on, Jacen Solo pursues his own plan to bring peace. His family, including Luke and Mara Jade Skywalker, objects to his methods.",
+        "fr": "Alors que la guerre entre Corellia et l'Alliance galactique s'enlise, Jacen Solo poursuit son plan pour ramener la paix. Sa famille, dont Luke et Mara Jade Skywalker, s'oppose pourtant à ses méthodes."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2009"
+      },
+      "chrono": 195,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 4"
+    },
+    {
+      "list_id": "b_ybaho6ur",
+      "original_language": "en",
+      "titles": {
+        "en": "Sacrifice",
+        "fr": "Sacrifice"
+      },
+      "synopsis": {
+        "en": "The war with Corellia continues, and Ben Skywalker comes back from a mission troubled by something he overheard. His mother, Mara Jade Skywalker, quietly begins looking into it.",
+        "fr": "La guerre contre Corellia se poursuit, et Ben Skywalker revient d'une mission troublé par ce qu'il a entendu. Sa mère, Mara Jade Skywalker, commence discrètement à enquêter."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2009"
+      },
+      "chrono": 196,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 5"
+    },
+    {
+      "list_id": "b_p2y7zlx9",
+      "original_language": "en",
+      "titles": {
+        "en": "Inferno",
+        "fr": "Enfer"
+      },
+      "synopsis": {
+        "en": "The embattled Galactic Alliance presses the Wookiees of Kashyyyk to hand over Han and Leia Solo. The Wookiees refuse, and their home system comes under threat as tensions rise across the galaxy.",
+        "fr": "L'Alliance galactique, en guerre, presse les Wookiees de Kashyyyk de lui livrer Han et Leia Solo. Les Wookiees refusent, et leur système est menacé alors que les tensions montent dans toute la galaxie."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2010"
+      },
+      "chrono": 197,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 6"
+    },
+    {
+      "list_id": "b_iijxj3b4",
+      "original_language": "en",
+      "titles": {
+        "en": "Fury",
+        "fr": "Fureur"
+      },
+      "synopsis": {
+        "en": "The Solo family is now torn apart by the war. When young Allana is kidnapped, Han, Leia, Jaina, Luke and their allies set out to find her.",
+        "fr": "La famille Solo est désormais déchirée par la guerre. Lorsque la jeune Allana est enlevée, Han, Leia, Jaina, Luke et leurs alliés se lancent à sa recherche."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2007",
+        "fr": "2010"
+      },
+      "chrono": 198,
+      "notes": "Légendes · 40 ap. BY · L'Héritage de la Force, tome 7"
+    },
+    {
+      "list_id": "b_pl053bow",
+      "original_language": "en",
+      "titles": {
+        "en": "Revelation",
+        "fr": "Révélation"
+      },
+      "synopsis": {
+        "en": "A year into the crisis, the war reaches a turning point with the assault on Fondor. Admiral Niathal and the Imperial Remnant are at the center of the decisions as the Galactic Alliance tries to end the conflict.",
+        "fr": "Un an après le début de la crise, la guerre atteint un tournant avec l'attaque de Fondor. L'amiral Niathal et le Reliquat impérial se trouvent au centre des décisions, alors que l'Alliance galactique cherche à en finir."
+      },
+      "authors": [
+        "Karen Traviss"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2010"
+      },
+      "chrono": 199,
+      "notes": "Légendes · 41 ap. BY · L'Héritage de la Force, tome 8"
+    },
+    {
+      "list_id": "b_9togsvps",
+      "original_language": "en",
+      "titles": {
+        "en": "Invincible",
+        "fr": "Invincible"
+      },
+      "synopsis": {
+        "en": "The war is nearing its climax and the galaxy hangs in the balance. Jaina Solo, Luke Skywalker and their allies prepare a decisive operation to end the conflict.",
+        "fr": "La guerre touche à son terme et la galaxie est au bord du gouffre. Jaina Solo, Luke Skywalker et leurs alliés préparent une opération décisive pour mettre fin au conflit."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2011"
+      },
+      "chrono": 200,
+      "notes": "Légendes · 41 ap. BY · L'Héritage de la Force, tome 9"
+    },
+    {
+      "list_id": "b_r8n7n722",
+      "original_language": "en",
+      "titles": {
+        "en": "Millennium Falcon",
+        "fr": "Le Faucon millénium"
+      },
+      "synopsis": {
+        "en": "Forty-three years after Endor, Han and Leia Solo set out to trace the Millennium Falcon's history from its construction to the present. They find a ship that crime lords, pirates and fortune hunters have long been after.",
+        "fr": "Quarante-trois ans après Endor, Han et Leia Solo cherchent à retracer l'histoire du Faucon millénium, de sa sortie d'usine à aujourd'hui. Leur enquête révèle un vaisseau convoité par pirates, contrebandiers et chasseurs de fortune."
+      },
+      "authors": [
+        "James Luceno"
+      ],
+      "releases": {
+        "en": "2008",
+        "fr": "2017"
+      },
+      "chrono": 201,
+      "notes": "Légendes · 43 ap. BY"
+    },
+    {
+      "list_id": "b_e0banpou",
+      "original_language": "en",
+      "titles": {
+        "en": "Outcast",
+        "fr": "Proscrit"
+      },
+      "synopsis": {
+        "en": "Two years after the war, Chief of State Natasi Daala has Luke Skywalker arrested, and he accepts exile from Coruscant and the Jedi Order. He sets out with his son Ben to understand what led Jacen astray, while a Jedi gripped by madness causes chaos.",
+        "fr": "Deux ans après la guerre, la cheffe d'État Natasi Daala fait arrêter Luke Skywalker, qui accepte l'exil hors de Coruscant et de l'Ordre Jedi. Il part avec son fils Ben à la recherche de ce qui a fait chuter Jacen, tandis qu'un Jedi frappé de folie sème le trouble."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2013"
+      },
+      "chrono": 202,
+      "notes": "Légendes · 43 ap. BY · Le Destin des Jedi, tome 1"
+    },
+    {
+      "list_id": "b_ksjx1uqt",
+      "original_language": "en",
+      "titles": {
+        "en": "Omen",
+        "fr": "Présage"
+      },
+      "synopsis": {
+        "en": "Luke and Ben Skywalker continue their quest to learn about non-Jedi Force users. Meanwhile Han, Leia and Jaina deal with a mysterious madness striking Jedi Knights, and a lost tribe of Sith ends its long seclusion.",
+        "fr": "Luke et Ben Skywalker poursuivent leur quête pour comprendre les utilisateurs de la Force non Jedi. Pendant ce temps, Han, Leia et Jaina affrontent la folie qui frappe des Jedi, et une tribu de Sith oubliée émerge de son isolement."
+      },
+      "authors": [
+        "Christie Golden"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2013"
+      },
+      "chrono": 203,
+      "notes": "Légendes · 43 ap. BY · Le Destin des Jedi, tome 2"
+    },
+    {
+      "list_id": "b_j30nbyt0",
+      "original_language": "en",
+      "titles": {
+        "en": "Abyss",
+        "fr": "Abysse"
+      },
+      "synopsis": {
+        "en": "On Coruscant, Jedi suffering from Force-induced psychosis are held in the depths of the Jedi Temple. Luke and Ben Skywalker head into the Maw, where a powerful being appears to have plans for Luke.",
+        "fr": "Sur Coruscant, les Jedi atteints de psychose sont retenus dans les sous-sols du Temple Jedi. Luke et Ben Skywalker se rendent au Maw, où une puissante entité semble avoir des projets pour Luke."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2009",
+        "fr": "2013"
+      },
+      "chrono": 204,
+      "notes": "Légendes · 43 ap. BY · Le Destin des Jedi, tome 3"
+    },
+    {
+      "list_id": "b_tgexvmnb",
+      "original_language": "en",
+      "titles": {
+        "en": "Backlash",
+        "fr": "Revers"
+      },
+      "synopsis": {
+        "en": "Luke and Ben Skywalker pursue a masterless Sith apprentice to Dathomir, while Han and Leia evacuate Jedi afflicted by madness away from Natasi Daala's Galactic Alliance. A dark-side entity named Abeloth calls out to Jedi and Sith alike.",
+        "fr": "Luke et Ben Skywalker pourchassent une apprentie Sith sans maître jusqu'à Dathomir, tandis que Han et Leia évacuent des Jedi touchés par la folie loin de l'Alliance galactique de Natasi Daala. Une entité des ténèbres appelée Abeloth se fait entendre."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2013"
+      },
+      "chrono": 205,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 4"
+    },
+    {
+      "list_id": "b_stq7aisu",
+      "original_language": "en",
+      "titles": {
+        "en": "Allies",
+        "fr": "Alliés"
+      },
+      "synopsis": {
+        "en": "The Skywalkers and their Sith allies head into the Maw, while Han and Leia try to help Jedi imprisoned on Coruscant. Natasi Daala issues orders that threaten to open a permanent rift between the Galactic Alliance and the Jedi Order.",
+        "fr": "Les Skywalker et leurs alliés Sith se dirigent vers le Maw, tandis que Han et Leia tentent d'aider les Jedi emprisonnés sur Coruscant. Natasi Daala prend des mesures qui menacent de creuser un fossé définitif entre l'Alliance galactique et l'Ordre Jedi."
+      },
+      "authors": [
+        "Christie Golden"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2013"
+      },
+      "chrono": 206,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 5"
+    },
+    {
+      "list_id": "b_985j8zwa",
+      "original_language": "en",
+      "titles": {
+        "en": "Vortex",
+        "fr": "Vortex"
+      },
+      "synopsis": {
+        "en": "Hunted by Sith warriors, Luke and Ben Skywalker find themselves trapped on the moon Pydyr, caught between their former allies and a mob of angry Fallanassi. The famous father and son are outnumbered and outgunned.",
+        "fr": "Poursuivis par des guerriers Sith, Luke et Ben Skywalker se retrouvent piégés sur la lune Pydyr, entre leurs anciens alliés et une foule de Fallanassi en colère. Ils sont en infériorité numérique et en armement."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2010",
+        "fr": "2013"
+      },
+      "chrono": 207,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 6"
+    },
+    {
+      "list_id": "b_kdv47hdn",
+      "original_language": "en",
+      "titles": {
+        "en": "Conviction",
+        "fr": "Jugement"
+      },
+      "synopsis": {
+        "en": "The Jedi Order faces a political turning point, with the fate of Tahiri Veila, a former Sith apprentice tried for treason, at stake. Meanwhile the exiled Luke keeps searching for the cause of the madness afflicting the Jedi.",
+        "fr": "L'Ordre Jedi se retrouve à un tournant politique, et le sort de Tahiri Veila, ancienne apprentie Sith jugée pour trahison, est en jeu. Luke, en exil, cherche pendant ce temps l'origine de la folie qui frappe les Jedi."
+      },
+      "authors": [
+        "Aaron Allston"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2014"
+      },
+      "chrono": 208,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 7"
+    },
+    {
+      "list_id": "b_5hmpsatm",
+      "original_language": "en",
+      "titles": {
+        "en": "Ascension",
+        "fr": "Ascension"
+      },
+      "synopsis": {
+        "en": "The galaxy is left without leaders and chaos looms. Can the Jedi save it before their enemies enslave it?",
+        "fr": "La galaxie est sans dirigeants et le chaos menace. Les Jedi parviendront-ils à la sauver avant que leurs ennemis ne l'asservissent ?"
+      },
+      "authors": [
+        "Christie Golden"
+      ],
+      "releases": {
+        "en": "2011",
+        "fr": "2014"
+      },
+      "chrono": 209,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 8"
+    },
+    {
+      "list_id": "b_ejnoc407",
+      "original_language": "en",
+      "titles": {
+        "en": "Apocalypse",
+        "fr": "Apocalypse"
+      },
+      "synopsis": {
+        "en": "The final book of the series: the Sith hope to regain power and Abeloth pursues her ambitions of conquest. Luke Skywalker is determined to wipe out the Sith, and Jedi teams prepare a strike against the infiltrators on Coruscant.",
+        "fr": "Dernier volume de la série : les Sith veulent reprendre le pouvoir et Abeloth nourrit ses ambitions de conquête. Luke Skywalker veut en finir avec les Sith, et les Jedi préparent une frappe contre les infiltrés sur Coruscant."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2012",
+        "fr": "2014"
+      },
+      "chrono": 210,
+      "notes": "Légendes · 44 ap. BY · Le Destin des Jedi, tome 9"
+    },
+    {
+      "list_id": "b_podv6n63",
+      "original_language": "en",
+      "titles": {
+        "en": "Crucible",
+        "fr": "L'Ultime Épreuve"
+      },
+      "synopsis": {
+        "en": "Forty-five years after Yavin, Han and Leia Solo agree to do a favor for Lando Calrissian. What looks like a small matter grows far more complicated, testing them and Luke Skywalker.",
+        "fr": "Quarante-cinq ans après Yavin, Han et Leia Solo acceptent de rendre service à Lando Calrissian. Ce qui s'annonce comme une affaire modeste se complique, et les met à l'épreuve ainsi que Luke Skywalker."
+      },
+      "authors": [
+        "Troy Denning"
+      ],
+      "releases": {
+        "en": "2013",
+        "fr": "2015"
+      },
+      "chrono": 211,
+      "notes": "Légendes · 45 ap. BY"
+    }
+  ]
+}
