@@ -1,0 +1,120 @@
+{
+  "name": "The Six Sisters",
+  "list_id": "s_99nmuzp0",
+  "books": [
+    {
+      "list_id": "b_4ar9e1jp",
+      "original_language": "en",
+      "titles": {
+        "en": "Minerva"
+      },
+      "synopsis": {
+        "en": "The hard-up Reverend Armitage wants his eldest daughter Minerva to marry a fortune so he can pay for his sons' schooling. Sent to London under an eccentric relative's wing, the priggish Minerva becomes the subject of a wager among the town's rakes.",
+        "fr": "Le révérend Armitage, pasteur désargenté, veut marier sa fille aînée Minerva à un homme fortuné pour payer les études de ses fils. Envoyée à Londres chez une cousine excentrique, la très moralisatrice Minerva devient l’objet d’un pari parmi les libertins de la ville."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1983"
+      },
+      "chrono": 1,
+      "notes": "Tome 1 · non traduit · réédité sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_bmfwdon1",
+      "original_language": "en",
+      "titles": {
+        "en": "The Taming of Annabelle"
+      },
+      "synopsis": {
+        "en": "Annabelle, the second daughter of the Reverend Armitage, is pretty, spoiled and envious of her eldest sister Minerva. Peter, Marquess of Brabington, a close friend of Minerva's suitor, sets out to tame her, starting by pointedly ignoring her.",
+        "fr": "Deuxième fille du révérend Armitage, Annabelle est jolie, gâtée et jalouse de sa sœur aînée Minerva. Peter, marquis de Brabington, ami intime du fiancé de Minerva, décide de la mater en commençant par l’ignorer ostensiblement."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1983"
+      },
+      "chrono": 2,
+      "notes": "Tome 2 · non traduit · réédité sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_7zqcu4il",
+      "original_language": "en",
+      "titles": {
+        "en": "Deirdre and Desire"
+      },
+      "synopsis": {
+        "en": "Deirdre Armitage is determined to marry for love rather than the handsome, wealthy, well-born Lord Harry Desire her father has picked. She plans to elope with the charming but disreputable neighbour Guy Wentwater, and the attempt goes badly wrong.",
+        "fr": "Deirdre Armitage veut épouser par amour, pas l’homme beau, riche et bien né que lui destine son père, lord Harry Desire. Elle tente de s’enfuir avec Guy Wentwater, voisin séduisant mais peu recommandable, et l’aventure tourne mal."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1984"
+      },
+      "chrono": 3,
+      "notes": "Tome 3 · non traduit · réédité sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_9aygg7ok",
+      "original_language": "en",
+      "titles": {
+        "en": "Daphne"
+      },
+      "synopsis": {
+        "en": "Daphne Armitage, a stunning beauty who dreads the marriage market, plans to accept her first suitor, the dull Cyril Archer. But the wealthy Simon Garfield takes an interest in her, and Archer threatens to expose a shameful family secret.",
+        "fr": "Daphne Armitage, ravissante mais paresseuse, redoute la concurrence du marché matrimonial et compte épouser le premier prétendant venu, le terne Cyril Archer. Mais le riche Simon Garfield s’éprend d’elle, et Archer menace de révéler un secret de famille."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1984"
+      },
+      "chrono": 4,
+      "notes": "Tome 4 · non traduit · réédité sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_0y8us6di",
+      "original_language": "en",
+      "titles": {
+        "en": "Diana the Huntress"
+      },
+      "synopsis": {
+        "en": "Diana Armitage, the vicar's daughter, hunts in male disguise, which scandalises polite society. Lord Dantry meets her in disguise and invites her to London as \"David Armitage\", while her cousin Lady Godolphin is set on finding her a husband.",
+        "fr": "Diana Armitage, fille du pasteur, chasse à courre déguisée en homme, ce qui scandalise la bonne société. Lord Dantry la rencontre sous ce déguisement et l’invite à Londres sous le nom de David Armitage, tandis que sa cousine lady Godolphin cherche à la marier."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1985"
+      },
+      "chrono": 5,
+      "notes": "Tome 5 · non traduit · réédité sous le nom M. C. Beaton"
+    },
+    {
+      "list_id": "b_ngzvehte",
+      "original_language": "en",
+      "titles": {
+        "en": "Frederica in Fashion"
+      },
+      "synopsis": {
+        "en": "Frederica Armitage, the only plain one of six sisters, refuses the humiliation of being launched on the marriage market. She runs away from her finishing school and, in disguise, takes a job as a chambermaid in the household of the Duke of Pembury.",
+        "fr": "Frederica Armitage, la seule des six sœurs à ne pas être jolie, refuse d’être exhibée sur le marché matrimonial. Elle s’enfuit de sa pension et, déguisée, se fait engager comme femme de chambre chez le duc de Pembury."
+      },
+      "authors": [
+        "Marion Chesney"
+      ],
+      "releases": {
+        "en": "1985"
+      },
+      "chrono": 6,
+      "notes": "Tome 6 · non traduit · réédité sous le nom M. C. Beaton"
+    }
+  ]
+}
